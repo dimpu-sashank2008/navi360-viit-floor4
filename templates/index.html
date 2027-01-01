@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>CampusNavi — Floor 4 3D &amp; 360° Guide</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23163A8A'/%3E%3Ccircle cx='16' cy='16' r='8' fill='%2300B8F4'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='vendor/pannellum.css') }}" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}?v=cn-style-2" />
+  <script>
+  (function () {
+    try {
+      var q = new URLSearchParams(window.location.search);
+      var rm = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      if (q.get("nosplash") === "1" || rm || window.sessionStorage.getItem("campusnavi_splash_seen") === "1") {
+        document.documentElement.classList.add("cn-no-splash");
+      }
+    } catch (e) {}
+  })();
+  </script>
+  <script type="importmap">
+  {
+    "imports": {
+      "three": "/static/vendor/three/three.module.js",
+      "three/addons/": "/static/vendor/three/addons/"
+    }
+  }
+  </script>
+</head>
+<body class="split-mode">
+  <!-- Fast, Skippable CampusNavi Startup Splash -->
+  <div id="cnSplash" class="cn-splash" role="status" aria-live="polite" aria-label="CampusNavi, 360 degree Floor 4 VIIT">
+    <div class="cn-splash-stage">
+      <div class="cn-splash-orbit" aria-hidden="true">
+        <svg class="cn-splash-ring" viewBox="0 0 180 180">
+          <defs>
+            <linearGradient id="cnRingGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#22d3ee"></stop>
+              <stop offset="55%" stop-color="#38bdf8"></stop>
+              <stop offset="100%" stop-color="#2563eb"></stop>
+            </linearGradient>
+          </defs>
+          <circle class="cn-splash-ring-bg" cx="90" cy="90" r="78"></circle>
+          <circle class="cn-splash-ring-sweep" cx="90" cy="90" r="78"></circle>
+        </svg>
+        <div class="cn-splash-beacon-arm"></div>
+        <div class="cn-splash-ping"></div>
+        <img class="cn-splash-mark" src="/static/campusnavi-mark.png" alt="" width="112" height="112" decoding="async" fetchpriority="high" />
+      </div>
+      <div class="cn-splash-wordmark">Campus<span>Navi</span></div>
+      <p class="cn-splash-sublabel">360&deg; Floor 4 &middot; VIIT</p>
+    </div>
+    <span class="cn-splash-skip" aria-hidden="true">Tap or press Esc to skip</span>
+  </div>
+  <script>
+  (function () {
+    var el = document.getElementById("cnSplash");
+    if (!el) return;
+    if (document.documentElement.classList.contains("cn-no-splash")) {
+      el.remove();
+      return;
+    }
+    try { window.sessionStorage.setItem("campusnavi_splash_seen", "1"); } catch (e) {}
+    var done = false;
+    var exitTimer = 0;
+    var hardTimer = 0;
+    var removeTimer = 0;
+    function cleanup() {
+      window.removeEventListener("keydown", onKey);
+      el.removeEventListener("click", skipNow);
+      el.removeEventListener("pointerdown", skipNow);
+      window.clearTimeout(exitTimer);
+      window.clearTimeout(hardTimer);
+      window.clearTimeout(removeTimer);
+    }
+    function dismiss(fast) {
+      if (done) return;
+      done = true;
+      el.setAttribute("aria-hidden", "true");
+      el.classList.add(fast ? "cn-splash--fast-out" : "cn-splash--out");
+      window.clearTimeout(exitTimer);
+      window.clearTimeout(hardTimer);
+      removeTimer = window.setTimeout(function () {
+        cleanup();
+        if (el.parentNode) el.parentNode.removeChild(el);
+      }, fast ? 180 : 300);
+    }
+    function skipNow() { dismiss(true); }
+    function onKey(ev) { if (ev.key === "Escape") dismiss(true); }
+    el.addEventListener("click", skipNow, { passive: true });
+    el.addEventListener("pointerdown", skipNow, { passive: true });
+    window.addEventListener("keydown", onKey);
+    exitTimer = window.setTimeout(function () { dismiss(false); }, 900);
+    hardTimer = window.setTimeout(function () {
+      cleanup();
+      if (el.parentNode) el.parentNode.removeChild(el);
+    }, 1500);
+  })();
+  </script>
+
+  <!-- Offline / Low-Signal Status Banner -->
+  <div id="netBanner" class="net-banner hidden" role="status" aria-live="polite">
+    <span id="netBannerText">Offline / low-signal mode — using cached Floor-4 map &amp; routes</span>
+  </div>
+
+  <!-- Single Floating Top Bar: Search Pill + View Switch + "More" Drawer -->
+  <header class="top-hud">
+    <div class="gmaps-search-stack">
+      <div class="route-pill-wrap">
+        <div class="glass-pill route-pill gmaps-search-pill">
+          <span class="live-dot cyan-pulse search-dot" aria-hidden="true"></span>
+          <span class="search-brand">Campus<strong>Navi</strong></span>
+          <input
+            id="roomSearchInput"
+            class="room-search-input"
+            type="search"
+            autocomplete="off"
+            placeholder="Where to? Search room…"
+            aria-label="Search destination room"
+            aria-expanded="false"
+            aria-controls="searchResults"
+          />
+          <button
+            id="searchVoiceBtn"
+            class="search-voice-btn"
+            type="button"
+            aria-pressed="false"
+            aria-label="Voice type into search bar"
+            title="Type with voice"
+          >
+            <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="9" y="2" width="6" height="12" rx="3"></rect>
+              <path d="M5 10a7 7 0 0 0 14 0"></path>
+              <line x1="12" y1="17" x2="12" y2="22"></line>
+              <line x1="8" y1="22" x2="16" y2="22"></line>
+            </svg>
+          </button>
+          <button id="searchClearBtn" class="search-clear-btn hidden" type="button" aria-label="Clear search">&times;</button>
+        </div>
+        <ul id="searchResults" class="search-results glass-card hidden" role="listbox" aria-label="Matching rooms"></ul>
+      </div>
+    </div>
+
+    <div class="hud-right">
+      <div class="glass-pill view-toggle split-toggle" role="group" aria-label="View layout">
+        <button id="splitBtn" class="seg-btn active" type="button" aria-pressed="true" title="Show 3D view and 360° photos side by side">Split</button>
+        <button id="expand3dBtn" class="seg-btn" type="button" title="Show 3D view full screen">3D</button>
+        <button id="openPanoBtn" class="seg-btn" type="button" title="Show 360° view full screen">360°</button>
+      </div>
+
+      <div class="more-wrap">
+        <button id="moreMenuBtn" class="glass-pill nav-pill more-btn" type="button" aria-expanded="false" aria-controls="moreDrawer" title="Filters, voice guide, map &amp; settings">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+          <span>More</span>
+        </button>
+
+        <div id="moreDrawer" class="more-drawer glass-card hidden" role="dialog" aria-label="Filters, tools, and settings">
+          <div class="md-head">
+            <strong>Menu &amp; Tools</strong>
+            <button id="moreCloseBtn" class="tiny-btn" type="button" aria-label="Close menu">&times;</button>
+          </div>
+
+          <div class="md-section">
+            <div class="md-label">Explore Views</div>
+            <div class="md-links">
+              <a href="/map" class="md-link-btn">2D Floor Map</a>
+              <a href="/tour" class="md-link-btn">360° Tour</a>
+              <a href="/qr" class="md-link-btn">QR Check-In</a>
+              <a href="/admin" class="md-link-btn md-link-subtle">Admin</a>
+            </div>
+          </div>
+
+          <div class="md-section">
+            <div class="md-label">Filter by Place Type</div>
+            <div id="catChips3d" class="cat-chips-row" role="group" aria-label="Filter rooms by category">
+              <button class="cat-chip active" type="button" data-cat="all">All</button>
+              <button class="cat-chip" type="button" data-cat="lecture">Lecture</button>
+              <button class="cat-chip" type="button" data-cat="lab">Labs</button>
+              <button class="cat-chip" type="button" data-cat="staff">Staff</button>
+              <button class="cat-chip" type="button" data-cat="hub">Hubs</button>
+              <button class="cat-chip" type="button" data-cat="toilet">Restroom</button>
+              <button class="cat-chip" type="button" data-cat="custom">Custom</button>
+            </div>
+          </div>
+
+          <div class="md-section">
+            <div class="md-label">Voice &amp; Audio Guide</div>
+            <section id="voiceBar" class="voice-bar" aria-label="Voice assistant and voice search">
+              <div class="va-row">
+                <button id="voiceMicBtn" class="va-btn va-mic" type="button" aria-pressed="false" title="Speak a room or command">
+                  <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <rect x="9" y="2" width="6" height="12" rx="3"></rect>
+                    <path d="M5 10a7 7 0 0 0 14 0"></path>
+                    <line x1="12" y1="17" x2="12" y2="22"></line>
+                    <line x1="8" y1="22" x2="16" y2="22"></line>
+                  </svg>
+                  <span class="va-lbl">Speak</span>
+                </button>
+                <button id="voiceToggleBtn" class="va-btn" type="button" aria-pressed="true" title="Turn spoken directions on or off">
+                  <span class="va-lbl">Voice On</span>
+                </button>
+                <button id="voiceChimesBtn" class="va-btn" type="button" aria-pressed="true" title="Turn turn chimes on or off">
+                  <span class="va-lbl">Chimes On</span>
+                </button>
+                <button id="voiceRepeatBtn" class="va-btn" type="button" title="Repeat last instruction">
+                  <span class="va-lbl">Repeat</span>
+                </button>
+              </div>
+              <div id="voiceCaption" class="va-caption" role="status" aria-live="polite">Voice guide ready. Tap Speak or try a shortcut.</div>
+              <div class="va-chips" role="group" aria-label="Quick voice shortcuts">
+                <button class="va-chip" type="button" data-voice-cmd="Step-free to Abdul Kalam Center">Step-free to Kalam Center</button>
+                <button class="va-chip" type="button" data-voice-cmd="Nearest lift">Nearest lift</button>
+                <button class="va-chip" type="button" data-voice-cmd="Repeat directions">Repeat</button>
+              </div>
+            </section>
+          </div>
+
+          <div class="md-section">
+            <div class="md-label">Layout &amp; Live Data</div>
+            <div class="md-util-row">
+              <button id="swapBtn" class="mini-chip" type="button" title="Swap 3D and 360° sides">⇄ Swap Panes</button>
+              <button id="syncBtn" class="mini-chip sync-pill" type="button" title="Refresh live closures and updates">↻ Refresh</button>
+            </div>
+          </div>
+
+          <p class="md-proto-note">VIIT Floor-4 prototype · Position is anchored by QR check-in or landmark selection (no indoor GPS beacons).</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Side-by-Side Split Workspace (Desktop Row / Mobile Column) -->
+  <main id="splitWorkspace" class="split-workspace">
+    <!-- Pane 1: Live Offline Three.js 3D Map / Walk -->
+    <section id="threeHost" class="split-pane pane-3d" aria-label="Interactive 3D VIIT Fourth Floor digital twin">
+      <div id="splitLabel" class="pane-tag glass-pill">
+        <span class="live-dot cyan-pulse" aria-hidden="true"></span>
+        <span>3D View</span>
+        <span id="closureBadge" class="tag-badge badge-closed hidden">0 CLOSED</span>
+      </div>
+
+      <!-- Room Detail / Closure / Redaction Card inside 3D pane -->
+      <div id="roomDetailCard" class="room-detail-card glass-card hidden" role="region" aria-label="Selected room status">
+        <div class="rd-top">
+          <span id="rdMeta" class="rd-meta">Block</span>
+          <button id="rdClose" class="tiny-btn" type="button" aria-label="Close room details">&times;</button>
+        </div>
+        <div id="rdTitle" class="rd-title">Room</div>
+        <div id="rdBadges" class="rd-badges"></div>
+        <p id="rdDesc" class="rd-desc"></p>
+        <div id="rdNote" class="rd-note hidden"></div>
+      </div>
+
+      <!-- Live Status & Next Turn Pill inside 3D pane -->
+      <div id="statusHud" class="status-hud glass-pill" role="status">
+        <span id="statusArrow" class="status-arrow">↑</span>
+        <span id="statusMsg">Search a destination to navigate</span>
+      </div>
+      <div id="closurePill" class="closure-pill glass-pill hidden" role="status" aria-live="polite"></div>
+
+      <!-- Compact Google Maps-style Right Control Rail (View / Zoom / Recenter / GPS / Layers) -->
+      <div id="mapControlRail" class="map-control-rail" aria-label="3D view, recenter, and layer controls">
+        <div class="rail-group glass-card" role="group" aria-label="3D camera mode">
+          <button id="btnWalk" class="rail-btn active" type="button" title="First-person 3D Walk">Walk</button>
+          <button id="btnTilt" class="rail-btn" type="button" title="Elevated 3D Map diorama">3D</button>
+          <button id="btnTop" class="rail-btn" type="button" title="Top-down Floor Plan">Plan</button>
+        </div>
+
+        <div class="rail-group glass-card rail-zoom-group" role="group" aria-label="Zoom controls">
+          <button id="zoomIn3dBtn" class="rail-icon-btn" type="button" title="Zoom in" aria-label="Zoom in">+</button>
+          <button id="zoomOut3dBtn" class="rail-icon-btn" type="button" title="Zoom out" aria-label="Zoom out">&minus;</button>
+        </div>
+
+        <button id="recenterBtn" class="rail-fab glass-pill" type="button" title="Recenter on current location or route" aria-label="Recenter camera">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <line x1="12" y1="2" x2="12" y2="6"></line>
+            <line x1="12" y1="18" x2="12" y2="22"></line>
+            <line x1="2" y1="12" x2="6" y2="12"></line>
+            <line x1="18" y1="12" x2="22" y2="12"></line>
+          </svg>
+        </button>
+
+        <button id="gpsBtn" class="rail-fab gps-rail-btn glass-pill" type="button" aria-pressed="false" title="Find your live GPS location and navigate to destination" aria-label="Find my GPS location">
+          <span id="gpsDot" class="live-dot dot-off" aria-hidden="true"></span>
+          <span id="gpsText" class="sr-only">Find Me</span>
+        </button>
+
+        <div class="layers-wrap">
+          <button id="layersBtn" class="rail-fab glass-pill" type="button" aria-expanded="false" aria-controls="layersPopover" title="Map layers &amp; lighting options" aria-label="Map layers">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+              <polyline points="2 12 12 17 22 12"></polyline>
+              <polyline points="2 17 12 22 22 17"></polyline>
+            </svg>
+          </button>
+          <div id="layersPopover" class="layers-popover glass-card hidden" role="menu" aria-label="Layers and display settings">
+            <div class="lp-title">LAYERS &amp; VIEW</div>
+            <div class="lp-grid">
+              <button id="dayNightBtn" class="mini-chip" type="button" title="Toggle Daylight / OLED Night campus showcase">Day / Night</button>
+              <button id="campusLayerBtn" class="mini-chip on" type="button" aria-pressed="true" title="Toggle surrounding campus buildings &amp; trees">Campus Context</button>
+              <button id="tourBtn" class="mini-chip" type="button" title="Slowly orbit the 3D Fourth Floor showcase">Auto Tour</button>
+              <button id="autoPanoToggle" class="mini-chip" type="button" title="Auto-open real 360° photo when arriving">Auto 360°</button>
+              <button id="gpsFlipBtn" class="mini-chip" type="button" title="Flip GPS orientation if opposite (0°/90°/180°/270°)">GPS 180°</button>
+              <button id="lockGpsBtn" class="mini-chip" type="button" title="Snap GPS to your current room">Lock GPS</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Collapsible Google Maps-style Bottom Route, Speed & Turn-by-Turn Sheet -->
+      <section id="routeSheet" class="route-sheet glass-card collapsed" aria-label="Route planner, walking speed, and turn-by-turn directions">
+        <div class="sheet-head-shell">
+          <button id="sheetToggleBtn" class="sheet-handle-btn" type="button" aria-expanded="false" aria-controls="routeSheetBody">
+            <span class="sheet-grab" aria-hidden="true"></span>
+            <span class="sheet-head-row">
+              <span class="sheet-loc-meta">
+                <span class="bl-label">YOU ARE HERE</span>
+                <span id="roomBadgeWrap" class="sheet-room-line">
+                  <span id="roomBadge" class="bl-room">Near AB-04</span>
+                  <span id="routeSheetEta" class="sheet-eta mono">Tap to route</span>
+                </span>
+              </span>
+              <span id="sheetChevron" class="sheet-chevron" aria-hidden="true">⌃</span>
+            </span>
+          </button>
+          <div class="sheet-quick-strip" aria-label="Quick walking speed and playback controls">
+            <button id="sheetSpeedPill" class="sheet-quick-btn mono" type="button" title="Click to cycle route walking speed (0.8 / 1.3 / 1.8 / 3.5 m/s)">1.3 m/s</button>
+            <button id="sheetPauseBtn" class="sheet-quick-btn hidden" type="button" aria-pressed="false" title="Pause or resume active route walk">⏸</button>
+          </div>
+        </div>
+
+        <div id="routeSheetBody" class="sheet-body">
+          <div class="sheet-field">
+            <label class="bl-from-lbl" for="fromSelect">From</label>
+            <select id="fromSelect" class="bl-select" aria-label="Starting room (manual or GPS-detected)"></select>
+          </div>
+          <div class="sheet-field">
+            <label class="bl-from-lbl" for="destSelect">To</label>
+            <select id="destSelect" class="bl-select" aria-label="Choose destination room"></select>
+          </div>
+          <div class="sheet-action-row">
+            <select id="modeSelect" class="mode-mini-select" aria-label="Route preference" title="Choose route preference">
+              <option value="step_free">Step-Free</option>
+              <option value="balanced">Balanced</option>
+              <option value="fastest">Fastest</option>
+            </select>
+            <button id="goBtn" class="go-btn sheet-go-btn" type="button">Start Route</button>
+            <button id="roomStatusBtn" class="mini-chip" type="button" title="View room details &amp; status">Details</button>
+          </div>
+
+          <details class="sheet-more-details">
+            <summary>Walking speed &amp; playback</summary>
+            <!-- Route Walking Speed & Playback Controls -->
+            <div class="speed-box" role="group" aria-label="Route walking speed control">
+              <div class="speed-head">
+                <span>Walking Pace</span>
+                <span id="walkSpeedVal3d" class="speed-val mono">1.3 m/s · Normal</span>
+              </div>
+              <div class="speed-presets">
+                <button class="speed-btn" data-speed="0.8" type="button">Slow</button>
+                <button class="speed-btn active" data-speed="1.3" type="button">Normal</button>
+                <button class="speed-btn" data-speed="1.8" type="button">Brisk</button>
+                <button class="speed-btn" data-speed="3.5" type="button">Demo</button>
+              </div>
+              <div class="speed-slider-row">
+                <input id="walkSpeedSlider3d" class="speed-slider" type="range" min="0.5" max="4.5" step="0.1" value="1.3" aria-label="Route walking speed in meters per second" />
+                <button id="walkPauseBtn" class="mini-chip" type="button" disabled title="Pause or resume active 3D route walk">Pause</button>
+                <button id="walkReplayBtn" class="mini-chip" type="button" disabled title="Replay route walk from start">Replay</button>
+              </div>
+            </div>
+          </details>
+
+          <div class="bl-row bl-sub">
+            <span id="gpsCoords" class="mono">QR / landmark position ready</span>
+          </div>
+          <div class="bl-row bl-sub">
+            <span id="routeInfo" class="mono">Pick a destination to see distance &amp; time</span>
+          </div>
+          <ol id="turnSteps3d" class="sheet-turns" aria-label="Turn-by-turn directions"></ol>
+          <p class="sheet-proto-foot">Floor-4 prototype · QR / landmark-anchored positioning</p>
+        </div>
+      </section>
+
+      <!-- Touch Walk Pad -->
+      <div id="pad" class="walk-pad" aria-label="Walk forward and backward controls">
+        <button data-k="w" type="button" aria-label="Walk forward">▲</button>
+        <button data-k="s" type="button" aria-label="Walk backward">▼</button>
+      </div>
+
+      <!-- Live Vector Mini-Map Radar -->
+      <div class="radar-shell glass-card" aria-label="Fourth floor live radar mini-map">
+        <div class="radar-top">
+          <span>RADAR</span>
+          <span id="headingText" class="mono heading-val">000° N</span>
+        </div>
+        <canvas id="radar" width="320" height="240"></canvas>
+      </div>
+    </section>
+
+    <!-- Draggable Split Divider (double-click to reset 50/50) -->
+    <div id="splitDivider" class="split-divider" role="separator" aria-orientation="vertical" aria-label="Resize 3D and 360 panes" tabindex="0" title="Drag to resize · Double-click to reset 50/50">
+      <span class="divider-grip" aria-hidden="true"></span>
+    </div>
+
+    <!-- Pane 2: Real 360° Panorama Viewer + Clean <img> Fallback -->
+    <section id="panoOverlay" class="split-pane pane-real" aria-label="Real VIIT corridor 360 degree photo viewer">
+      <div id="panorama"></div>
+      <img id="panoImgFallback" class="pano-img-fallback hidden" alt="Real VIIT campus photo fallback" />
+      <div id="panoTxLayer" class="pano-tx-layer" aria-hidden="true"></div>
+      <div id="panoRedactedPanel" class="pano-redacted hidden" role="status" aria-live="polite">
+        <div class="pano-redacted-card glass-card">
+          <span class="tag-badge badge-rest">RESTRICTED · REDACTED</span>
+          <h2 id="panoRedactedTitle">Restricted Area</h2>
+          <p id="panoRedactedDesc">Restricted area — authorized personnel only.</p>
+          <div id="panoRedactedNote" class="rd-note rd-note-rest">Access restricted. Panorama, exact coordinates, and internal details are hidden.</div>
+        </div>
+      </div>
+      <div id="panoUnavailablePanel" class="pano-unavailable hidden" role="status" aria-live="polite">
+        <div class="pano-unavailable-card glass-card">
+          <span class="tag-badge badge-unavail">360° UNAVAILABLE</span>
+          <h2 id="panoUnavailableTitle">Panorama Unavailable</h2>
+          <p id="panoUnavailableDesc">No 360° photo from static/panoramas/ could be loaded for this spot.</p>
+        </div>
+      </div>
+
+      <!-- Top Room Label & Compact Return Control -->
+      <div class="pano-pov-bar glass-pill">
+        <span class="live-dot cyan-pulse" aria-hidden="true"></span>
+        <span id="panoModeTag" class="ref-tag">360° VIEW</span>
+        <strong id="panoRoomTitle">AB-04</strong>
+        <span class="sep">·</span>
+        <span id="panoPovDir" class="mono pov-dir">POV 0°</span>
+        <button id="povLeftBtn" class="tiny-btn" type="button" title="Rotate photo angle left">⟲</button>
+        <button id="povRightBtn" class="tiny-btn" type="button" title="Rotate photo angle right">⟳</button>
+        <button id="closePanoBtn" class="close-pill-btn" type="button" title="Back to split or 3D view">Split</button>
+      </div>
+
+      <!-- Synchronized Active Route Badge inside Real Viewer -->
+      <div id="panoRouteBadge" class="pano-route-badge glass-pill hidden" role="status">
+        <span class="live-dot cyan-pulse" aria-hidden="true"></span>
+        <span id="panoRouteText">Route active</span>
+      </div>
+
+      <!-- Clean Asphalt-Style Glowing Perspective Chevron Pathway -->
+      <button id="panoPathwayBtn" class="pano-pathway hidden" type="button" title="Click or press W / ↑ to keep walking forward">
+        <div id="panoPathwayInner" class="pano-pathway-inner">
+          <svg viewBox="0 0 220 148" width="220" height="148" aria-hidden="true">
+            <defs>
+              <linearGradient id="pLaneGrad" x1="50%" y1="100%" x2="50%" y2="0%">
+                <stop offset="0%" stop-color="#00B8F4" stop-opacity="0.34"></stop>
+                <stop offset="65%" stop-color="#163A8A" stop-opacity="0.16"></stop>
+                <stop offset="100%" stop-color="#00B8F4" stop-opacity="0"></stop>
+              </linearGradient>
+            </defs>
+            <polygon points="30,148 190,148 140,8 80,8" fill="url(#pLaneGrad)"></polygon>
+            <line x1="30" y1="148" x2="80" y2="8" stroke="rgba(0,184,244,0.58)" stroke-width="2.5"></line>
+            <line x1="190" y1="148" x2="140" y2="8" stroke="rgba(0,184,244,0.58)" stroke-width="2.5"></line>
+            <path class="chev c1" d="M 54,138 L 110,110 L 166,138"></path>
+            <path class="chev c2" d="M 67,106 L 110,82 L 153,106"></path>
+            <path class="chev c3" d="M 78,78 L 110,56 L 142,78"></path>
+            <path class="chev c4" d="M 88,52 L 110,34 L 132,52"></path>
+            <path class="chev c5" d="M 96,28 L 110,14 L 124,28"></path>
+          </svg>
+          <div id="panoPathwayLabel" class="pathway-label">CONTINUE AHEAD</div>
+        </div>
+      </button>
+    </section>
+  </main>
+
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script src="{{ url_for('static', filename='vendor/pannellum.js') }}"></script>
+  <script src="{{ url_for('static', filename='voice_guide.js') }}?v=cn-light-1"></script>
+  <script type="module" src="{{ url_for('static', filename='app.js') }}?v=bim-1"></script>
+  <script>if ("serviceWorker" in navigator) navigator.serviceWorker.register("/sw.js").catch(() => {});</script>
+</body>
+</html>

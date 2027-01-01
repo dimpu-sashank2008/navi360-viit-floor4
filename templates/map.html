@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>CampusNavi — Floor 4 Map &amp; Directions</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23163A8A'/%3E%3Ccircle cx='16' cy='16' r='8' fill='%2300B8F4'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='map.css') }}?v=exec-1" />
+  <script>
+  (function () {
+    try {
+      var q = new URLSearchParams(window.location.search);
+      var rm = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      if (q.get("nosplash") === "1" || rm || window.sessionStorage.getItem("campusnavi_splash_seen") === "1") {
+        document.documentElement.classList.add("cn-no-splash");
+      }
+    } catch (e) {}
+  })();
+  </script>
+</head>
+<body>
+  <!-- Fast, Skippable CampusNavi Startup Splash -->
+  <div id="cnSplash" class="cn-splash" role="status" aria-live="polite" aria-label="CampusNavi, 360 degree Floor 4 VIIT">
+    <div class="cn-splash-stage">
+      <div class="cn-splash-orbit" aria-hidden="true">
+        <svg class="cn-splash-ring" viewBox="0 0 180 180">
+          <defs>
+            <linearGradient id="cnRingGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#22d3ee"></stop>
+              <stop offset="55%" stop-color="#38bdf8"></stop>
+              <stop offset="100%" stop-color="#2563eb"></stop>
+            </linearGradient>
+          </defs>
+          <circle class="cn-splash-ring-bg" cx="90" cy="90" r="78"></circle>
+          <circle class="cn-splash-ring-sweep" cx="90" cy="90" r="78"></circle>
+        </svg>
+        <div class="cn-splash-beacon-arm"></div>
+        <div class="cn-splash-ping"></div>
+        <img class="cn-splash-mark" src="/static/campusnavi-mark.png" alt="" width="112" height="112" decoding="async" fetchpriority="high" />
+      </div>
+      <div class="cn-splash-wordmark">Campus<span>Navi</span></div>
+      <p class="cn-splash-sublabel">360&deg; Floor 4 &middot; VIIT</p>
+    </div>
+    <span class="cn-splash-skip" aria-hidden="true">Tap or press Esc to skip</span>
+  </div>
+  <script>
+  (function () {
+    var el = document.getElementById("cnSplash");
+    if (!el) return;
+    if (document.documentElement.classList.contains("cn-no-splash")) {
+      el.remove();
+      return;
+    }
+    try { window.sessionStorage.setItem("campusnavi_splash_seen", "1"); } catch (e) {}
+    var done = false;
+    var exitTimer = 0;
+    var hardTimer = 0;
+    var removeTimer = 0;
+    function cleanup() {
+      window.removeEventListener("keydown", onKey);
+      el.removeEventListener("click", skipNow);
+      el.removeEventListener("pointerdown", skipNow);
+      window.clearTimeout(exitTimer);
+      window.clearTimeout(hardTimer);
+      window.clearTimeout(removeTimer);
+    }
+    function dismiss(fast) {
+      if (done) return;
+      done = true;
+      el.setAttribute("aria-hidden", "true");
+      el.classList.add(fast ? "cn-splash--fast-out" : "cn-splash--out");
+      window.clearTimeout(exitTimer);
+      window.clearTimeout(hardTimer);
+      removeTimer = window.setTimeout(function () {
+        cleanup();
+        if (el.parentNode) el.parentNode.removeChild(el);
+      }, fast ? 180 : 300);
+    }
+    function skipNow() { dismiss(true); }
+    function onKey(ev) { if (ev.key === "Escape") dismiss(true); }
+    el.addEventListener("click", skipNow, { passive: true });
+    el.addEventListener("pointerdown", skipNow, { passive: true });
+    window.addEventListener("keydown", onKey);
+    exitTimer = window.setTimeout(function () { dismiss(false); }, 900);
+    hardTimer = window.setTimeout(function () {
+      cleanup();
+      if (el.parentNode) el.parentNode.removeChild(el);
+    }, 1500);
+  })();
+  </script>
+
+  <!-- Offline / Low-Signal Status Banner -->
+  <div id="netBanner" class="net-banner hidden" role="status" aria-live="polite">
+    <span id="netBannerText">Offline / low-signal mode — using cached map &amp; routes</span>
+  </div>
+
+  <!-- Restrained Executive Trust & Status Bar -->
+  <div id="mapTrustBar" class="map-trust-bar" aria-label="Pilot status and proposal mode">
+    <span class="mt-pill mt-award">AGENTIX 2K26 · 1st Place Pilot</span>
+    <span id="mapStatusChip" class="mt-pill mt-status" role="status" aria-live="polite">
+      <i class="mt-status-dot" aria-hidden="true"></i>
+      <span id="mapStatusText">Live</span>
+    </span>
+    <button id="mapProposalBtn" class="mt-pill mt-toggle" type="button" aria-pressed="false" aria-controls="mapProposalCard">
+      Proposal Mode
+    </button>
+  </div>
+
+  <!-- Campus Proposal Mode Summary Card (OFF by default) -->
+  <aside id="mapProposalCard" class="map-proposal-card glass-card hidden" role="region" aria-label="Campus Proposal Mode overview">
+    <div class="mp-head">
+      <div>
+        <span class="mp-kicker">EXECUTIVE PILOT SNAPSHOT</span>
+        <h2>Navi360 · VIIT Floor 4</h2>
+      </div>
+      <button id="mapProposalClose" class="mini-btn" type="button" aria-label="Close proposal mode">&times;</button>
+    </div>
+    <div class="mp-grid">
+      <div class="mp-stat"><strong id="mpNodesCount">74</strong><span>Mapped walkway nodes</span></div>
+      <div class="mp-stat"><strong id="mpRoomsCount">36</strong><span>Rooms &amp; hubs</span></div>
+      <div class="mp-stat"><strong>Offline</strong><span>Cached on device</span></div>
+      <div class="mp-stat"><strong>$0/mo</strong><span>No SaaS lock-in</span></div>
+    </div>
+    <ul class="mp-list">
+      <li>Privacy-first: restricted areas hide panoramas, coordinates &amp; notes.</li>
+      <li>QR check-in launches in any mobile browser — no app install needed.</li>
+      <li>Live corridor closures auto-route visitors onto open alternate paths.</li>
+    </ul>
+    <button id="mapProposalReset" class="btn-primary mp-btn" type="button">Return to Visitor View</button>
+  </aside>
+
+  <!-- Single Floating Top Bar: Back + Search Pill + "More" Menu -->
+  <header class="map-top">
+    <div class="map-top-left">
+      <a href="/" class="brand glass-pill" title="Back to 3D &amp; 360° Split view">
+        <span class="dot-cyan" aria-hidden="true"></span>
+        <strong>&larr; 3D</strong>
+      </a>
+
+      <span id="mapHerePill" class="map-here-pill glass-pill" title="Current starting room">Floor 4 · AB-04</span>
+
+      <div class="field search-field-wrap glass-pill">
+        <input id="searchInput" type="search" placeholder="Where to? Room or lift…" autocomplete="off" aria-label="Where to? Search rooms" />
+        <button
+          id="searchVoiceBtn"
+          class="map-voice-btn"
+          type="button"
+          aria-pressed="false"
+          aria-label="Voice Search"
+          title="Voice Search"
+        >
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="9" y="2" width="6" height="12" rx="3"></rect>
+            <path d="M5 10a7 7 0 0 0 14 0"></path>
+            <line x1="12" y1="17" x2="12" y2="22"></line>
+            <line x1="8" y1="22" x2="16" y2="22"></line>
+          </svg>
+        </button>
+        <button id="searchClearBtn" class="map-clear-btn hidden" type="button" aria-label="Clear search">&times;</button>
+      </div>
+    </div>
+
+    <div class="map-more-wrap">
+      <button id="mapMoreBtn" class="nav-chip more-btn glass-pill" type="button" aria-expanded="false" aria-controls="mapMoreDrawer" title="Filters, voice guide, links &amp; admin">
+        <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+          <line x1="4" y1="7" x2="20" y2="7"></line>
+          <line x1="4" y1="12" x2="20" y2="12"></line>
+          <line x1="4" y1="17" x2="20" y2="17"></line>
+        </svg>
+        <span>More</span>
+      </button>
+
+      <div id="mapMoreDrawer" class="map-more-drawer glass-card hidden" role="dialog" aria-label="Filters, voice guide, and views">
+        <div class="mm-head">
+          <strong>Map Menu</strong>
+          <button id="mapMoreCloseBtn" class="mini-btn" type="button" aria-label="Close menu">&times;</button>
+        </div>
+
+        <div class="mm-sec">
+          <div class="mm-lbl">Explore Views</div>
+          <nav class="mm-links" aria-label="Primary views">
+            <a href="/" class="nav-chip">3D Twin Split</a>
+            <a href="/tour" class="nav-chip">360° Tour</a>
+            <a href="/qr" class="nav-chip">QR Sheet</a>
+            <a href="/admin" class="nav-chip nav-chip-warn">Admin</a>
+          </nav>
+        </div>
+
+        <div class="mm-sec">
+          <div class="mm-lbl">Filter by Place Type</div>
+          <div id="catChips" class="chip-row" role="group" aria-label="Filter rooms by category">
+            <button class="chip active" data-cat="all" type="button">All</button>
+            <button class="chip" data-cat="lecture" type="button">Lecture</button>
+            <button class="chip" data-cat="lab" type="button">Labs</button>
+            <button class="chip" data-cat="staff" type="button">Staff</button>
+            <button class="chip" data-cat="hub" type="button">Hubs</button>
+            <button class="chip" data-cat="toilet" type="button">Restroom</button>
+          </div>
+        </div>
+
+        <div class="mm-sec">
+          <div class="mm-lbl">Voice &amp; Audio Guide</div>
+          <section id="voiceBar" class="voice-bar" aria-label="Voice assistant and voice search">
+            <div class="va-row">
+              <button id="voiceMicBtn" class="va-btn va-mic" type="button" aria-pressed="false" title="Speak a room or command">
+                <svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="9" y="2" width="6" height="12" rx="3"></rect>
+                  <path d="M5 10a7 7 0 0 0 14 0"></path>
+                  <line x1="12" y1="17" x2="12" y2="22"></line>
+                  <line x1="8" y1="22" x2="16" y2="22"></line>
+                </svg>
+                <span class="va-lbl">Speak</span>
+              </button>
+              <button id="voiceToggleBtn" class="va-btn" type="button" aria-pressed="true" title="Turn spoken directions on or off">
+                <span class="va-lbl">Voice On</span>
+              </button>
+              <button id="voiceChimesBtn" class="va-btn" type="button" aria-pressed="true" title="Turn turn chimes on or off">
+                <span class="va-lbl">Chimes On</span>
+              </button>
+              <button id="voiceRepeatBtn" class="va-btn" type="button" title="Repeat last instruction">
+                <span class="va-lbl">Repeat</span>
+              </button>
+            </div>
+            <div id="voiceCaption" class="va-caption" role="status" aria-live="polite">Voice guide ready. Tap Speak or try a shortcut.</div>
+            <div class="va-chips" role="group" aria-label="Quick voice shortcuts">
+              <button class="va-chip" type="button" data-voice-cmd="Step-free to Abdul Kalam Center">Step-free to Kalam Center</button>
+              <button class="va-chip" type="button" data-voice-cmd="Nearest lift">Nearest lift</button>
+              <button class="va-chip" type="button" data-voice-cmd="Repeat directions">Repeat</button>
+            </div>
+          </section>
+        </div>
+
+        <p class="mm-proto-note">VIIT Floor-4 prototype · Position is anchored by QR check-in or manual selection.</p>
+      </div>
+    </div>
+  </header>
+
+  <main class="map-shell">
+    <!-- Collapsible Route & Directory Panel (slim left card on desktop, bottom sheet on mobile) -->
+    <aside id="sidePanel" class="panel glass-card" aria-label="Directions and rooms">
+      <div class="panel-head-mobile">
+        <span class="panel-kicker">DIRECTIONS</span>
+        <button id="togglePanelBtn" class="mini-btn" type="button">Hide</button>
+      </div>
+
+      <!-- Route Planner -->
+      <div class="route-box">
+        <label class="field-lbl" for="fromSelect">From (You are here)</label>
+        <select id="fromSelect" aria-label="Starting room"></select>
+
+        <label class="field-lbl" for="toSelect">To (Destination)</label>
+        <select id="toSelect" aria-label="Destination room"></select>
+
+        <div class="mode-row" role="group" aria-label="Route preference">
+          <button class="mode-btn active" data-mode="step_free" type="button">Step-Free</button>
+          <button class="mode-btn" data-mode="balanced" type="button">Balanced</button>
+          <button class="mode-btn" data-mode="fastest" type="button">Fastest</button>
+        </div>
+
+        <label class="acc-toggle">
+          <input id="accCheck" type="checkbox" checked />
+          <span>Avoid stairs (accessible path)</span>
+        </label>
+
+        <details class="map-speed-details">
+          <summary>Walking pace &amp; timing</summary>
+          <div class="speed-box" role="group" aria-label="Walking speed">
+            <div class="speed-head">
+              <span>Walking Speed</span>
+              <span id="walkSpeedVal" class="speed-val mono">1.3 m/s · Normal</span>
+            </div>
+            <div class="speed-presets">
+              <button class="speed-btn" data-speed="0.8" type="button">Slow</button>
+              <button class="speed-btn active" data-speed="1.3" type="button">Normal</button>
+              <button class="speed-btn" data-speed="1.8" type="button">Brisk</button>
+              <button class="speed-btn" data-speed="3.5" type="button">Demo</button>
+            </div>
+            <input id="walkSpeedSlider" class="speed-slider" type="range" min="0.5" max="4.5" step="0.1" value="1.3" aria-label="Walking speed in meters per second" />
+          </div>
+        </details>
+
+        <div class="btn-row">
+          <button id="routeBtn" class="btn-primary" type="button">Start Route</button>
+          <button id="openTourFromStart" class="btn-ghost" type="button" title="Open 360° view at starting room">Open 360°</button>
+        </div>
+      </div>
+
+      <!-- Route Summary & Turn-by-Turn Steps -->
+      <section id="routeSummary" class="summary-card hidden" aria-live="polite">
+        <div class="sum-head">
+          <span id="sumDist" class="sum-big">0 m</span>
+          <span id="sumTime" class="sum-sub mono">~0 s</span>
+          <span id="sumTag" class="badge badge-info">Step-Free</span>
+        </div>
+        <div id="sumNotice" class="sum-notice hidden"></div>
+        <ol id="turnList" class="turn-list"></ol>
+      </section>
+
+      <!-- Filtered Room List -->
+      <section class="rooms-sec">
+        <div class="sec-head">
+          <span>PLACES</span>
+          <span id="roomCount" class="mono">0</span>
+        </div>
+        <div id="closureBanner" class="closure-note hidden"></div>
+        <ul id="roomList" class="room-list"></ul>
+      </section>
+      <p class="panel-proto-foot">Floor-4 prototype · QR / landmark-anchored positioning</p>
+    </aside>
+
+    <!-- Primary Full-Bleed Interactive Floor-Plan Canvas -->
+    <section class="canvas-wrap" aria-label="Interactive VIIT Fourth Floor plan">
+      <div id="viewport" class="viewport">
+        <svg id="floorSvg" viewBox="0 0 1000 1000" preserveAspectRatio="none" role="img" aria-label="VIIT Fourth Floor plan with clickable rooms and 3.66m corridor walking routes">
+          <image href="/static/floor4_plan.jpg" x="0" y="0" width="1000" height="1000" preserveAspectRatio="none" />
+          <g id="svgCorridors"></g>
+          <g id="svgEdges"></g>
+          <path id="svgRoute" fill="none" />
+          <g id="svgNodes"></g>
+        </svg>
+      </div>
+
+      <!-- Zoom Controls -->
+      <div class="zoom-bar glass-pill">
+        <button id="zoomInBtn" type="button" title="Zoom in" aria-label="Zoom in">+</button>
+        <button id="zoomOutBtn" type="button" title="Zoom out" aria-label="Zoom out">&minus;</button>
+        <button id="zoomResetBtn" type="button" title="Reset view">Fit</button>
+      </div>
+
+      <!-- Legend -->
+      <div class="legend glass-card">
+        <span><i class="lg lg-walkway"></i>3.66m Walkway</span>
+        <span><i class="lg lg-start"></i>Start</span>
+        <span><i class="lg lg-dest"></i>Destination</span>
+        <span><i class="lg lg-route"></i>Route</span>
+        <span><i class="lg lg-block"></i>Blocked</span>
+        <span><i class="lg lg-rest"></i>Restricted</span>
+      </div>
+
+      <!-- Selected Room Floating Card -->
+      <div id="roomCard" class="room-card glass-card hidden">
+        <div class="rc-top">
+          <span id="rcBlock" class="rc-block"></span>
+          <button id="rcClose" class="mini-btn" type="button" aria-label="Close room details">&times;</button>
+        </div>
+        <h2 id="rcTitle"></h2>
+        <div id="rcBadges" class="rc-badges"></div>
+        <p id="rcDesc"></p>
+        <div id="rcNote" class="rc-note hidden"></div>
+        <div class="rc-actions">
+          <button id="rcSetStart" class="btn-ghost" type="button">Set Start</button>
+          <button id="rcSetDest" class="btn-primary" type="button">Route Here</button>
+          <a id="rcTourLink" class="btn-ghost btn-link" href="/tour">360° Here</a>
+        </div>
+      </div>
+
+      <!-- Calm High-Contrast Closure / Reroute Banner -->
+      <div id="mapClosureAlert" class="map-closure-alert glass-card hidden" role="status" aria-live="polite">
+        <div class="mca-copy">
+          <strong id="mapClosureTitle">Corridor closed</strong>
+          <span id="mapClosureDesc">Routes avoid closed corridors automatically.</span>
+        </div>
+        <button id="mapAltRouteBtn" class="mca-btn" type="button">Alternate Route</button>
+      </div>
+
+      <!-- One-Tap Quick Destination Chips (Thumb Zone) -->
+      <div id="mapQuickChips" class="map-quick-chips" role="group" aria-label="Quick campus destinations">
+        <button class="mq-chip" type="button" data-quick="restroom">Restrooms</button>
+        <button class="mq-chip" type="button" data-quick="lift">Lift</button>
+        <button class="mq-chip" type="button" data-quick="exit">Exit</button>
+        <button class="mq-chip" type="button" data-quick="hall">Main Hall</button>
+        <button id="mapShareQrBtn" class="mq-chip mq-qr" type="button" aria-expanded="false" aria-controls="mapQrSheet">Share QR</button>
+      </div>
+
+      <!-- Share / Scan QR Bottom Sheet -->
+      <div id="mapQrSheet" class="map-qr-sheet glass-card hidden" role="dialog" aria-label="Share or scan QR">
+        <div class="mm-head">
+          <strong id="mapQrTitle">Share / Scan QR</strong>
+          <button id="mapQrClose" class="mini-btn" type="button" aria-label="Close QR sheet">&times;</button>
+        </div>
+        <div class="mqr-box">
+          <img id="mapQrImg" src="/api/qr/AB-04.png?view=map" alt="QR code for starting location" width="144" height="144" />
+        </div>
+        <div id="mapQrUrl" class="mqr-url mono">/loc/AB-04?view=map</div>
+        <div class="mqr-actions">
+          <button id="mapQrCopy" class="btn-primary" type="button">Copy Link</button>
+          <a href="/qr" class="btn-ghost btn-link">All QR Codes</a>
+        </div>
+      </div>
+
+      <!-- Mobile Floating Button to Re-open Panel -->
+      <button id="openPanelFab" class="panel-fab glass-pill hidden" type="button">Directions</button>
+    </section>
+  </main>
+
+  <div id="toast" class="toast glass-pill hidden" role="status" aria-live="polite"></div>
+
+  <script src="{{ url_for('static', filename='voice_guide.js') }}?v=cn-light-1"></script>
+  <script src="{{ url_for('static', filename='map.js') }}?v=exec-1"></script>
+</body>
+</html>

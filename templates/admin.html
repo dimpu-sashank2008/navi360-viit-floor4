@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CampusNavi — Floor 4 Admin Console</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23163A8A'/%3E%3Ccircle cx='16' cy='16' r='8' fill='%2300B8F4'/%3E%3C/svg%3E" />
+  <style>
+    :root { --bg:#F4F7FB; --card:#FFFFFF; --border:rgba(22,58,138,.14); --text:#0F172A; --muted:#475569; --navy:#163A8A; --cyan:#00B8F4; --orange:#ff4d00; --purple:#7c3aed; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; padding: 16px; }
+    .wrap { max-width: 1120px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px; }
+    header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px; background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 12px 16px; box-shadow: 0 8px 24px rgba(15,23,42,.06); }
+    header h1 { margin: 0; font-size: 17px; color: var(--navy); }
+    .links { display: flex; gap: 8px; flex-wrap: wrap; }
+    .btn { border: 1px solid var(--border); background: #EBF0F7; color: var(--navy); border-radius: 999px; padding: 7px 13px; font-size: 12px; font-weight: 700; cursor: pointer; text-decoration: none; }
+    .btn-primary { background: var(--navy); color: #ffffff; border-color: var(--navy); }
+    .btn-orange { background: rgba(255,77,0,.12); border-color: rgba(255,77,0,.55); color: #c2410c; }
+    .btn-danger { background: rgba(239,68,68,.12); border-color: rgba(239,68,68,.5); color: #b91c1c; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 16px; box-shadow: 0 6px 18px rgba(15,23,42,.05); }
+    .grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px; }
+    label { display: block; font-size: 11px; color: var(--muted); font-weight: 700; margin: 8px 0 4px; }
+    input, select, textarea { width: 100%; background: #F4F7FB; border: 1px solid var(--border); color: var(--text); border-radius: 9px; padding: 8px 10px; font-size: 13px; outline: none; }
+    select option { background: #FFFFFF; color: #0F172A; }
+    input:focus, select:focus, textarea:focus { border-color: var(--cyan); }
+    .row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .checks { display: flex; gap: 16px; margin: 10px 0; }
+    .checks label { display: inline-flex; align-items: center; gap: 6px; margin: 0; font-size: 12.5px; color: var(--text); cursor: pointer; }
+    .checks input { width: 16px; height: 16px; accent-color: var(--orange); }
+    .list { max-height: 420px; overflow-y: auto; display: flex; flex-direction: column; gap: 6px; margin-top: 10px; }
+    .item { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 8px 10px; border-radius: 10px; background: #F4F7FB; border: 1px solid rgba(22,58,138,.1); font-size: 12.5px; }
+    .item-sub { font-size: 11px; color: var(--muted); }
+    .pill { font-size: 10px; font-weight: 800; padding: 2px 7px; border-radius: 999px; text-transform: uppercase; }
+    .pill-closed { background: rgba(255,77,0,.14); color: #c2410c; border: 1px solid rgba(255,77,0,.45); }
+    .pill-rest { background: rgba(124,58,237,.12); color: #6d28d9; border: 1px solid rgba(124,58,237,.4); }
+    .hidden { display: none !important; }
+    .status { font-size: 12px; color: var(--navy); font-weight: 700; min-height: 18px; }
+    .hint { font-size: 11.5px; color: var(--muted); line-height: 1.4; }
+    .auth-box { max-width: 420px; margin: 60px auto; text-align: center; }
+    @media (max-width: 640px) { .row { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1>VIIT Floor-4 · Admin Closures &amp; Room CRUD</h1>
+        <div class="hint">Atomic persistence to <code>data/admin_state.json</code> · Public APIs auto-redact restricted rooms</div>
+      </div>
+      <div class="links">
+        <a class="btn" href="/map">Floor Map</a>
+        <a class="btn" href="/tour">360° Tour</a>
+        <a class="btn" href="/qr">QR Sheet</a>
+        <a class="btn" href="/">3D Twin</a>
+        <button id="logoutBtn" class="btn btn-danger hidden" type="button">Sign Out</button>
+      </div>
+    </header>
+
+    <!-- Auth Gate -->
+    <section id="authCard" class="card auth-box">
+      <h2 style="margin-top:0;">Admin Sign-In</h2>
+      <p class="hint">Token is read strictly from the <code>NAV_ADMIN_TOKEN</code> environment variable. Set it before starting the server and enter it below.</p>
+      <input id="tokenInput" type="password" placeholder="Enter NAV_ADMIN_TOKEN" autocomplete="off" />
+      <div style="margin-top:12px;">
+        <button id="loginBtn" class="btn btn-primary" type="button">Unlock Admin Console</button>
+      </div>
+      <div id="authErr" class="hint" style="color:#fca5a5;margin-top:8px;"></div>
+    </section>
+
+    <!-- Main Admin Console -->
+    <div id="adminBody" class="hidden">
+      <div class="status" id="statusMsg"></div>
+
+      <div class="grid2">
+        <!-- Edit Existing / Custom Room -->
+        <section class="card">
+          <h2 style="margin-top:0;font-size:15px;">Edit Room / Closure / Redaction</h2>
+          <label for="editRoomSelect">Select Room</label>
+          <select id="editRoomSelect"></select>
+          <div class="row">
+            <div><label for="eName">Display Name</label><input id="eName" /></div>
+            <div><label for="eShort">Short Label</label><input id="eShort" /></div>
+          </div>
+          <div class="row">
+            <div><label for="eBlock">Block</label><select id="eBlock"></select></div>
+            <div><label for="eType">Room Type</label><input id="eType" /></div>
+          </div>
+          <label for="eDesc">Public Description</label>
+          <textarea id="eDesc" rows="2"></textarea>
+          <label for="ePublicNote">Public Closure / Help Note</label>
+          <input id="ePublicNote" placeholder="e.g. Moved to C-42 for exam session" />
+          <label for="eInternalNote">Internal Admin Note <span class="hint">(REDACTED on public APIs when Restricted is checked)</span></label>
+          <input id="eInternalNote" placeholder="e.g. Key held by lab assistant / exam papers inside" />
+          <div class="checks">
+            <label><input id="eClosed" type="checkbox" /> Mark Closed</label>
+            <label><input id="eRestricted" type="checkbox" /> Restricted (redact public notes &amp; GPS coords)</label>
+          </div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:8px;">
+            <button id="saveRoomBtn" class="btn btn-primary" type="button">Save Changes</button>
+            <button id="resetRoomBtn" class="btn" type="button">Reset Override</button>
+            <button id="deleteRoomBtn" class="btn btn-danger hidden" type="button">Delete Custom Room</button>
+          </div>
+        </section>
+
+        <!-- Add Custom Room -->
+        <section class="card">
+          <h2 style="margin-top:0;font-size:15px;">Add Custom Room / Event Booth</h2>
+          <div class="row">
+            <div><label for="nId">Unique ID</label><input id="nId" placeholder="DESK_A" /></div>
+            <div><label for="nShort">Short Label</label><input id="nShort" placeholder="Help Desk" /></div>
+          </div>
+          <label for="nName">Full Name</label>
+          <input id="nName" placeholder="AGENTIX 2K26 Registration Desk" />
+          <div class="row">
+            <div><label for="nAnchor">Linked Anchor Node</label><select id="nAnchor"></select></div>
+            <div><label for="nDist">Distance (m)</label><input id="nDist" type="number" min="1" max="50" value="4" /></div>
+          </div>
+          <div class="row">
+            <div><label for="nX">Plan X (0–1000)</label><input id="nX" type="number" min="0" max="1000" value="540" /></div>
+            <div><label for="nY">Plan Y (0–1000)</label><input id="nY" type="number" min="0" max="1000" value="505" /></div>
+          </div>
+          <label for="nType">Category / Type</label>
+          <input id="nType" value="Help Desk" />
+          <label for="nDesc">Description</label>
+          <input id="nDesc" placeholder="Check-in desk beside courtyard." />
+          <div style="margin-top:12px;">
+            <button id="createRoomBtn" class="btn btn-primary" type="button">Create Custom Spot</button>
+          </div>
+        </section>
+      </div>
+
+      <!-- Corridor / Edge Closure Toggles -->
+      <section class="card" style="margin-top:16px;">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;">
+          <h2 style="margin:0;font-size:15px;">Corridor / Edge Block Toggles (<span id="blockedCount">0</span> blocked)</h2>
+          <input id="edgeFilter" placeholder="Filter corridors (e.g. C-41, Lift, G-04)..." style="max-width:280px;" />
+        </div>
+        <p class="hint" style="margin:6px 0 0;">Blocking any corridor immediately removes it from Dijkstra routing on <code>/map</code> and <code>/tour</code> (and flags it red dashed on the plan).</p>
+        <div id="edgeList" class="list"></div>
+      </section>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      "use strict";
+      let token = sessionStorage.getItem("viit_admin_token") || "";
+      let state = null;
+
+      const $ = (id) => document.getElementById(id);
+      const setStatus = (msg, err = false) => {
+        $("statusMsg").style.color = err ? "#b91c1c" : "#163A8A";
+        $("statusMsg").textContent = msg;
+      };
+
+      async function api(url, opts = {}) {
+        const res = await fetch(url, {
+          ...opts,
+          headers: { "Content-Type": "application/json", "X-Admin-Token": token, ...(opts.headers || {}) },
+        });
+        const data = await res.json().catch(() => ({}));
+        if (!res.ok) throw new Error(data.error || `HTTP ${res.status}`);
+        return data;
+      }
+
+      async function loadState(keepRoomId) {
+        state = await api("/api/admin/state");
+        $("authCard").classList.add("hidden");
+        $("adminBody").classList.remove("hidden");
+        $("logoutBtn").classList.remove("hidden");
+
+        // Blocks dropdown
+        $("eBlock").innerHTML = "";
+        (state.blocks || []).forEach((b) => $("eBlock").add(new Option(b, b)));
+
+        // Rooms dropdown
+        const rooms = Object.values(state.nodes).filter((n) => !n.isJunction).sort((a, b) => a.shortName.localeCompare(b.shortName));
+        const sel = $("editRoomSelect");
+        const prev = keepRoomId || sel.value || rooms[0]?.id;
+        sel.innerHTML = "";
+        $("nAnchor").innerHTML = "";
+        rooms.forEach((r) => {
+          const flags = `${r.closed ? " [CLOSED]" : ""}${r.restricted ? " [RESTRICTED]" : ""}${r.isCustom ? " [CUSTOM]" : ""}`;
+          sel.add(new Option(`${r.shortName} · ${r.block}${flags}`, r.id));
+          if (!r.isCustom) $("nAnchor").add(new Option(`${r.shortName} (${r.id})`, r.id));
+        });
+        if (prev && state.nodes[prev]) sel.value = prev;
+        fillRoomForm();
+        renderEdges();
+      }
+
+      function fillRoomForm() {
+        const n = state.nodes[$("editRoomSelect").value];
+        if (!n) return;
+        $("eName").value = n.name || "";
+        $("eShort").value = n.shortName || "";
+        $("eBlock").value = n.block || "";
+        $("eType").value = n.roomType || "";
+        $("eDesc").value = n.description || "";
+        $("ePublicNote").value = n.publicNote || "";
+        $("eInternalNote").value = n.internalNote || "";
+        $("eClosed").checked = Boolean(n.closed);
+        $("eRestricted").checked = Boolean(n.restricted);
+        $("deleteRoomBtn").classList.toggle("hidden", !n.isCustom);
+        $("resetRoomBtn").classList.toggle("hidden", Boolean(n.isCustom));
+      }
+
+      function renderEdges() {
+        const q = $("edgeFilter").value.trim().toLowerCase();
+        const blockedSet = new Set(state.blockedEdges || []);
+        $("blockedCount").textContent = String(blockedSet.size);
+        const list = (state.edges || []).filter((e) => !q || `${e.from} ${e.to} ${e.fromName} ${e.toName}`.toLowerCase().includes(q));
+        $("edgeList").innerHTML = "";
+        list.forEach((e) => {
+          const div = document.createElement("div");
+          div.className = "item";
+          const info = document.createElement("div");
+          const titleEl = document.createElement("strong");
+          titleEl.textContent = `${e.fromName} ↔ ${e.toName}`;
+          info.appendChild(titleEl);
+          if (e.stairs) {
+            const p = document.createElement("span");
+            p.className = "pill pill-closed";
+            p.style.marginLeft = "6px";
+            p.textContent = "Stairs";
+            info.appendChild(p);
+          }
+          if (e.blocked) {
+            const p = document.createElement("span");
+            p.className = "pill pill-closed";
+            p.style.marginLeft = "6px";
+            p.textContent = "Blocked";
+            info.appendChild(p);
+          }
+          const sub = document.createElement("div");
+          sub.className = "item-sub";
+          sub.textContent = `${e.dist_m} m · ${e.corridor_type}`;
+          info.appendChild(sub);
+          div.appendChild(info);
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = e.blocked ? "btn btn-primary" : "btn btn-orange";
+          btn.textContent = e.blocked ? "Re-open" : "Block";
+          btn.onclick = async () => {
+            try {
+              await api("/api/admin/edge/toggle", { method: "POST", body: JSON.stringify({ from: e.from, to: e.to, blocked: !e.blocked }) });
+              setStatus(`${e.blocked ? "Re-opened" : "Blocked"} ${e.fromName} ↔ ${e.toName} (saved atomically).`);
+              await loadState();
+            } catch (err) { setStatus(err.message, true); }
+          };
+          div.appendChild(btn);
+          $("edgeList").appendChild(div);
+        });
+      }
+
+      $("loginBtn").onclick = async () => {
+        token = $("tokenInput").value.trim();
+        $("authErr").textContent = "";
+        try {
+          await loadState();
+          sessionStorage.setItem("viit_admin_token", token);
+        } catch (err) {
+          $("authErr").textContent = `Auth failed: ${err.message}`;
+        }
+      };
+      $("tokenInput").addEventListener("keydown", (ev) => {
+        if (ev.key === "Enter") $("loginBtn").click();
+      });
+      $("logoutBtn").onclick = () => {
+        token = "";
+        state = null;
+        sessionStorage.removeItem("viit_admin_token");
+        $("tokenInput").value = "";
+        $("adminBody").classList.add("hidden");
+        $("logoutBtn").classList.add("hidden");
+        $("authCard").classList.remove("hidden");
+        setStatus("");
+      };
+
+      $("editRoomSelect").onchange = fillRoomForm;
+      $("edgeFilter").oninput = renderEdges;
+
+      $("saveRoomBtn").onclick = async () => {
+        const id = $("editRoomSelect").value;
+        try {
+          await api(`/api/admin/room/${encodeURIComponent(id)}`, {
+            method: "PUT",
+            body: JSON.stringify({
+              name: $("eName").value,
+              shortName: $("eShort").value,
+              block: $("eBlock").value,
+              roomType: $("eType").value,
+              description: $("eDesc").value,
+              publicNote: $("ePublicNote").value,
+              internalNote: $("eInternalNote").value,
+              closed: $("eClosed").checked,
+              restricted: $("eRestricted").checked,
+            }),
+          });
+          setStatus(`Saved ${id} atomically.`);
+          await loadState(id);
+        } catch (err) { setStatus(err.message, true); }
+      };
+
+      $("resetRoomBtn").onclick = async () => {
+        const id = $("editRoomSelect").value;
+        try {
+          await api(`/api/admin/room/${encodeURIComponent(id)}/reset`, { method: "POST" });
+          setStatus(`Reset ${id} to base floor4_graph.json defaults.`);
+          await loadState(id);
+        } catch (err) { setStatus(err.message, true); }
+      };
+
+      $("deleteRoomBtn").onclick = async () => {
+        const id = $("editRoomSelect").value;
+        try {
+          await api(`/api/admin/room/${encodeURIComponent(id)}`, { method: "DELETE" });
+          setStatus(`Deleted custom room ${id}.`);
+          await loadState();
+        } catch (err) { setStatus(err.message, true); }
+      };
+
+      $("createRoomBtn").onclick = async () => {
+        try {
+          const res = await api("/api/admin/room", {
+            method: "POST",
+            body: JSON.stringify({
+              id: $("nId").value,
+              shortName: $("nShort").value,
+              name: $("nName").value,
+              anchorId: $("nAnchor").value,
+              dist_m: Number($("nDist").value) || 4,
+              x: Number($("nX").value),
+              y: Number($("nY").value),
+              roomType: $("nType").value,
+              description: $("nDesc").value,
+            }),
+          });
+          setStatus(`Created custom spot ${res.id}!`);
+          $("nId").value = ""; $("nName").value = ""; $("nShort").value = "";
+          await loadState(res.id);
+        } catch (err) { setStatus(err.message, true); }
+      };
+
+      if (token) {
+        loadState().catch(() => { sessionStorage.removeItem("viit_admin_token"); });
+      }
+    })();
+  </script>
+</body>
+</html>

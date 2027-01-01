@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CampusNavi — Floor 4 Printable QR Check-In Cards</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23163A8A'/%3E%3Ccircle cx='16' cy='16' r='8' fill='%2300B8F4'/%3E%3C/svg%3E" />
+  <style>
+    :root { --bg:#F4F7FB; --card:#FFFFFF; --border:rgba(22,58,138,.14); --text:#0F172A; --muted:#475569; --navy:#163A8A; --cyan:#00B8F4; }
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 20px; background: var(--bg); color: var(--text); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    .toolbar { max-width: 980px; margin: 0 auto 14px; display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 12px 16px; box-shadow: 0 8px 24px rgba(15,23,42,.06); }
+    .toolbar h1 { margin: 0; font-size: 16px; color: var(--navy); }
+    .lan-banner { max-width: 980px; margin: 0 auto 18px; display: flex; flex-wrap: wrap; gap: 8px 14px; align-items: center; justify-content: space-between; background: #FFFFFF; border: 1px solid rgba(0, 184, 244, .45); border-radius: 14px; padding: 10px 14px; font-size: 12.5px; color: var(--muted); }
+    .lan-banner.is-warn { border-color: rgba(245, 158, 11, .65); background: #FFFBEB; color: #92400E; }
+    .lan-banner strong { color: var(--text); }
+    .lan-pill { display: inline-flex; align-items: center; gap: 6px; padding: 2px 8px; border-radius: 999px; font-size: 10.5px; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; background: rgba(0, 184, 244, .14); color: var(--navy); border: 1px solid rgba(0, 184, 244, .45); }
+    .lan-banner code { font-family: ui-monospace, monospace; color: var(--navy); background: #EBF0F7; padding: 1px 6px; border-radius: 6px; }
+    .base-form { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
+    .base-form input { background: #F4F7FB; border: 1px solid var(--border); color: var(--text); padding: 7px 10px; border-radius: 8px; width: 240px; font-size: 13px; }
+    .btn { border: 1px solid var(--border); background: #EBF0F7; color: var(--navy); padding: 7px 12px; border-radius: 999px; font-size: 12px; font-weight: 700; cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; }
+    .btn-primary { background: var(--navy); color: #ffffff; border-color: var(--navy); }
+    .btn-primary:hover { background: #1E40AF; }
+    .grid { max-width: 980px; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+    .qr-card { background: #ffffff; color: #0F172A; border-radius: 16px; padding: 18px; text-align: center; border: 1.5px solid rgba(22,58,138,.2); box-shadow: 0 8px 20px rgba(15,23,42,.05); break-inside: avoid; }
+    .qr-kicker { font-size: 10px; font-weight: 800; letter-spacing: .1em; color: var(--navy); text-transform: uppercase; }
+    .qr-card h2 { margin: 6px 0 2px; font-size: 20px; }
+    .qr-sub { font-size: 12px; color: #475569; margin-bottom: 12px; }
+    .qr-card img { width: 196px; height: 196px; display: block; margin: 0 auto 10px; image-rendering: pixelated; }
+    .qr-url { font-family: ui-monospace, monospace; font-size: 11px; color: #334155; word-break: break-all; margin-bottom: 8px; }
+    .qr-links { display: flex; gap: 6px; justify-content: center; }
+    .qr-links a { font-size: 11px; font-weight: 700; color: #0f172a; background: #e2e8f0; padding: 4px 10px; border-radius: 999px; text-decoration: none; }
+    @media print {
+      body { background: #fff; color: #000; padding: 8px; }
+      .toolbar, .lan-banner, .qr-links { display: none !important; }
+      .grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
+      .qr-card { border: 1.5px solid #000; box-shadow: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="toolbar">
+    <div>
+      <h1>AGENTIX 2K26 · Printable Floor-4 QR Check-In Cards</h1>
+      <div style="font-size:12px;color:var(--muted);">Generated 100% offline with local Python <code>qrcode</code></div>
+    </div>
+    <form class="base-form" method="get" action="/qr">
+      <input type="text" name="base" value="{{ base_url }}" placeholder="http://192.168.x.x:5000" aria-label="Base URL for QR links" />
+      <button class="btn" type="submit">Update URL</button>
+      <button class="btn btn-primary" type="button" onclick="window.print()">Print Sheet</button>
+      <a class="btn" href="/">3D Twin Split</a>
+      <a class="btn" href="/map">Map</a>
+      <a class="btn" href="/tour">360° Tour</a>
+    </form>
+  </div>
+
+  <div class="lan-banner{% if is_loopback or invalid_base %} is-warn{% endif %}" role="status">
+    <div style="display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;">
+      <span class="lan-pill">{{ base_source }}</span>
+      <span>Active QR URL: <code>{{ base_url }}</code></span>
+      {% if lan_ip %}
+      <span>· Active LAN IP: <code>{{ lan_ip }}</code></span>
+      {% endif %}
+      {% if invalid_base %}
+      <span>· Ignored invalid <code>?base=</code> override.</span>
+      {% elif is_loopback and lan_url %}
+      <span>· Loopback link won't open on phones — switch to <code>{{ lan_url }}</code>.</span>
+      {% endif %}
+      <span>· Switching Wi-Fi or hotspot networks changes the IP — update <code>NAV_QR_BASE_URL</code> (or the URL box above) and reprint.</span>
+    </div>
+    {% if lan_url and base_url != lan_url %}
+    <a class="btn btn-primary" href="/qr?base={{ lan_url | urlencode }}">Use LAN URL</a>
+    {% endif %}
+  </div>
+
+  <div class="grid">
+    {% for s in spots %}
+    <article class="qr-card">
+      <div class="qr-kicker">VIIT Floor-4 · Scan to Navigate</div>
+      <h2>{{ s.shortName }}</h2>
+      <div class="qr-sub">{{ s.name }} · {{ s.block }}</div>
+      <img src="/api/qr/{{ s.id }}.png?base={{ base_url | urlencode }}" alt="QR code for {{ s.name }}" />
+      <div class="qr-url">{{ s.locUrl }}</div>
+      <div class="qr-links">
+        <a href="/loc/{{ s.id }}">Open 3D Split</a>
+        <a href="/loc/{{ s.id }}?view=tour">360° Tour</a>
+        <a href="/loc/{{ s.id }}?view=map">Open Map</a>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+</body>
+</html>

@@ -1,0 +1,6190 @@
+{
+  "generatedAt": "2026-12-31T22:31:58",
+  "sourceDir": "C:\\Users\\dimpu\\Downloads",
+  "pattern": "IMG_20261230_*.jpg",
+  "mode": "upgrade-live-matched",
+  "targetSize": "2048x1024",
+  "wrapBlendEnabled": true,
+  "featherPx": 14,
+  "heroProtectedNodes": [
+    "AB-04",
+    "C-43",
+    "COURTYARD",
+    "LIFT",
+    "MEETING_HALL"
+  ],
+  "summary": {
+    "totalCaptures": 64,
+    "ultraWide": 36,
+    "wide": 23,
+    "equirect": 1,
+    "skippedNonPano": 4,
+    "xmpTaggedCount": 0,
+    "stagedTotal": 60,
+    "stagedValid": 60,
+    "liveTourTotal": 36,
+    "liveTourValid": 36,
+    "liveFilesUpgraded": 36,
+    "applied": 0,
+    "blockedHero": 0
+  },
+  "contactSheets": [],
+  "stockFilesAudit": {
+    "ai_block.jpg": {
+      "valid": false,
+      "width": 4096,
+      "height": 2048,
+      "format": "JPEG",
+      "mode": "RGB",
+      "bytes": 2295287,
+      "lumaMean": 84.4,
+      "lumaStd": 38.5,
+      "issues": [
+        "dims=4096x2048 (expected 2048x1024)"
+      ]
+    },
+    "auditorium.jpg": {
+      "valid": false,
+      "width": 4096,
+      "height": 2048,
+      "format": "JPEG",
+      "mode": "RGB",
+      "bytes": 1704869,
+      "lumaMean": 96.3,
+      "lumaStd": 34.1,
+      "issues": [
+        "dims=4096x2048 (expected 2048x1024)"
+      ]
+    },
+    "central_library.jpg": {
+      "valid": false,
+      "width": 4096,
+      "height": 2048,
+      "format": "JPEG",
+      "mode": "RGB",
+      "bytes": 1622361,
+      "lumaMean": 97.7,
+      "lumaStd": 36.6,
+      "issues": [
+        "dims=4096x2048 (expected 2048x1024)"
+      ]
+    },
+    "central_quad.jpg": {
+      "valid": false,
+      "width": 4096,
+      "height": 2048,
+      "format": "JPEG",
+      "mode": "RGB",
+      "bytes": 2241215,
+      "lumaMean": 102.0,
+      "lumaStd": 41.5,
+      "issues": [
+        "dims=4096x2048 (expected 2048x1024)"
+      ]
+    },
+    "main_gate.jpg": {
+      "valid": false,
+      "width": 4096,
+      "height": 2048,
+      "format": "JPEG",
+      "mode": "RGB",
+      "bytes": 1615829,
+      "lumaMean": 134.5,
+      "lumaStd": 47.6,
+      "issues": [
+        "dims=4096x2048 (expected 2048x1024)"
+      ]
+    }
+  },
+  "liveNodes": {
+    "B-44": {
+      "nodeId": "B-44",
+      "file": "b-44.jpg",
+      "block": "Vayu Block",
+      "oldDims": "2048x1024",
+      "oldKB": 232.3,
+      "sha12": "d167b4cb9ae5",
+      "isHero": false,
+      "northOffset": 142.8,
+      "sourceVaov": 47.6,
+      "minPitch": -10.0,
+      "maxPitch": 10.0
+    },
+    "B-43": {
+      "nodeId": "B-43",
+      "file": "b-43.jpg",
+      "block": "Vayu Block",
+      "oldDims": "2048x1024",
+      "oldKB": 230.9,
+      "sha12": "4f6aeb7c6d68",
+      "isHero": false,
+      "northOffset": 122.0,
+      "sourceVaov": 46.8,
+      "minPitch": -10.0,
+      "maxPitch": 10.0
+    },
+    "B-42": {
+      "nodeId": "B-42",
+      "file": "b-42.jpg",
+      "block": "Vayu Block",
+      "oldDims": "2048x1024",
+      "oldKB": 185.4,
+      "sha12": "cc58e65462ee",
+      "isHero": false,
+      "northOffset": -55.0,
+      "sourceVaov": 48.2,
+      "minPitch": -10.0,
+      "maxPitch": 10.0
+    },
+    "B-41B": {
+      "nodeId": "B-41B",
+      "file": "b-41b.jpg",
+      "block": "Vayu Block",
+      "oldDims": "2048x1024",
+      "oldKB": 222.2,
+      "sha12": "fdb75654266f",
+      "isHero": false,
+      "northOffset": -41.2,
+      "sourceVaov": 48.2,
+      "minPitch": -10.0,
+      "maxPitch": 10.0
+    },
+    "B-41A": {
+      "nodeId": "B-41A",
+      "file": "b-41a.jpg",
+      "block": "Vayu Block",
+      "oldDims": "2048x1024",
+      "oldKB": 222.2,
+      "sha12": "fdb75654266f",
+      "isHero": false,
+      "northOffset": -41.2,
+      "sourceVaov": 48.2,
+      "minPitch": -10.0,
+      "maxPitch": 10.0
+    },
+    "C-41": {
+      "nodeId": "C-41",
+      "file": "c-41.jpg",
+      "block": "Prudhvi Block",
+      "oldDims": "2048x1024",
+      "oldKB": 228.3,
+      "sha12": "c3273c06ef66",
+      "isHero": false,
+      "northOffset": 75.0,
+      "sourceVaov": 70.7,
+      "minPitch": -17.7,
+      "maxPitch": 17.7
+    },
+    "C-42": {
+      "nodeId": "C-42",
+      "file": "c-42.jpg",
+      "block": "Prudhvi Block",
+      "oldDims": "2048x1024",
+      "oldKB": 213.2,
+      "sha12": "a19daedba729",
+      "isHero": false,
+      "northOffset": 47.1,
+      "sourceVaov": 70.7,
+      "minPitch": -17.7,
+      "maxPitch": 17.7
+    },
+    "C-43": {
+      "nodeId": "C-43",
+      "file": "c-43.jpg",
+      "block": "Prudhvi Block",
+      "oldDims": "2048x1024",
+      "oldKB": 238.1,
+      "sha12": "8768524888a8",
+      "isHero": true,
+      "northOffset": -45.0,
+      "sourceVaov": 59.9,
+      "minPitch": -15.0,
+      "maxPitch": 15.0
+    },
+    "D-41": {
+      "nodeId": "D-41",
+      "file": "d-41.jpg",
+      "block": "Teja Block",
+      "oldDims": "2048x1024",
+      "oldKB": 198.6,
+      "sha12": "1e9c1bef117f",
+      "isHero": false,
+      "northOffset": 104.4,
+      "sourceVaov": 48.0,
+      "minPitch": -10.0,
+      "maxPitch": 10.0
+    },
+    "D-42": {
+      "nodeId": "D-42",
+      "file": "d-42.jpg",
+      "block": "Teja Block",
+      "oldDims": "2048x1024",
+      "oldKB": 236.9,
+      "sha12": "4df80c78028d",
+      "isHero": false,
+      "northOffset": 106.5,
+      "sourceVaov": 49.4,
+      "minPitch": -10.0,
+      "maxPitch": 10.0
+    },
+    "D-43": {
+      "nodeId": "D-43",
+      "file": "d-43.jpg",
+      "block": "Teja Block",
+      "oldDims": "2048x1024",
+      "oldKB": 234.4,
+      "sha12": "9123ce742593",
+      "isHero": false,
+      "northOffset": 110.1,
+      "sourceVaov": 50.3,
+      "minPitch": -10.0,
+      "maxPitch": 10.0
+    },
+    "D-44": {
+      "nodeId": "D-44",
+      "file": "d-44.jpg",
+      "block": "Teja Block",
+      "oldDims": "2048x1024",
+      "oldKB": 249.5,
+      "sha12": "dccab7ff4d58",
+      "isHero": false,
+      "northOffset": 123.5,
+      "sourceVaov": 49.9,
+      "minPitch": -10.0,
+      "maxPitch": 10.0
+    },
+    "LIFT": {
+      "nodeId": "LIFT",
+      "file": "lift.jpg",
+      "block": "Teja Block",
+      "oldDims": "2048x1024",
+      "oldKB": 243.4,
+      "sha12": "ec5926eb33f0",
+      "isHero": true,
+      "northOffset": 83.9,
+      "sourceVaov": 49.2,
+      "minPitch": -10.0,
+      "maxPitch": 10.0
+    },
+    "E-44": {
+      "nodeId": "E-44",
+      "file": "e-44.jpg",
+      "block": "Varun Block",
+      "oldDims": "2048x1024",
+      "oldKB": 253.3,
+      "sha12": "9c21f0f0f4f8",
+      "isHero": false,
+      "northOffset": -163.1,
+      "sourceVaov": 51.0,
+      "minPitch": -10.0,
+      "maxPitch": 10.0
+    },
+    "E-43": {
+      "nodeId": "E-43",
+      "file": "e-43.jpg",
+      "block": "Varun Block",
+      "oldDims": "2048x1024",
+      "oldKB": 240.9,
+      "sha12": "060607102ad2",
+      "isHero": false,
+      "northOffset": -152.3,
+      "sourceVaov": 49.9,
+      "minPitch": -10.0,
+      "maxPitch": 10.0
+    },
+    "E-42": {
+      "nodeId": "E-42",
+      "file": "e-42.jpg",
+      "block": "Varun Block",
+      "oldDims": "2048x1024",
+      "oldKB": 236.5,
+      "sha12": "c91f64c02360",
+      "isHero": false,
+      "northOffset": -123.3,
+      "sourceVaov": 49.2,
+      "minPitch": -10.0,
+      "maxPitch": 10.0
+    },
+    "E-41B": {
+      "nodeId": "E-41B",
+      "file": "e-41b.jpg",
+      "block": "Varun Block",
+      "oldDims": "2048x1024",
+      "oldKB": 236.5,
+      "sha12": "c91f64c02360",
+      "isHero": false,
+      "northOffset": -123.3,
+      "sourceVaov": 49.2,
+      "minPitch": -10.0,
+      "maxPitch": 10.0
+    },
+    "E-41A": {
+      "nodeId": "E-41A",
+      "file": "e-41a.jpg",
+      "block": "Varun Block",
+      "oldDims": "2048x1024",
+      "oldKB": 210.1,
+      "sha12": "c571b12e358c",
+      "isHero": false,
+      "northOffset": 165.8,
+      "sourceVaov": 49.2,
+      "minPitch": -10.0,
+      "maxPitch": 10.0
+    },
+    "AB-04": {
+      "nodeId": "AB-04",
+      "file": "ab-04.jpg",
+      "block": "Central Hubs",
+      "oldDims": "2048x1024",
+      "oldKB": 183.0,
+      "sha12": "abb656a215c8",
+      "isHero": true,
+      "northOffset": 75.2,
+      "sourceVaov": 48.2,
+      "minPitch": -10.0,
+      "maxPitch": 10.0
+    },
+    "EF-04": {
+      "nodeId": "EF-04",
+      "file": "ef-04.jpg",
+      "block": "Central Hubs",
+      "oldDims": "2048x1024",
+      "oldKB": 182.9,
+      "sha12": "e2101c0ed312",
+      "isHero": false,
+      "northOffset": 22.0,
+      "sourceVaov": 49.4,
+      "minPitch": -10.0,
+      "maxPitch": 10.0
+    },
+    "COURTYARD": {
+      "nodeId": "COURTYARD",
+      "file": "courtyard.jpg",
+      "block": "Central Hubs",
+      "oldDims": "2048x1024",
+      "oldKB": 261.4,
+      "sha12": "08c13808e7ba",
+      "isHero": true,
+      "northOffset": -169.2,
+      "sourceVaov": 49.9,
+      "minPitch": -10.0,
+      "maxPitch": 10.0
+    },
+    "G-04": {
+      "nodeId": "G-04",
+      "file": "g-04.jpg",
+      "block": "G-Block",
+      "oldDims": "2048x1024",
+      "oldKB": 247.7,
+      "sha12": "c1c7257e7f4b",
+      "isHero": false,
+      "northOffset": 108.0,
+      "sourceVaov": 48.7,
+      "minPitch": -10.0,
+      "maxPitch": 10.0
+    },
+    "MEETING_HALL": {
+      "nodeId": "MEETING_HALL",
+      "file": "meeting_hall.jpg",
+      "block": "G-Block",
+      "oldDims": "2048x1024",
+      "oldKB": 240.8,
+      "sha12": "37630406eefe",
+      "isHero": true,
+      "northOffset": -5.0,
+      "sourceVaov": 50.4,
+      "minPitch": -10.0,
+      "maxPitch": 10.0
+    },
+    "A-41": {
+      "nodeId": "A-41",
+      "file": "a-41.jpg",
+      "block": "Aakash Block",
+      "oldDims": "2048x1024",
+      "oldKB": 217.6,
+      "sha12": "53256cc744ca",
+      "isHero": false,
+      "northOffset": 130.4,
+      "sourceVaov": 70.7,
+      "minPitch": -17.7,
+      "maxPitch": 17.7
+    },
+    "A-42": {
+      "nodeId": "A-42",
+      "file": "a-42.jpg",
+      "block": "Aakash Block",
+      "oldDims": "2048x1024",
+      "oldKB": 224.5,
+      "sha12": "dadb4c39e452",
+      "isHero": false,
+      "northOffset": 103.0,
+      "sourceVaov": 70.7,
+      "minPitch": -17.7,
+      "maxPitch": 17.7
+    },
+    "A-43": {
+      "nodeId": "A-43",
+      "file": "a-43.jpg",
+      "block": "Aakash Block",
+      "oldDims": "2048x1024",
+      "oldKB": 217.8,
+      "sha12": "83e517f11563",
+      "isHero": false,
+      "northOffset": 103.4,
+      "sourceVaov": 70.7,
+      "minPitch": -17.7,
+      "maxPitch": 17.7
+    },
+    "A-44": {
+      "nodeId": "A-44",
+      "file": "a-44.jpg",
+      "block": "Aakash Block",
+      "oldDims": "2048x1024",
+      "oldKB": 239.9,
+      "sha12": "d71b11b4963c",
+      "isHero": false,
+      "northOffset": -73.1,
+      "sourceVaov": 70.7,
+      "minPitch": -17.7,
+      "maxPitch": 17.7
+    },
+    "F-41": {
+      "nodeId": "F-41",
+      "file": "f-41.jpg",
+      "block": "Agni Block",
+      "oldDims": "2048x1024",
+      "oldKB": 215.5,
+      "sha12": "bab8911039ba",
+      "isHero": false,
+      "northOffset": -5.0,
+      "sourceVaov": 50.8,
+      "minPitch": -10.0,
+      "maxPitch": 10.0
+    },
+    "F-42": {
+      "nodeId": "F-42",
+      "file": "f-42.jpg",
+      "block": "Agni Block",
+      "oldDims": "2048x1024",
+      "oldKB": 209.7,
+      "sha12": "d8550318d4e7",
+      "isHero": false,
+      "northOffset": -53.3,
+      "sourceVaov": 49.6,
+      "minPitch": -10.0,
+      "maxPitch": 10.0
+    },
+    "F-43": {
+      "nodeId": "F-43",
+      "file": "f-43.jpg",
+      "block": "Agni Block",
+      "oldDims": "2048x1024",
+      "oldKB": 227.8,
+      "sha12": "001a4a9520a1",
+      "isHero": false,
+      "northOffset": 152.0,
+      "sourceVaov": 48.3,
+      "minPitch": -10.0,
+      "maxPitch": 10.0
+    },
+    "F-44": {
+      "nodeId": "F-44",
+      "file": "f-44.jpg",
+      "block": "Agni Block",
+      "oldDims": "2048x1024",
+      "oldKB": 207.7,
+      "sha12": "cf4a161cb2de",
+      "isHero": false,
+      "northOffset": -78.4,
+      "sourceVaov": 51.3,
+      "minPitch": -10.0,
+      "maxPitch": 10.0
+    },
+    "J_NW": {
+      "nodeId": "J_NW",
+      "file": "j_nw.jpg",
+      "block": "Corridor",
+      "oldDims": "2048x1024",
+      "oldKB": 228.0,
+      "sha12": "8f4c89f767c5",
+      "isHero": false,
+      "northOffset": 46.6,
+      "sourceVaov": 46.6,
+      "minPitch": -10.0,
+      "maxPitch": 10.0
+    },
+    "J_N": {
+      "nodeId": "J_N",
+      "file": "j_n.jpg",
+      "block": "Corridor",
+      "oldDims": "2048x1024",
+      "oldKB": 215.3,
+      "sha12": "90f4a276a601",
+      "isHero": false,
+      "northOffset": 96.0,
+      "sourceVaov": 49.9,
+      "minPitch": -10.0,
+      "maxPitch": 10.0
+    },
+    "J_NE": {
+      "nodeId": "J_NE",
+      "file": "j_ne.jpg",
+      "block": "Corridor",
+      "oldDims": "2048x1024",
+      "oldKB": 197.7,
+      "sha12": "0765d4210023",
+      "isHero": false,
+      "northOffset": -100.6,
+      "sourceVaov": 49.9,
+      "minPitch": -10.0,
+      "maxPitch": 10.0
+    },
+    "J_SW": {
+      "nodeId": "J_SW",
+      "file": "j_sw.jpg",
+      "block": "Corridor",
+      "oldDims": "2048x1024",
+      "oldKB": 221.3,
+      "sha12": "da0bdfcf2749",
+      "isHero": false,
+      "northOffset": -101.3,
+      "sourceVaov": 50.3,
+      "minPitch": -10.0,
+      "maxPitch": 10.0
+    },
+    "J_SE": {
+      "nodeId": "J_SE",
+      "file": "j_se.jpg",
+      "block": "Corridor",
+      "oldDims": "2048x1024",
+      "oldKB": 236.5,
+      "sha12": "3798656ebee6",
+      "isHero": false,
+      "northOffset": -147.7,
+      "sourceVaov": 51.0,
+      "minPitch": -10.0,
+      "maxPitch": 10.0
+    }
+  },
+  "liveAssetsAudit": {
+    "A-41": {
+      "file": "a-41.jpg",
+      "block": "Aakash Block",
+      "isHero": false,
+      "sourceVaov": 70.7,
+      "northOffset": 130.4,
+      "validation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 204692,
+        "lumaMean": 131.0,
+        "lumaStd": 58.0,
+        "issues": []
+      },
+      "seam": {
+        "edgeMAE": 83.0,
+        "interiorMAE": 17.7,
+        "seamRatio": 4.69
+      },
+      "poleRefeathered": true
+    },
+    "A-42": {
+      "file": "a-42.jpg",
+      "block": "Aakash Block",
+      "isHero": false,
+      "sourceVaov": 70.7,
+      "northOffset": 103.0,
+      "validation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 213239,
+        "lumaMean": 72.2,
+        "lumaStd": 46.0,
+        "issues": []
+      },
+      "seam": {
+        "edgeMAE": 35.9,
+        "interiorMAE": 17.3,
+        "seamRatio": 2.07
+      },
+      "poleRefeathered": true
+    },
+    "A-43": {
+      "file": "a-43.jpg",
+      "block": "Aakash Block",
+      "isHero": false,
+      "sourceVaov": 70.7,
+      "northOffset": 103.4,
+      "validation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 206500,
+        "lumaMean": 80.9,
+        "lumaStd": 49.2,
+        "issues": []
+      },
+      "seam": {
+        "edgeMAE": 36.0,
+        "interiorMAE": 13.7,
+        "seamRatio": 2.63
+      },
+      "poleRefeathered": true
+    },
+    "A-44": {
+      "file": "a-44.jpg",
+      "block": "Aakash Block",
+      "isHero": false,
+      "sourceVaov": 70.7,
+      "northOffset": -73.1,
+      "validation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 226346,
+        "lumaMean": 154.0,
+        "lumaStd": 45.1,
+        "issues": []
+      },
+      "seam": {
+        "edgeMAE": 12.6,
+        "interiorMAE": 15.6,
+        "seamRatio": 0.81
+      },
+      "poleRefeathered": true
+    },
+    "AB-04": {
+      "file": "ab-04.jpg",
+      "block": "Central Hubs",
+      "isHero": true,
+      "sourceVaov": 48.2,
+      "northOffset": 75.2,
+      "validation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 159308,
+        "lumaMean": 78.2,
+        "lumaStd": 43.8,
+        "issues": []
+      },
+      "seam": {
+        "edgeMAE": 7.1,
+        "interiorMAE": 18.4,
+        "seamRatio": 0.39
+      },
+      "poleRefeathered": false
+    },
+    "B-41A": {
+      "file": "b-41a.jpg",
+      "block": "Vayu Block",
+      "isHero": false,
+      "sourceVaov": 48.2,
+      "northOffset": -41.2,
+      "validation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 191597,
+        "lumaMean": 84.6,
+        "lumaStd": 40.7,
+        "issues": []
+      },
+      "seam": {
+        "edgeMAE": 4.9,
+        "interiorMAE": 21.2,
+        "seamRatio": 0.23
+      },
+      "poleRefeathered": false
+    },
+    "B-41B": {
+      "file": "b-41b.jpg",
+      "block": "Vayu Block",
+      "isHero": false,
+      "sourceVaov": 48.2,
+      "northOffset": -41.2,
+      "validation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 191597,
+        "lumaMean": 84.6,
+        "lumaStd": 40.7,
+        "issues": []
+      },
+      "seam": {
+        "edgeMAE": 4.9,
+        "interiorMAE": 21.2,
+        "seamRatio": 0.23
+      },
+      "poleRefeathered": false
+    },
+    "B-42": {
+      "file": "b-42.jpg",
+      "block": "Vayu Block",
+      "isHero": false,
+      "sourceVaov": 48.2,
+      "northOffset": -55.0,
+      "validation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 161171,
+        "lumaMean": 52.3,
+        "lumaStd": 37.3,
+        "issues": []
+      },
+      "seam": {
+        "edgeMAE": 5.5,
+        "interiorMAE": 17.9,
+        "seamRatio": 0.31
+      },
+      "poleRefeathered": false
+    },
+    "B-43": {
+      "file": "b-43.jpg",
+      "block": "Vayu Block",
+      "isHero": false,
+      "sourceVaov": 46.8,
+      "northOffset": 122.0,
+      "validation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 199246,
+        "lumaMean": 88.1,
+        "lumaStd": 40.7,
+        "issues": []
+      },
+      "seam": {
+        "edgeMAE": 4.9,
+        "interiorMAE": 23.0,
+        "seamRatio": 0.21
+      },
+      "poleRefeathered": false
+    },
+    "B-44": {
+      "file": "b-44.jpg",
+      "block": "Vayu Block",
+      "isHero": false,
+      "sourceVaov": 47.6,
+      "northOffset": 142.8,
+      "validation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 203192,
+        "lumaMean": 103.9,
+        "lumaStd": 42.3,
+        "issues": []
+      },
+      "seam": {
+        "edgeMAE": 5.9,
+        "interiorMAE": 24.0,
+        "seamRatio": 0.24
+      },
+      "poleRefeathered": false
+    },
+    "C-41": {
+      "file": "c-41.jpg",
+      "block": "Prudhvi Block",
+      "isHero": false,
+      "sourceVaov": 70.7,
+      "northOffset": 75.0,
+      "validation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 215552,
+        "lumaMean": 121.8,
+        "lumaStd": 54.7,
+        "issues": []
+      },
+      "seam": {
+        "edgeMAE": 50.1,
+        "interiorMAE": 20.2,
+        "seamRatio": 2.48
+      },
+      "poleRefeathered": true
+    },
+    "C-42": {
+      "file": "c-42.jpg",
+      "block": "Prudhvi Block",
+      "isHero": false,
+      "sourceVaov": 70.7,
+      "northOffset": 47.1,
+      "validation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 202178,
+        "lumaMean": 143.6,
+        "lumaStd": 58.1,
+        "issues": []
+      },
+      "seam": {
+        "edgeMAE": 127.9,
+        "interiorMAE": 16.1,
+        "seamRatio": 7.95
+      },
+      "poleRefeathered": true
+    },
+    "C-43": {
+      "file": "c-43.jpg",
+      "block": "Prudhvi Block",
+      "isHero": true,
+      "sourceVaov": 59.9,
+      "northOffset": -45.0,
+      "validation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 221711,
+        "lumaMean": 100.2,
+        "lumaStd": 64.2,
+        "issues": []
+      },
+      "seam": {
+        "edgeMAE": 45.7,
+        "interiorMAE": 22.4,
+        "seamRatio": 2.04
+      },
+      "poleRefeathered": true
+    },
+    "COURTYARD": {
+      "file": "courtyard.jpg",
+      "block": "Central Hubs",
+      "isHero": true,
+      "sourceVaov": 49.9,
+      "northOffset": -169.2,
+      "validation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 229260,
+        "lumaMean": 133.1,
+        "lumaStd": 44.9,
+        "issues": []
+      },
+      "seam": {
+        "edgeMAE": 2.9,
+        "interiorMAE": 24.4,
+        "seamRatio": 0.12
+      },
+      "poleRefeathered": false
+    },
+    "D-41": {
+      "file": "d-41.jpg",
+      "block": "Teja Block",
+      "isHero": false,
+      "sourceVaov": 48.0,
+      "northOffset": 104.4,
+      "validation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 173113,
+        "lumaMean": 81.4,
+        "lumaStd": 45.0,
+        "issues": []
+      },
+      "seam": {
+        "edgeMAE": 2.4,
+        "interiorMAE": 17.3,
+        "seamRatio": 0.14
+      },
+      "poleRefeathered": false
+    },
+    "D-42": {
+      "file": "d-42.jpg",
+      "block": "Teja Block",
+      "isHero": false,
+      "sourceVaov": 49.4,
+      "northOffset": 106.5,
+      "validation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 204954,
+        "lumaMean": 96.2,
+        "lumaStd": 42.0,
+        "issues": []
+      },
+      "seam": {
+        "edgeMAE": 2.9,
+        "interiorMAE": 20.2,
+        "seamRatio": 0.14
+      },
+      "poleRefeathered": false
+    },
+    "D-43": {
+      "file": "d-43.jpg",
+      "block": "Teja Block",
+      "isHero": false,
+      "sourceVaov": 50.3,
+      "northOffset": 110.1,
+      "validation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 206436,
+        "lumaMean": 75.3,
+        "lumaStd": 43.8,
+        "issues": []
+      },
+      "seam": {
+        "edgeMAE": 4.5,
+        "interiorMAE": 23.8,
+        "seamRatio": 0.19
+      },
+      "poleRefeathered": false
+    },
+    "D-44": {
+      "file": "d-44.jpg",
+      "block": "Teja Block",
+      "isHero": false,
+      "sourceVaov": 49.9,
+      "northOffset": 123.5,
+      "validation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 218302,
+        "lumaMean": 91.2,
+        "lumaStd": 43.2,
+        "issues": []
+      },
+      "seam": {
+        "edgeMAE": 6.2,
+        "interiorMAE": 29.7,
+        "seamRatio": 0.21
+      },
+      "poleRefeathered": false
+    },
+    "E-41A": {
+      "file": "e-41a.jpg",
+      "block": "Varun Block",
+      "isHero": false,
+      "sourceVaov": 49.2,
+      "northOffset": 165.8,
+      "validation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 183977,
+        "lumaMean": 127.0,
+        "lumaStd": 49.4,
+        "issues": []
+      },
+      "seam": {
+        "edgeMAE": 5.5,
+        "interiorMAE": 22.3,
+        "seamRatio": 0.25
+      },
+      "poleRefeathered": false
+    },
+    "E-41B": {
+      "file": "e-41b.jpg",
+      "block": "Varun Block",
+      "isHero": false,
+      "sourceVaov": 49.2,
+      "northOffset": -123.3,
+      "validation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 205938,
+        "lumaMean": 101.5,
+        "lumaStd": 49.9,
+        "issues": []
+      },
+      "seam": {
+        "edgeMAE": 5.6,
+        "interiorMAE": 25.1,
+        "seamRatio": 0.22
+      },
+      "poleRefeathered": false
+    },
+    "E-42": {
+      "file": "e-42.jpg",
+      "block": "Varun Block",
+      "isHero": false,
+      "sourceVaov": 49.2,
+      "northOffset": -123.3,
+      "validation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 205938,
+        "lumaMean": 101.5,
+        "lumaStd": 49.9,
+        "issues": []
+      },
+      "seam": {
+        "edgeMAE": 5.6,
+        "interiorMAE": 25.1,
+        "seamRatio": 0.22
+      },
+      "poleRefeathered": false
+    },
+    "E-43": {
+      "file": "e-43.jpg",
+      "block": "Varun Block",
+      "isHero": false,
+      "sourceVaov": 49.9,
+      "northOffset": -152.3,
+      "validation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 210403,
+        "lumaMean": 112.7,
+        "lumaStd": 52.1,
+        "issues": []
+      },
+      "seam": {
+        "edgeMAE": 4.7,
+        "interiorMAE": 26.5,
+        "seamRatio": 0.18
+      },
+      "poleRefeathered": false
+    },
+    "E-44": {
+      "file": "e-44.jpg",
+      "block": "Varun Block",
+      "isHero": false,
+      "sourceVaov": 51.0,
+      "northOffset": -163.1,
+      "validation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 218664,
+        "lumaMean": 131.0,
+        "lumaStd": 47.0,
+        "issues": []
+      },
+      "seam": {
+        "edgeMAE": 9.0,
+        "interiorMAE": 24.1,
+        "seamRatio": 0.37
+      },
+      "poleRefeathered": false
+    },
+    "EF-04": {
+      "file": "ef-04.jpg",
+      "block": "Central Hubs",
+      "isHero": false,
+      "sourceVaov": 49.4,
+      "northOffset": 22.0,
+      "validation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 158989,
+        "lumaMean": 64.8,
+        "lumaStd": 44.3,
+        "issues": []
+      },
+      "seam": {
+        "edgeMAE": 3.5,
+        "interiorMAE": 20.1,
+        "seamRatio": 0.17
+      },
+      "poleRefeathered": false
+    },
+    "F-41": {
+      "file": "f-41.jpg",
+      "block": "Agni Block",
+      "isHero": false,
+      "sourceVaov": 50.8,
+      "northOffset": -5.0,
+      "validation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 189961,
+        "lumaMean": 87.1,
+        "lumaStd": 48.1,
+        "issues": []
+      },
+      "seam": {
+        "edgeMAE": 7.0,
+        "interiorMAE": 24.2,
+        "seamRatio": 0.29
+      },
+      "poleRefeathered": false
+    },
+    "F-42": {
+      "file": "f-42.jpg",
+      "block": "Agni Block",
+      "isHero": false,
+      "sourceVaov": 49.6,
+      "northOffset": -53.3,
+      "validation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 182953,
+        "lumaMean": 49.6,
+        "lumaStd": 33.8,
+        "issues": []
+      },
+      "seam": {
+        "edgeMAE": 5.3,
+        "interiorMAE": 18.1,
+        "seamRatio": 0.29
+      },
+      "poleRefeathered": false
+    },
+    "F-43": {
+      "file": "f-43.jpg",
+      "block": "Agni Block",
+      "isHero": false,
+      "sourceVaov": 48.3,
+      "northOffset": 152.0,
+      "validation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 197595,
+        "lumaMean": 66.0,
+        "lumaStd": 38.9,
+        "issues": []
+      },
+      "seam": {
+        "edgeMAE": 3.5,
+        "interiorMAE": 21.8,
+        "seamRatio": 0.16
+      },
+      "poleRefeathered": false
+    },
+    "F-44": {
+      "file": "f-44.jpg",
+      "block": "Agni Block",
+      "isHero": false,
+      "sourceVaov": 51.3,
+      "northOffset": -78.4,
+      "validation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 183433,
+        "lumaMean": 51.8,
+        "lumaStd": 36.5,
+        "issues": []
+      },
+      "seam": {
+        "edgeMAE": 2.8,
+        "interiorMAE": 16.9,
+        "seamRatio": 0.17
+      },
+      "poleRefeathered": false
+    },
+    "G-04": {
+      "file": "g-04.jpg",
+      "block": "G-Block",
+      "isHero": false,
+      "sourceVaov": 48.7,
+      "northOffset": 108.0,
+      "validation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 215351,
+        "lumaMean": 113.1,
+        "lumaStd": 46.8,
+        "issues": []
+      },
+      "seam": {
+        "edgeMAE": 5.4,
+        "interiorMAE": 24.1,
+        "seamRatio": 0.22
+      },
+      "poleRefeathered": false
+    },
+    "J_N": {
+      "file": "j_n.jpg",
+      "block": "Corridor",
+      "isHero": false,
+      "sourceVaov": 49.9,
+      "northOffset": 96.0,
+      "validation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 190407,
+        "lumaMean": 68.5,
+        "lumaStd": 38.6,
+        "issues": []
+      },
+      "seam": {
+        "edgeMAE": 3.9,
+        "interiorMAE": 21.0,
+        "seamRatio": 0.18
+      },
+      "poleRefeathered": false
+    },
+    "J_NE": {
+      "file": "j_ne.jpg",
+      "block": "Corridor",
+      "isHero": false,
+      "sourceVaov": 49.9,
+      "northOffset": -100.6,
+      "validation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 171468,
+        "lumaMean": 113.4,
+        "lumaStd": 54.5,
+        "issues": []
+      },
+      "seam": {
+        "edgeMAE": 3.0,
+        "interiorMAE": 12.7,
+        "seamRatio": 0.24
+      },
+      "poleRefeathered": false
+    },
+    "J_NW": {
+      "file": "j_nw.jpg",
+      "block": "Corridor",
+      "isHero": false,
+      "sourceVaov": 46.6,
+      "northOffset": 46.6,
+      "validation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 199865,
+        "lumaMean": 96.0,
+        "lumaStd": 48.3,
+        "issues": []
+      },
+      "seam": {
+        "edgeMAE": 4.6,
+        "interiorMAE": 20.1,
+        "seamRatio": 0.23
+      },
+      "poleRefeathered": false
+    },
+    "J_SE": {
+      "file": "j_se.jpg",
+      "block": "Corridor",
+      "isHero": false,
+      "sourceVaov": 51.0,
+      "northOffset": -147.7,
+      "validation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 206987,
+        "lumaMean": 137.1,
+        "lumaStd": 54.5,
+        "issues": []
+      },
+      "seam": {
+        "edgeMAE": 7.4,
+        "interiorMAE": 22.3,
+        "seamRatio": 0.33
+      },
+      "poleRefeathered": false
+    },
+    "J_SW": {
+      "file": "j_sw.jpg",
+      "block": "Corridor",
+      "isHero": false,
+      "sourceVaov": 50.3,
+      "northOffset": -101.3,
+      "validation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 195100,
+        "lumaMean": 84.4,
+        "lumaStd": 40.7,
+        "issues": []
+      },
+      "seam": {
+        "edgeMAE": 3.7,
+        "interiorMAE": 21.8,
+        "seamRatio": 0.17
+      },
+      "poleRefeathered": false
+    },
+    "LIFT": {
+      "file": "lift.jpg",
+      "block": "Teja Block",
+      "isHero": true,
+      "sourceVaov": 49.2,
+      "northOffset": 83.9,
+      "validation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 212368,
+        "lumaMean": 89.2,
+        "lumaStd": 47.6,
+        "issues": []
+      },
+      "seam": {
+        "edgeMAE": 4.2,
+        "interiorMAE": 25.3,
+        "seamRatio": 0.17
+      },
+      "poleRefeathered": false
+    },
+    "MEETING_HALL": {
+      "file": "meeting_hall.jpg",
+      "block": "G-Block",
+      "isHero": true,
+      "sourceVaov": 50.4,
+      "northOffset": -5.0,
+      "validation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 214025,
+        "lumaMean": 85.2,
+        "lumaStd": 45.5,
+        "issues": []
+      },
+      "seam": {
+        "edgeMAE": 5.6,
+        "interiorMAE": 23.7,
+        "seamRatio": 0.24
+      },
+      "poleRefeathered": false
+    }
+  },
+  "captures": [
+    {
+      "index": 1,
+      "sourceName": "IMG_20261230_093023043.jpg",
+      "sourcePath": "C:\\Users\\dimpu\\Downloads\\IMG_20261230_093023043.jpg",
+      "sourceWidth": 10144,
+      "sourceHeight": 2448,
+      "aspect": 4.144,
+      "sizeKB": 6277.0,
+      "exifDateTime": "2026:12:30 09:30:23",
+      "metadata": {
+        "exif": {
+          "make": "Nothing",
+          "model": "Nothing Phone (3a)",
+          "orientation": 1,
+          "dateTime": "2026:12:30 09:30:23",
+          "focalLength": "",
+          "hasGps": true
+        },
+        "hasXmp": false,
+        "gpano": {}
+      },
+      "projectionClass": "wide_partial_sweep",
+      "action": "pole_pad_wide",
+      "fov": {
+        "inferredHaov": 207.2,
+        "inferredVaov": 86.8,
+        "vOffset": 0.0,
+        "recommendedMinYaw": -99.6,
+        "recommendedMaxYaw": 99.6,
+        "recommendedPitchClamp": 20.0,
+        "source": "aspect_partial_est_50vfov"
+      },
+      "sourceSeam": {
+        "edgeMAE": 49.7,
+        "interiorMAE": 19.3,
+        "seamRatio": 2.58
+      },
+      "anomalies": [
+        "no_xmp_gpano_tags",
+        "partial_horizontal_sweep_requires_yaw_clamp",
+        "raw_wrap_seam_break(edgeMAE=49.7,ratio=2.58)"
+      ],
+      "matchedLiveNodes": [],
+      "targetNode": null,
+      "oldAsset": "",
+      "heroProtected": false,
+      "stagedPath": "C:\\Users\\dimpu\\OneDrive\\Desktop\\360 NAVIGATION SYSTEM\\_staging\\panoramas_2048\\idx_01_IMG_20261230_093023043.jpg",
+      "outputValidation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 259895,
+        "lumaMean": 119.6,
+        "lumaStd": 57.3,
+        "issues": [],
+        "bandHeight": 494,
+        "padTop": 265,
+        "padBottom": 265,
+        "estimatedSourceVaov": 86.8,
+        "wrapBlendApplied": false,
+        "seamBefore": {
+          "edgeMAE": 47.2,
+          "interiorMAE": 19.3,
+          "seamRatio": 2.44
+        },
+        "seamAfter": {
+          "edgeMAE": 45.1,
+          "interiorMAE": 17.7,
+          "seamRatio": 2.55
+        }
+      },
+      "status": "staged_needs_mapping"
+    },
+    {
+      "index": 2,
+      "sourceName": "IMG_20261230_093032122.jpg",
+      "sourcePath": "C:\\Users\\dimpu\\Downloads\\IMG_20261230_093032122.jpg",
+      "sourceWidth": 25248,
+      "sourceHeight": 3496,
+      "aspect": 7.222,
+      "sizeKB": 10338.3,
+      "exifDateTime": "2026:12:30 09:30:32.122",
+      "metadata": {
+        "exif": {
+          "make": "",
+          "model": "",
+          "orientation": 0,
+          "dateTime": "2026:12:30 09:30:32.122",
+          "focalLength": "",
+          "hasGps": false
+        },
+        "hasXmp": false,
+        "gpano": {}
+      },
+      "projectionClass": "ultra_wide_360_sweep",
+      "action": "pole_pad_ultrawide",
+      "fov": {
+        "inferredHaov": 360.0,
+        "inferredVaov": 49.9,
+        "vOffset": 0.0,
+        "recommendedMinYaw": null,
+        "recommendedMaxYaw": null,
+        "recommendedPitchClamp": 10.0,
+        "source": "aspect_ultrawide_360"
+      },
+      "sourceSeam": {
+        "edgeMAE": 56.7,
+        "interiorMAE": 23.1,
+        "seamRatio": 2.45
+      },
+      "anomalies": [
+        "no_xmp_gpano_tags",
+        "exif_orientation_0",
+        "raw_wrap_seam_break(edgeMAE=56.7,ratio=2.45)"
+      ],
+      "matchedLiveNodes": [
+        "J_N"
+      ],
+      "targetNode": null,
+      "oldAsset": "`j_n.jpg` (2048x1024)",
+      "heroProtected": false,
+      "stagedPath": "C:\\Users\\dimpu\\OneDrive\\Desktop\\360 NAVIGATION SYSTEM\\_staging\\panoramas_2048\\idx_02_IMG_20261230_093032122.jpg",
+      "outputValidation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 190407,
+        "lumaMean": 68.5,
+        "lumaStd": 38.6,
+        "issues": [],
+        "bandHeight": 284,
+        "padTop": 370,
+        "padBottom": 370,
+        "estimatedSourceVaov": 49.9,
+        "wrapBlendApplied": true,
+        "seamBefore": {
+          "edgeMAE": 57.2,
+          "interiorMAE": 23.1,
+          "seamRatio": 2.48
+        },
+        "seamAfter": {
+          "edgeMAE": 3.5,
+          "interiorMAE": 21.1,
+          "seamRatio": 0.17
+        }
+      },
+      "status": "upgraded_live_seam_safe"
+    },
+    {
+      "index": 3,
+      "sourceName": "IMG_20261230_093052264.jpg",
+      "sourcePath": "C:\\Users\\dimpu\\Downloads\\IMG_20261230_093052264.jpg",
+      "sourceWidth": 10144,
+      "sourceHeight": 2448,
+      "aspect": 4.144,
+      "sizeKB": 6937.3,
+      "exifDateTime": "2026:12:30 09:30:52",
+      "metadata": {
+        "exif": {
+          "make": "Nothing",
+          "model": "Nothing Phone (3a)",
+          "orientation": 1,
+          "dateTime": "2026:12:30 09:30:52",
+          "focalLength": "",
+          "hasGps": true
+        },
+        "hasXmp": false,
+        "gpano": {}
+      },
+      "projectionClass": "wide_partial_sweep",
+      "action": "pole_pad_wide",
+      "fov": {
+        "inferredHaov": 207.2,
+        "inferredVaov": 86.8,
+        "vOffset": 0.0,
+        "recommendedMinYaw": -99.6,
+        "recommendedMaxYaw": 99.6,
+        "recommendedPitchClamp": 20.0,
+        "source": "aspect_partial_est_50vfov"
+      },
+      "sourceSeam": {
+        "edgeMAE": 35.6,
+        "interiorMAE": 15.6,
+        "seamRatio": 2.29
+      },
+      "anomalies": [
+        "no_xmp_gpano_tags",
+        "partial_horizontal_sweep_requires_yaw_clamp",
+        "raw_wrap_seam_break(edgeMAE=35.6,ratio=2.29)"
+      ],
+      "matchedLiveNodes": [],
+      "targetNode": null,
+      "oldAsset": "",
+      "heroProtected": false,
+      "stagedPath": "C:\\Users\\dimpu\\OneDrive\\Desktop\\360 NAVIGATION SYSTEM\\_staging\\panoramas_2048\\idx_03_IMG_20261230_093052264.jpg",
+      "outputValidation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 226564,
+        "lumaMean": 83.7,
+        "lumaStd": 51.5,
+        "issues": [],
+        "bandHeight": 494,
+        "padTop": 265,
+        "padBottom": 265,
+        "estimatedSourceVaov": 86.8,
+        "wrapBlendApplied": false,
+        "seamBefore": {
+          "edgeMAE": 35.2,
+          "interiorMAE": 15.6,
+          "seamRatio": 2.26
+        },
+        "seamAfter": {
+          "edgeMAE": 33.6,
+          "interiorMAE": 14.0,
+          "seamRatio": 2.4
+        }
+      },
+      "status": "staged_needs_mapping"
+    },
+    {
+      "index": 4,
+      "sourceName": "IMG_20261230_093106091.jpg",
+      "sourcePath": "C:\\Users\\dimpu\\Downloads\\IMG_20261230_093106091.jpg",
+      "sourceWidth": 25336,
+      "sourceHeight": 3688,
+      "aspect": 6.87,
+      "sizeKB": 9918.7,
+      "exifDateTime": "2026:12:30 09:31:06.091",
+      "metadata": {
+        "exif": {
+          "make": "",
+          "model": "",
+          "orientation": 0,
+          "dateTime": "2026:12:30 09:31:06.091",
+          "focalLength": "",
+          "hasGps": false
+        },
+        "hasXmp": false,
+        "gpano": {}
+      },
+      "projectionClass": "ultra_wide_360_sweep",
+      "action": "pole_pad_ultrawide",
+      "fov": {
+        "inferredHaov": 360.0,
+        "inferredVaov": 52.4,
+        "vOffset": 0.0,
+        "recommendedMinYaw": null,
+        "recommendedMaxYaw": null,
+        "recommendedPitchClamp": 10.5,
+        "source": "aspect_ultrawide_360"
+      },
+      "sourceSeam": {
+        "edgeMAE": 67.4,
+        "interiorMAE": 34.5,
+        "seamRatio": 1.95
+      },
+      "anomalies": [
+        "no_xmp_gpano_tags",
+        "exif_orientation_0",
+        "raw_wrap_seam_break(edgeMAE=67.4,ratio=1.95)"
+      ],
+      "matchedLiveNodes": [],
+      "targetNode": null,
+      "oldAsset": "",
+      "heroProtected": false,
+      "stagedPath": "C:\\Users\\dimpu\\OneDrive\\Desktop\\360 NAVIGATION SYSTEM\\_staging\\panoramas_2048\\idx_04_IMG_20261230_093106091.jpg",
+      "outputValidation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 238026,
+        "lumaMean": 118.9,
+        "lumaStd": 49.7,
+        "issues": [],
+        "bandHeight": 298,
+        "padTop": 363,
+        "padBottom": 363,
+        "estimatedSourceVaov": 52.4,
+        "wrapBlendApplied": true,
+        "seamBefore": {
+          "edgeMAE": 67.3,
+          "interiorMAE": 34.5,
+          "seamRatio": 1.95
+        },
+        "seamAfter": {
+          "edgeMAE": 4.7,
+          "interiorMAE": 30.9,
+          "seamRatio": 0.15
+        }
+      },
+      "status": "staged_needs_mapping"
+    },
+    {
+      "index": 5,
+      "sourceName": "IMG_20261230_093117927.jpg",
+      "sourcePath": "C:\\Users\\dimpu\\Downloads\\IMG_20261230_093117927.jpg",
+      "sourceWidth": 10144,
+      "sourceHeight": 2384,
+      "aspect": 4.255,
+      "sizeKB": 4983.8,
+      "exifDateTime": "2026:12:30 09:31:17",
+      "metadata": {
+        "exif": {
+          "make": "Nothing",
+          "model": "Nothing Phone (3a)",
+          "orientation": 1,
+          "dateTime": "2026:12:30 09:31:17",
+          "focalLength": "",
+          "hasGps": true
+        },
+        "hasXmp": false,
+        "gpano": {}
+      },
+      "projectionClass": "wide_partial_sweep",
+      "action": "pole_pad_wide",
+      "fov": {
+        "inferredHaov": 212.8,
+        "inferredVaov": 84.6,
+        "vOffset": 0.0,
+        "recommendedMinYaw": -102.4,
+        "recommendedMaxYaw": 102.4,
+        "recommendedPitchClamp": 20.0,
+        "source": "aspect_partial_est_50vfov"
+      },
+      "sourceSeam": {
+        "edgeMAE": 80.8,
+        "interiorMAE": 23.8,
+        "seamRatio": 3.39
+      },
+      "anomalies": [
+        "no_xmp_gpano_tags",
+        "partial_horizontal_sweep_requires_yaw_clamp",
+        "raw_wrap_seam_break(edgeMAE=80.8,ratio=3.39)"
+      ],
+      "matchedLiveNodes": [],
+      "targetNode": null,
+      "oldAsset": "",
+      "heroProtected": false,
+      "stagedPath": "C:\\Users\\dimpu\\OneDrive\\Desktop\\360 NAVIGATION SYSTEM\\_staging\\panoramas_2048\\idx_05_IMG_20261230_093117927.jpg",
+      "outputValidation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 246474,
+        "lumaMean": 131.8,
+        "lumaStd": 57.7,
+        "issues": [],
+        "bandHeight": 481,
+        "padTop": 271,
+        "padBottom": 272,
+        "estimatedSourceVaov": 84.6,
+        "wrapBlendApplied": false,
+        "seamBefore": {
+          "edgeMAE": 80.4,
+          "interiorMAE": 23.8,
+          "seamRatio": 3.38
+        },
+        "seamAfter": {
+          "edgeMAE": 79.7,
+          "interiorMAE": 22.1,
+          "seamRatio": 3.6
+        }
+      },
+      "status": "staged_needs_mapping"
+    },
+    {
+      "index": 6,
+      "sourceName": "IMG_20261230_093131521.jpg",
+      "sourcePath": "C:\\Users\\dimpu\\Downloads\\IMG_20261230_093131521.jpg",
+      "sourceWidth": 25344,
+      "sourceHeight": 3520,
+      "aspect": 7.2,
+      "sizeKB": 10671.7,
+      "exifDateTime": "2026:12:30 09:31:31.521",
+      "metadata": {
+        "exif": {
+          "make": "",
+          "model": "",
+          "orientation": 0,
+          "dateTime": "2026:12:30 09:31:31.521",
+          "focalLength": "",
+          "hasGps": false
+        },
+        "hasXmp": false,
+        "gpano": {}
+      },
+      "projectionClass": "ultra_wide_360_sweep",
+      "action": "pole_pad_ultrawide",
+      "fov": {
+        "inferredHaov": 360.0,
+        "inferredVaov": 49.9,
+        "vOffset": 0.0,
+        "recommendedMinYaw": null,
+        "recommendedMaxYaw": null,
+        "recommendedPitchClamp": 10.0,
+        "source": "aspect_ultrawide_360"
+      },
+      "sourceSeam": {
+        "edgeMAE": 56.6,
+        "interiorMAE": 26.6,
+        "seamRatio": 2.13
+      },
+      "anomalies": [
+        "no_xmp_gpano_tags",
+        "exif_orientation_0",
+        "raw_wrap_seam_break(edgeMAE=56.6,ratio=2.13)"
+      ],
+      "matchedLiveNodes": [
+        "COURTYARD"
+      ],
+      "targetNode": null,
+      "oldAsset": "`courtyard.jpg` (2048x1024)",
+      "heroProtected": true,
+      "stagedPath": "C:\\Users\\dimpu\\OneDrive\\Desktop\\360 NAVIGATION SYSTEM\\_staging\\panoramas_2048\\idx_06_IMG_20261230_093131521.jpg",
+      "outputValidation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 229260,
+        "lumaMean": 133.1,
+        "lumaStd": 44.9,
+        "issues": [],
+        "bandHeight": 284,
+        "padTop": 370,
+        "padBottom": 370,
+        "estimatedSourceVaov": 49.9,
+        "wrapBlendApplied": true,
+        "seamBefore": {
+          "edgeMAE": 57.6,
+          "interiorMAE": 26.6,
+          "seamRatio": 2.17
+        },
+        "seamAfter": {
+          "edgeMAE": 2.8,
+          "interiorMAE": 24.4,
+          "seamRatio": 0.11
+        }
+      },
+      "status": "upgraded_live_seam_safe"
+    },
+    {
+      "index": 7,
+      "sourceName": "IMG_20261230_093153136.jpg",
+      "sourcePath": "C:\\Users\\dimpu\\Downloads\\IMG_20261230_093153136.jpg",
+      "sourceWidth": 6560,
+      "sourceHeight": 2368,
+      "aspect": 2.77,
+      "sizeKB": 3432.0,
+      "exifDateTime": "2026:12:30 09:31:53",
+      "metadata": {
+        "exif": {
+          "make": "Nothing",
+          "model": "Nothing Phone (3a)",
+          "orientation": 1,
+          "dateTime": "2026:12:30 09:31:53",
+          "focalLength": "",
+          "hasGps": true
+        },
+        "hasXmp": false,
+        "gpano": {}
+      },
+      "projectionClass": "wide_partial_sweep",
+      "action": "pole_pad_wide",
+      "fov": {
+        "inferredHaov": 138.5,
+        "inferredVaov": 129.9,
+        "vOffset": 0.0,
+        "recommendedMinYaw": -65.2,
+        "recommendedMaxYaw": 65.2,
+        "recommendedPitchClamp": 20.0,
+        "source": "aspect_partial_est_50vfov"
+      },
+      "sourceSeam": {
+        "edgeMAE": 108.0,
+        "interiorMAE": 19.0,
+        "seamRatio": 5.68
+      },
+      "anomalies": [
+        "no_xmp_gpano_tags",
+        "partial_horizontal_sweep_requires_yaw_clamp",
+        "raw_wrap_seam_break(edgeMAE=108.0,ratio=5.68)"
+      ],
+      "matchedLiveNodes": [],
+      "targetNode": null,
+      "oldAsset": "",
+      "heroProtected": false,
+      "stagedPath": "C:\\Users\\dimpu\\OneDrive\\Desktop\\360 NAVIGATION SYSTEM\\_staging\\panoramas_2048\\idx_07_IMG_20261230_093153136.jpg",
+      "outputValidation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 314053,
+        "lumaMean": 160.3,
+        "lumaStd": 54.8,
+        "issues": [],
+        "bandHeight": 739,
+        "padTop": 142,
+        "padBottom": 143,
+        "estimatedSourceVaov": 129.9,
+        "wrapBlendApplied": false,
+        "seamBefore": {
+          "edgeMAE": 108.0,
+          "interiorMAE": 19.0,
+          "seamRatio": 5.68
+        },
+        "seamAfter": {
+          "edgeMAE": 105.9,
+          "interiorMAE": 20.6,
+          "seamRatio": 5.13
+        }
+      },
+      "status": "staged_needs_mapping"
+    },
+    {
+      "index": 8,
+      "sourceName": "IMG_20261230_093157280.jpg",
+      "sourcePath": "C:\\Users\\dimpu\\Downloads\\IMG_20261230_093157280.jpg",
+      "sourceWidth": 25192,
+      "sourceHeight": 3544,
+      "aspect": 7.108,
+      "sizeKB": 10243.4,
+      "exifDateTime": "2026:12:30 09:31:57.280",
+      "metadata": {
+        "exif": {
+          "make": "",
+          "model": "",
+          "orientation": 0,
+          "dateTime": "2026:12:30 09:31:57.280",
+          "focalLength": "",
+          "hasGps": false
+        },
+        "hasXmp": false,
+        "gpano": {}
+      },
+      "projectionClass": "ultra_wide_360_sweep",
+      "action": "pole_pad_ultrawide",
+      "fov": {
+        "inferredHaov": 360.0,
+        "inferredVaov": 50.6,
+        "vOffset": 0.0,
+        "recommendedMinYaw": null,
+        "recommendedMaxYaw": null,
+        "recommendedPitchClamp": 10.1,
+        "source": "aspect_ultrawide_360"
+      },
+      "sourceSeam": {
+        "edgeMAE": 60.7,
+        "interiorMAE": 28.5,
+        "seamRatio": 2.13
+      },
+      "anomalies": [
+        "no_xmp_gpano_tags",
+        "exif_orientation_0",
+        "raw_wrap_seam_break(edgeMAE=60.7,ratio=2.13)"
+      ],
+      "matchedLiveNodes": [],
+      "targetNode": null,
+      "oldAsset": "",
+      "heroProtected": false,
+      "stagedPath": "C:\\Users\\dimpu\\OneDrive\\Desktop\\360 NAVIGATION SYSTEM\\_staging\\panoramas_2048\\idx_08_IMG_20261230_093157280.jpg",
+      "outputValidation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 221227,
+        "lumaMean": 118.4,
+        "lumaStd": 44.7,
+        "issues": [],
+        "bandHeight": 288,
+        "padTop": 368,
+        "padBottom": 368,
+        "estimatedSourceVaov": 50.6,
+        "wrapBlendApplied": true,
+        "seamBefore": {
+          "edgeMAE": 61.0,
+          "interiorMAE": 28.5,
+          "seamRatio": 2.14
+        },
+        "seamAfter": {
+          "edgeMAE": 4.3,
+          "interiorMAE": 25.6,
+          "seamRatio": 0.17
+        }
+      },
+      "status": "staged_needs_mapping"
+    },
+    {
+      "index": 9,
+      "sourceName": "IMG_20261230_093206723.jpg",
+      "sourcePath": "C:\\Users\\dimpu\\Downloads\\IMG_20261230_093206723.jpg",
+      "sourceWidth": 7904,
+      "sourceHeight": 2496,
+      "aspect": 3.167,
+      "sizeKB": 6536.0,
+      "exifDateTime": "2026:12:30 09:32:06",
+      "metadata": {
+        "exif": {
+          "make": "Nothing",
+          "model": "Nothing Phone (3a)",
+          "orientation": 1,
+          "dateTime": "2026:12:30 09:32:06",
+          "focalLength": "",
+          "hasGps": true
+        },
+        "hasXmp": false,
+        "gpano": {}
+      },
+      "projectionClass": "wide_partial_sweep",
+      "action": "pole_pad_wide",
+      "fov": {
+        "inferredHaov": 158.3,
+        "inferredVaov": 113.7,
+        "vOffset": 0.0,
+        "recommendedMinYaw": -75.2,
+        "recommendedMaxYaw": 75.2,
+        "recommendedPitchClamp": 20.0,
+        "source": "aspect_partial_est_50vfov"
+      },
+      "sourceSeam": {
+        "edgeMAE": 91.8,
+        "interiorMAE": 17.0,
+        "seamRatio": 5.41
+      },
+      "anomalies": [
+        "no_xmp_gpano_tags",
+        "partial_horizontal_sweep_requires_yaw_clamp",
+        "raw_wrap_seam_break(edgeMAE=91.8,ratio=5.41)"
+      ],
+      "matchedLiveNodes": [],
+      "targetNode": null,
+      "oldAsset": "",
+      "heroProtected": false,
+      "stagedPath": "C:\\Users\\dimpu\\OneDrive\\Desktop\\360 NAVIGATION SYSTEM\\_staging\\panoramas_2048\\idx_09_IMG_20261230_093206723.jpg",
+      "outputValidation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 275814,
+        "lumaMean": 69.6,
+        "lumaStd": 50.6,
+        "issues": [],
+        "bandHeight": 647,
+        "padTop": 188,
+        "padBottom": 189,
+        "estimatedSourceVaov": 113.7,
+        "wrapBlendApplied": false,
+        "seamBefore": {
+          "edgeMAE": 91.8,
+          "interiorMAE": 17.0,
+          "seamRatio": 5.41
+        },
+        "seamAfter": {
+          "edgeMAE": 93.2,
+          "interiorMAE": 17.4,
+          "seamRatio": 5.36
+        }
+      },
+      "status": "staged_needs_mapping"
+    },
+    {
+      "index": 10,
+      "sourceName": "IMG_20261230_093220337.jpg",
+      "sourcePath": "C:\\Users\\dimpu\\Downloads\\IMG_20261230_093220337.jpg",
+      "sourceWidth": 25280,
+      "sourceHeight": 3416,
+      "aspect": 7.4,
+      "sizeKB": 10743.5,
+      "exifDateTime": "2026:12:30 09:32:20.337",
+      "metadata": {
+        "exif": {
+          "make": "",
+          "model": "",
+          "orientation": 0,
+          "dateTime": "2026:12:30 09:32:20.337",
+          "focalLength": "",
+          "hasGps": false
+        },
+        "hasXmp": false,
+        "gpano": {}
+      },
+      "projectionClass": "ultra_wide_360_sweep",
+      "action": "pole_pad_ultrawide",
+      "fov": {
+        "inferredHaov": 360.0,
+        "inferredVaov": 48.7,
+        "vOffset": 0.0,
+        "recommendedMinYaw": null,
+        "recommendedMaxYaw": null,
+        "recommendedPitchClamp": 10.0,
+        "source": "aspect_ultrawide_360"
+      },
+      "sourceSeam": {
+        "edgeMAE": 85.9,
+        "interiorMAE": 26.6,
+        "seamRatio": 3.23
+      },
+      "anomalies": [
+        "no_xmp_gpano_tags",
+        "exif_orientation_0",
+        "raw_wrap_seam_break(edgeMAE=85.9,ratio=3.23)"
+      ],
+      "matchedLiveNodes": [
+        "G-04"
+      ],
+      "targetNode": null,
+      "oldAsset": "`g-04.jpg` (2048x1024)",
+      "heroProtected": false,
+      "stagedPath": "C:\\Users\\dimpu\\OneDrive\\Desktop\\360 NAVIGATION SYSTEM\\_staging\\panoramas_2048\\idx_10_IMG_20261230_093220337.jpg",
+      "outputValidation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 215351,
+        "lumaMean": 113.1,
+        "lumaStd": 46.8,
+        "issues": [],
+        "bandHeight": 277,
+        "padTop": 373,
+        "padBottom": 374,
+        "estimatedSourceVaov": 48.7,
+        "wrapBlendApplied": true,
+        "seamBefore": {
+          "edgeMAE": 86.1,
+          "interiorMAE": 26.6,
+          "seamRatio": 3.24
+        },
+        "seamAfter": {
+          "edgeMAE": 5.2,
+          "interiorMAE": 24.1,
+          "seamRatio": 0.22
+        }
+      },
+      "status": "upgraded_live_seam_safe"
+    },
+    {
+      "index": 11,
+      "sourceName": "IMG_20261230_093235498.jpg",
+      "sourcePath": "C:\\Users\\dimpu\\Downloads\\IMG_20261230_093235498.jpg",
+      "sourceWidth": 8688,
+      "sourceHeight": 2480,
+      "aspect": 3.503,
+      "sizeKB": 4554.7,
+      "exifDateTime": "2026:12:30 09:32:35",
+      "metadata": {
+        "exif": {
+          "make": "Nothing",
+          "model": "Nothing Phone (3a)",
+          "orientation": 1,
+          "dateTime": "2026:12:30 09:32:35",
+          "focalLength": "",
+          "hasGps": true
+        },
+        "hasXmp": false,
+        "gpano": {}
+      },
+      "projectionClass": "wide_partial_sweep",
+      "action": "pole_pad_wide",
+      "fov": {
+        "inferredHaov": 175.2,
+        "inferredVaov": 102.8,
+        "vOffset": 0.0,
+        "recommendedMinYaw": -83.6,
+        "recommendedMaxYaw": 83.6,
+        "recommendedPitchClamp": 20.0,
+        "source": "aspect_partial_est_50vfov"
+      },
+      "sourceSeam": {
+        "edgeMAE": 52.7,
+        "interiorMAE": 20.8,
+        "seamRatio": 2.53
+      },
+      "anomalies": [
+        "no_xmp_gpano_tags",
+        "partial_horizontal_sweep_requires_yaw_clamp",
+        "raw_wrap_seam_break(edgeMAE=52.7,ratio=2.53)"
+      ],
+      "matchedLiveNodes": [],
+      "targetNode": null,
+      "oldAsset": "",
+      "heroProtected": false,
+      "stagedPath": "C:\\Users\\dimpu\\OneDrive\\Desktop\\360 NAVIGATION SYSTEM\\_staging\\panoramas_2048\\idx_11_IMG_20261230_093235498.jpg",
+      "outputValidation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 282224,
+        "lumaMean": 151.3,
+        "lumaStd": 58.9,
+        "issues": [],
+        "bandHeight": 585,
+        "padTop": 219,
+        "padBottom": 220,
+        "estimatedSourceVaov": 102.8,
+        "wrapBlendApplied": false,
+        "seamBefore": {
+          "edgeMAE": 53.3,
+          "interiorMAE": 20.8,
+          "seamRatio": 2.56
+        },
+        "seamAfter": {
+          "edgeMAE": 53.8,
+          "interiorMAE": 20.7,
+          "seamRatio": 2.6
+        }
+      },
+      "status": "staged_needs_mapping"
+    },
+    {
+      "index": 12,
+      "sourceName": "IMG_20261230_093245670.jpg",
+      "sourcePath": "C:\\Users\\dimpu\\Downloads\\IMG_20261230_093245670.jpg",
+      "sourceWidth": 25336,
+      "sourceHeight": 3584,
+      "aspect": 7.069,
+      "sizeKB": 11334.6,
+      "exifDateTime": "2026:12:30 09:32:45.670",
+      "metadata": {
+        "exif": {
+          "make": "",
+          "model": "",
+          "orientation": 0,
+          "dateTime": "2026:12:30 09:32:45.670",
+          "focalLength": "",
+          "hasGps": false
+        },
+        "hasXmp": false,
+        "gpano": {}
+      },
+      "projectionClass": "ultra_wide_360_sweep",
+      "action": "pole_pad_ultrawide",
+      "fov": {
+        "inferredHaov": 360.0,
+        "inferredVaov": 51.0,
+        "vOffset": 0.0,
+        "recommendedMinYaw": null,
+        "recommendedMaxYaw": null,
+        "recommendedPitchClamp": 10.2,
+        "source": "aspect_ultrawide_360"
+      },
+      "sourceSeam": {
+        "edgeMAE": 70.3,
+        "interiorMAE": 24.5,
+        "seamRatio": 2.87
+      },
+      "anomalies": [
+        "no_xmp_gpano_tags",
+        "exif_orientation_0",
+        "raw_wrap_seam_break(edgeMAE=70.3,ratio=2.87)"
+      ],
+      "matchedLiveNodes": [],
+      "targetNode": null,
+      "oldAsset": "",
+      "heroProtected": false,
+      "stagedPath": "C:\\Users\\dimpu\\OneDrive\\Desktop\\360 NAVIGATION SYSTEM\\_staging\\panoramas_2048\\idx_12_IMG_20261230_093245670.jpg",
+      "outputValidation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 202913,
+        "lumaMean": 65.8,
+        "lumaStd": 37.5,
+        "issues": [],
+        "bandHeight": 290,
+        "padTop": 367,
+        "padBottom": 367,
+        "estimatedSourceVaov": 51.0,
+        "wrapBlendApplied": true,
+        "seamBefore": {
+          "edgeMAE": 71.4,
+          "interiorMAE": 24.5,
+          "seamRatio": 2.91
+        },
+        "seamAfter": {
+          "edgeMAE": 4.4,
+          "interiorMAE": 21.8,
+          "seamRatio": 0.2
+        }
+      },
+      "status": "staged_needs_mapping"
+    },
+    {
+      "index": 13,
+      "sourceName": "IMG_20261230_093247690.jpg",
+      "sourcePath": "C:\\Users\\dimpu\\Downloads\\IMG_20261230_093247690.jpg",
+      "sourceWidth": 7088,
+      "sourceHeight": 2496,
+      "aspect": 2.84,
+      "sizeKB": 5816.4,
+      "exifDateTime": "2026:12:30 09:32:47",
+      "metadata": {
+        "exif": {
+          "make": "Nothing",
+          "model": "Nothing Phone (3a)",
+          "orientation": 1,
+          "dateTime": "2026:12:30 09:32:47",
+          "focalLength": "",
+          "hasGps": true
+        },
+        "hasXmp": false,
+        "gpano": {}
+      },
+      "projectionClass": "wide_partial_sweep",
+      "action": "pole_pad_wide",
+      "fov": {
+        "inferredHaov": 142.0,
+        "inferredVaov": 126.7,
+        "vOffset": 0.0,
+        "recommendedMinYaw": -67.0,
+        "recommendedMaxYaw": 67.0,
+        "recommendedPitchClamp": 20.0,
+        "source": "aspect_partial_est_50vfov"
+      },
+      "sourceSeam": {
+        "edgeMAE": 91.5,
+        "interiorMAE": 17.0,
+        "seamRatio": 5.37
+      },
+      "anomalies": [
+        "no_xmp_gpano_tags",
+        "partial_horizontal_sweep_requires_yaw_clamp",
+        "raw_wrap_seam_break(edgeMAE=91.5,ratio=5.37)"
+      ],
+      "matchedLiveNodes": [],
+      "targetNode": null,
+      "oldAsset": "",
+      "heroProtected": false,
+      "stagedPath": "C:\\Users\\dimpu\\OneDrive\\Desktop\\360 NAVIGATION SYSTEM\\_staging\\panoramas_2048\\idx_13_IMG_20261230_093247690.jpg",
+      "outputValidation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 294286,
+        "lumaMean": 78.7,
+        "lumaStd": 58.5,
+        "issues": [],
+        "bandHeight": 721,
+        "padTop": 151,
+        "padBottom": 152,
+        "estimatedSourceVaov": 126.7,
+        "wrapBlendApplied": false,
+        "seamBefore": {
+          "edgeMAE": 91.5,
+          "interiorMAE": 17.0,
+          "seamRatio": 5.37
+        },
+        "seamAfter": {
+          "edgeMAE": 94.1,
+          "interiorMAE": 18.9,
+          "seamRatio": 4.97
+        }
+      },
+      "status": "staged_needs_mapping"
+    },
+    {
+      "index": 14,
+      "sourceName": "IMG_20261230_093309436.jpg",
+      "sourcePath": "C:\\Users\\dimpu\\Downloads\\IMG_20261230_093309436.jpg",
+      "sourceWidth": 25368,
+      "sourceHeight": 3552,
+      "aspect": 7.142,
+      "sizeKB": 11118.9,
+      "exifDateTime": "2026:12:30 09:33:09.436",
+      "metadata": {
+        "exif": {
+          "make": "",
+          "model": "",
+          "orientation": 0,
+          "dateTime": "2026:12:30 09:33:09.436",
+          "focalLength": "",
+          "hasGps": false
+        },
+        "hasXmp": false,
+        "gpano": {}
+      },
+      "projectionClass": "ultra_wide_360_sweep",
+      "action": "pole_pad_ultrawide",
+      "fov": {
+        "inferredHaov": 360.0,
+        "inferredVaov": 50.4,
+        "vOffset": 0.0,
+        "recommendedMinYaw": null,
+        "recommendedMaxYaw": null,
+        "recommendedPitchClamp": 10.1,
+        "source": "aspect_ultrawide_360"
+      },
+      "sourceSeam": {
+        "edgeMAE": 87.9,
+        "interiorMAE": 26.5,
+        "seamRatio": 3.32
+      },
+      "anomalies": [
+        "no_xmp_gpano_tags",
+        "exif_orientation_0",
+        "raw_wrap_seam_break(edgeMAE=87.9,ratio=3.32)"
+      ],
+      "matchedLiveNodes": [
+        "MEETING_HALL"
+      ],
+      "targetNode": null,
+      "oldAsset": "`meeting_hall.jpg` (2048x1024)",
+      "heroProtected": true,
+      "stagedPath": "C:\\Users\\dimpu\\OneDrive\\Desktop\\360 NAVIGATION SYSTEM\\_staging\\panoramas_2048\\idx_14_IMG_20261230_093309436.jpg",
+      "outputValidation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 214025,
+        "lumaMean": 85.2,
+        "lumaStd": 45.5,
+        "issues": [],
+        "bandHeight": 287,
+        "padTop": 368,
+        "padBottom": 369,
+        "estimatedSourceVaov": 50.4,
+        "wrapBlendApplied": true,
+        "seamBefore": {
+          "edgeMAE": 87.8,
+          "interiorMAE": 26.5,
+          "seamRatio": 3.31
+        },
+        "seamAfter": {
+          "edgeMAE": 5.3,
+          "interiorMAE": 23.8,
+          "seamRatio": 0.22
+        }
+      },
+      "status": "upgraded_live_seam_safe"
+    },
+    {
+      "index": 15,
+      "sourceName": "IMG_20261230_093319342.jpg",
+      "sourcePath": "C:\\Users\\dimpu\\Downloads\\IMG_20261230_093319342.jpg",
+      "sourceWidth": 8272,
+      "sourceHeight": 2288,
+      "aspect": 3.615,
+      "sizeKB": 3675.8,
+      "exifDateTime": "2026:12:30 09:33:19",
+      "metadata": {
+        "exif": {
+          "make": "Nothing",
+          "model": "Nothing Phone (3a)",
+          "orientation": 1,
+          "dateTime": "2026:12:30 09:33:19",
+          "focalLength": "",
+          "hasGps": true
+        },
+        "hasXmp": false,
+        "gpano": {}
+      },
+      "projectionClass": "wide_partial_sweep",
+      "action": "pole_pad_wide",
+      "fov": {
+        "inferredHaov": 180.8,
+        "inferredVaov": 99.5,
+        "vOffset": 0.0,
+        "recommendedMinYaw": -86.4,
+        "recommendedMaxYaw": 86.4,
+        "recommendedPitchClamp": 20.0,
+        "source": "aspect_partial_est_50vfov"
+      },
+      "sourceSeam": {
+        "edgeMAE": 53.6,
+        "interiorMAE": 18.5,
+        "seamRatio": 2.9
+      },
+      "anomalies": [
+        "no_xmp_gpano_tags",
+        "partial_horizontal_sweep_requires_yaw_clamp",
+        "raw_wrap_seam_break(edgeMAE=53.6,ratio=2.9)"
+      ],
+      "matchedLiveNodes": [],
+      "targetNode": null,
+      "oldAsset": "",
+      "heroProtected": false,
+      "stagedPath": "C:\\Users\\dimpu\\OneDrive\\Desktop\\360 NAVIGATION SYSTEM\\_staging\\panoramas_2048\\idx_15_IMG_20261230_093319342.jpg",
+      "outputValidation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 265324,
+        "lumaMean": 142.7,
+        "lumaStd": 63.8,
+        "issues": [],
+        "bandHeight": 566,
+        "padTop": 229,
+        "padBottom": 229,
+        "estimatedSourceVaov": 99.5,
+        "wrapBlendApplied": false,
+        "seamBefore": {
+          "edgeMAE": 54.3,
+          "interiorMAE": 18.5,
+          "seamRatio": 2.94
+        },
+        "seamAfter": {
+          "edgeMAE": 54.5,
+          "interiorMAE": 18.1,
+          "seamRatio": 3.01
+        }
+      },
+      "status": "staged_needs_mapping"
+    },
+    {
+      "index": 16,
+      "sourceName": "IMG_20261230_093344454.jpg",
+      "sourcePath": "C:\\Users\\dimpu\\Downloads\\IMG_20261230_093344454.jpg",
+      "sourceWidth": 8032,
+      "sourceHeight": 2464,
+      "aspect": 3.26,
+      "sizeKB": 5977.5,
+      "exifDateTime": "2026:12:30 09:33:44",
+      "metadata": {
+        "exif": {
+          "make": "Nothing",
+          "model": "Nothing Phone (3a)",
+          "orientation": 1,
+          "dateTime": "2026:12:30 09:33:44",
+          "focalLength": "",
+          "hasGps": true
+        },
+        "hasXmp": false,
+        "gpano": {}
+      },
+      "projectionClass": "wide_partial_sweep",
+      "action": "pole_pad_wide",
+      "fov": {
+        "inferredHaov": 163.0,
+        "inferredVaov": 110.4,
+        "vOffset": 0.0,
+        "recommendedMinYaw": -77.5,
+        "recommendedMaxYaw": 77.5,
+        "recommendedPitchClamp": 20.0,
+        "source": "aspect_partial_est_50vfov"
+      },
+      "sourceSeam": {
+        "edgeMAE": 102.8,
+        "interiorMAE": 17.9,
+        "seamRatio": 5.74
+      },
+      "anomalies": [
+        "no_xmp_gpano_tags",
+        "partial_horizontal_sweep_requires_yaw_clamp",
+        "raw_wrap_seam_break(edgeMAE=102.8,ratio=5.74)"
+      ],
+      "matchedLiveNodes": [],
+      "targetNode": null,
+      "oldAsset": "",
+      "heroProtected": false,
+      "stagedPath": "C:\\Users\\dimpu\\OneDrive\\Desktop\\360 NAVIGATION SYSTEM\\_staging\\panoramas_2048\\idx_16_IMG_20261230_093344454.jpg",
+      "outputValidation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 250254,
+        "lumaMean": 62.3,
+        "lumaStd": 46.5,
+        "issues": [],
+        "bandHeight": 628,
+        "padTop": 198,
+        "padBottom": 198,
+        "estimatedSourceVaov": 110.4,
+        "wrapBlendApplied": false,
+        "seamBefore": {
+          "edgeMAE": 102.8,
+          "interiorMAE": 17.9,
+          "seamRatio": 5.74
+        },
+        "seamAfter": {
+          "edgeMAE": 103.8,
+          "interiorMAE": 18.1,
+          "seamRatio": 5.75
+        }
+      },
+      "status": "staged_needs_mapping"
+    },
+    {
+      "index": 17,
+      "sourceName": "IMG_20261230_093358362.jpg",
+      "sourcePath": "C:\\Users\\dimpu\\Downloads\\IMG_20261230_093358362.jpg",
+      "sourceWidth": 25360,
+      "sourceHeight": 3592,
+      "aspect": 7.06,
+      "sizeKB": 8884.5,
+      "exifDateTime": "2026:12:30 09:33:58.362",
+      "metadata": {
+        "exif": {
+          "make": "",
+          "model": "",
+          "orientation": 0,
+          "dateTime": "2026:12:30 09:33:58.362",
+          "focalLength": "",
+          "hasGps": false
+        },
+        "hasXmp": false,
+        "gpano": {}
+      },
+      "projectionClass": "ultra_wide_360_sweep",
+      "action": "pole_pad_ultrawide",
+      "fov": {
+        "inferredHaov": 360.0,
+        "inferredVaov": 51.0,
+        "vOffset": 0.0,
+        "recommendedMinYaw": null,
+        "recommendedMaxYaw": null,
+        "recommendedPitchClamp": 10.2,
+        "source": "aspect_ultrawide_360"
+      },
+      "sourceSeam": {
+        "edgeMAE": 114.0,
+        "interiorMAE": 23.7,
+        "seamRatio": 4.8
+      },
+      "anomalies": [
+        "no_xmp_gpano_tags",
+        "exif_orientation_0",
+        "raw_wrap_seam_break(edgeMAE=114.0,ratio=4.8)"
+      ],
+      "matchedLiveNodes": [
+        "J_SE"
+      ],
+      "targetNode": null,
+      "oldAsset": "`j_se.jpg` (2048x1024)",
+      "heroProtected": false,
+      "stagedPath": "C:\\Users\\dimpu\\OneDrive\\Desktop\\360 NAVIGATION SYSTEM\\_staging\\panoramas_2048\\idx_17_IMG_20261230_093358362.jpg",
+      "outputValidation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 206987,
+        "lumaMean": 137.1,
+        "lumaStd": 54.5,
+        "issues": [],
+        "bandHeight": 290,
+        "padTop": 367,
+        "padBottom": 367,
+        "estimatedSourceVaov": 51.0,
+        "wrapBlendApplied": true,
+        "seamBefore": {
+          "edgeMAE": 113.8,
+          "interiorMAE": 23.7,
+          "seamRatio": 4.79
+        },
+        "seamAfter": {
+          "edgeMAE": 7.4,
+          "interiorMAE": 22.3,
+          "seamRatio": 0.33
+        }
+      },
+      "status": "upgraded_live_seam_safe"
+    },
+    {
+      "index": 18,
+      "sourceName": "IMG_20261230_093422734.jpg",
+      "sourcePath": "C:\\Users\\dimpu\\Downloads\\IMG_20261230_093422734.jpg",
+      "sourceWidth": 25224,
+      "sourceHeight": 3592,
+      "aspect": 7.022,
+      "sizeKB": 10451.0,
+      "exifDateTime": "2026:12:30 09:34:22.734",
+      "metadata": {
+        "exif": {
+          "make": "",
+          "model": "",
+          "orientation": 0,
+          "dateTime": "2026:12:30 09:34:22.734",
+          "focalLength": "",
+          "hasGps": false
+        },
+        "hasXmp": false,
+        "gpano": {}
+      },
+      "projectionClass": "ultra_wide_360_sweep",
+      "action": "pole_pad_ultrawide",
+      "fov": {
+        "inferredHaov": 360.0,
+        "inferredVaov": 51.3,
+        "vOffset": 0.0,
+        "recommendedMinYaw": null,
+        "recommendedMaxYaw": null,
+        "recommendedPitchClamp": 10.3,
+        "source": "aspect_ultrawide_360"
+      },
+      "sourceSeam": {
+        "edgeMAE": 95.5,
+        "interiorMAE": 22.9,
+        "seamRatio": 4.17
+      },
+      "anomalies": [
+        "no_xmp_gpano_tags",
+        "exif_orientation_0",
+        "raw_wrap_seam_break(edgeMAE=95.5,ratio=4.17)"
+      ],
+      "matchedLiveNodes": [],
+      "targetNode": null,
+      "oldAsset": "",
+      "heroProtected": false,
+      "stagedPath": "C:\\Users\\dimpu\\OneDrive\\Desktop\\360 NAVIGATION SYSTEM\\_staging\\panoramas_2048\\idx_18_IMG_20261230_093422734.jpg",
+      "outputValidation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 212182,
+        "lumaMean": 122.7,
+        "lumaStd": 47.5,
+        "issues": [],
+        "bandHeight": 292,
+        "padTop": 366,
+        "padBottom": 366,
+        "estimatedSourceVaov": 51.3,
+        "wrapBlendApplied": true,
+        "seamBefore": {
+          "edgeMAE": 85.2,
+          "interiorMAE": 22.9,
+          "seamRatio": 3.72
+        },
+        "seamAfter": {
+          "edgeMAE": 7.5,
+          "interiorMAE": 21.9,
+          "seamRatio": 0.35
+        }
+      },
+      "status": "staged_needs_mapping"
+    },
+    {
+      "index": 19,
+      "sourceName": "IMG_20261230_093432816.jpg",
+      "sourcePath": "C:\\Users\\dimpu\\Downloads\\IMG_20261230_093432816.jpg",
+      "sourceWidth": 7744,
+      "sourceHeight": 2400,
+      "aspect": 3.227,
+      "sizeKB": 5355.4,
+      "exifDateTime": "2026:12:30 09:34:32",
+      "metadata": {
+        "exif": {
+          "make": "Nothing",
+          "model": "Nothing Phone (3a)",
+          "orientation": 1,
+          "dateTime": "2026:12:30 09:34:32",
+          "focalLength": "",
+          "hasGps": true
+        },
+        "hasXmp": false,
+        "gpano": {}
+      },
+      "projectionClass": "wide_partial_sweep",
+      "action": "pole_pad_wide",
+      "fov": {
+        "inferredHaov": 161.3,
+        "inferredVaov": 111.6,
+        "vOffset": 0.0,
+        "recommendedMinYaw": -76.7,
+        "recommendedMaxYaw": 76.7,
+        "recommendedPitchClamp": 20.0,
+        "source": "aspect_partial_est_50vfov"
+      },
+      "sourceSeam": {
+        "edgeMAE": 46.9,
+        "interiorMAE": 15.5,
+        "seamRatio": 3.04
+      },
+      "anomalies": [
+        "no_xmp_gpano_tags",
+        "partial_horizontal_sweep_requires_yaw_clamp",
+        "raw_wrap_seam_break(edgeMAE=46.9,ratio=3.04)"
+      ],
+      "matchedLiveNodes": [],
+      "targetNode": null,
+      "oldAsset": "",
+      "heroProtected": false,
+      "stagedPath": "C:\\Users\\dimpu\\OneDrive\\Desktop\\360 NAVIGATION SYSTEM\\_staging\\panoramas_2048\\idx_19_IMG_20261230_093432816.jpg",
+      "outputValidation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 309042,
+        "lumaMean": 121.0,
+        "lumaStd": 48.3,
+        "issues": [],
+        "bandHeight": 635,
+        "padTop": 194,
+        "padBottom": 195,
+        "estimatedSourceVaov": 111.6,
+        "wrapBlendApplied": false,
+        "seamBefore": {
+          "edgeMAE": 46.9,
+          "interiorMAE": 15.5,
+          "seamRatio": 3.04
+        },
+        "seamAfter": {
+          "edgeMAE": 44.5,
+          "interiorMAE": 15.4,
+          "seamRatio": 2.9
+        }
+      },
+      "status": "staged_needs_mapping"
+    },
+    {
+      "index": 20,
+      "sourceName": "IMG_20261230_093445461.jpg",
+      "sourcePath": "C:\\Users\\dimpu\\Downloads\\IMG_20261230_093445461.jpg",
+      "sourceWidth": 25328,
+      "sourceHeight": 3576,
+      "aspect": 7.083,
+      "sizeKB": 8022.7,
+      "exifDateTime": "2026:12:30 09:34:45.461",
+      "metadata": {
+        "exif": {
+          "make": "",
+          "model": "",
+          "orientation": 0,
+          "dateTime": "2026:12:30 09:34:45.461",
+          "focalLength": "",
+          "hasGps": false
+        },
+        "hasXmp": false,
+        "gpano": {}
+      },
+      "projectionClass": "ultra_wide_360_sweep",
+      "action": "pole_pad_ultrawide",
+      "fov": {
+        "inferredHaov": 360.0,
+        "inferredVaov": 50.8,
+        "vOffset": 0.0,
+        "recommendedMinYaw": null,
+        "recommendedMaxYaw": null,
+        "recommendedPitchClamp": 10.2,
+        "source": "aspect_ultrawide_360"
+      },
+      "sourceSeam": {
+        "edgeMAE": 106.9,
+        "interiorMAE": 25.9,
+        "seamRatio": 4.13
+      },
+      "anomalies": [
+        "no_xmp_gpano_tags",
+        "exif_orientation_0",
+        "raw_wrap_seam_break(edgeMAE=106.9,ratio=4.13)"
+      ],
+      "matchedLiveNodes": [
+        "F-41"
+      ],
+      "targetNode": null,
+      "oldAsset": "`f-41.jpg` (2048x1024)",
+      "heroProtected": false,
+      "stagedPath": "C:\\Users\\dimpu\\OneDrive\\Desktop\\360 NAVIGATION SYSTEM\\_staging\\panoramas_2048\\idx_20_IMG_20261230_093445461.jpg",
+      "outputValidation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 189961,
+        "lumaMean": 87.1,
+        "lumaStd": 48.1,
+        "issues": [],
+        "bandHeight": 289,
+        "padTop": 367,
+        "padBottom": 368,
+        "estimatedSourceVaov": 50.8,
+        "wrapBlendApplied": true,
+        "seamBefore": {
+          "edgeMAE": 105.7,
+          "interiorMAE": 25.9,
+          "seamRatio": 4.08
+        },
+        "seamAfter": {
+          "edgeMAE": 6.5,
+          "interiorMAE": 24.3,
+          "seamRatio": 0.27
+        }
+      },
+      "status": "upgraded_live_seam_safe"
+    },
+    {
+      "index": 21,
+      "sourceName": "IMG_20261230_093446206.jpg",
+      "sourcePath": "C:\\Users\\dimpu\\Downloads\\IMG_20261230_093446206.jpg",
+      "sourceWidth": 4992,
+      "sourceHeight": 2448,
+      "aspect": 2.039,
+      "sizeKB": 2921.4,
+      "exifDateTime": "2026:12:30 09:34:46",
+      "metadata": {
+        "exif": {
+          "make": "Nothing",
+          "model": "Nothing Phone (3a)",
+          "orientation": 1,
+          "dateTime": "2026:12:30 09:34:46",
+          "focalLength": "",
+          "hasGps": true
+        },
+        "hasXmp": false,
+        "gpano": {}
+      },
+      "projectionClass": "true_equirectangular_2_1",
+      "action": "resize_equirect",
+      "fov": {
+        "inferredHaov": 360.0,
+        "inferredVaov": 180.0,
+        "vOffset": 0.0,
+        "recommendedMinYaw": null,
+        "recommendedMaxYaw": null,
+        "recommendedPitchClamp": 38.0,
+        "source": "aspect_2_1"
+      },
+      "sourceSeam": {
+        "edgeMAE": 68.0,
+        "interiorMAE": 17.8,
+        "seamRatio": 3.83
+      },
+      "anomalies": [
+        "no_xmp_gpano_tags",
+        "raw_wrap_seam_break(edgeMAE=68.0,ratio=3.83)"
+      ],
+      "matchedLiveNodes": [],
+      "targetNode": null,
+      "oldAsset": "",
+      "heroProtected": false,
+      "stagedPath": "C:\\Users\\dimpu\\OneDrive\\Desktop\\360 NAVIGATION SYSTEM\\_staging\\panoramas_2048\\idx_21_IMG_20261230_093446206.jpg",
+      "outputValidation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 382869,
+        "lumaMean": 180.0,
+        "lumaStd": 54.8,
+        "issues": [],
+        "bandHeight": 1024,
+        "padTop": 0,
+        "padBottom": 0,
+        "estimatedSourceVaov": 180.0,
+        "wrapBlendApplied": false,
+        "seamBefore": {
+          "edgeMAE": 68.0,
+          "interiorMAE": 17.8,
+          "seamRatio": 3.83
+        },
+        "seamAfter": {
+          "edgeMAE": 69.2,
+          "interiorMAE": 17.7,
+          "seamRatio": 3.91
+        }
+      },
+      "status": "staged_needs_mapping"
+    },
+    {
+      "index": 22,
+      "sourceName": "IMG_20261230_093502163.jpg",
+      "sourcePath": "C:\\Users\\dimpu\\Downloads\\IMG_20261230_093502163.jpg",
+      "sourceWidth": 25464,
+      "sourceHeight": 3504,
+      "aspect": 7.267,
+      "sizeKB": 12021.9,
+      "exifDateTime": "2026:12:30 09:35:02.163",
+      "metadata": {
+        "exif": {
+          "make": "",
+          "model": "",
+          "orientation": 0,
+          "dateTime": "2026:12:30 09:35:02.163",
+          "focalLength": "",
+          "hasGps": false
+        },
+        "hasXmp": false,
+        "gpano": {}
+      },
+      "projectionClass": "ultra_wide_360_sweep",
+      "action": "pole_pad_ultrawide",
+      "fov": {
+        "inferredHaov": 360.0,
+        "inferredVaov": 49.6,
+        "vOffset": 0.0,
+        "recommendedMinYaw": null,
+        "recommendedMaxYaw": null,
+        "recommendedPitchClamp": 10.0,
+        "source": "aspect_ultrawide_360"
+      },
+      "sourceSeam": {
+        "edgeMAE": 93.9,
+        "interiorMAE": 19.8,
+        "seamRatio": 4.73
+      },
+      "anomalies": [
+        "no_xmp_gpano_tags",
+        "exif_orientation_0",
+        "raw_wrap_seam_break(edgeMAE=93.9,ratio=4.73)"
+      ],
+      "matchedLiveNodes": [
+        "F-42"
+      ],
+      "targetNode": null,
+      "oldAsset": "`f-42.jpg` (2048x1024)",
+      "heroProtected": false,
+      "stagedPath": "C:\\Users\\dimpu\\OneDrive\\Desktop\\360 NAVIGATION SYSTEM\\_staging\\panoramas_2048\\idx_22_IMG_20261230_093502163.jpg",
+      "outputValidation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 182953,
+        "lumaMean": 49.6,
+        "lumaStd": 33.8,
+        "issues": [],
+        "bandHeight": 282,
+        "padTop": 371,
+        "padBottom": 371,
+        "estimatedSourceVaov": 49.6,
+        "wrapBlendApplied": true,
+        "seamBefore": {
+          "edgeMAE": 93.8,
+          "interiorMAE": 19.8,
+          "seamRatio": 4.73
+        },
+        "seamAfter": {
+          "edgeMAE": 5.1,
+          "interiorMAE": 18.1,
+          "seamRatio": 0.28
+        }
+      },
+      "status": "upgraded_live_seam_safe"
+    },
+    {
+      "index": 23,
+      "sourceName": "IMG_20261230_093522755.jpg",
+      "sourcePath": "C:\\Users\\dimpu\\Downloads\\IMG_20261230_093522755.jpg",
+      "sourceWidth": 25408,
+      "sourceHeight": 3568,
+      "aspect": 7.121,
+      "sizeKB": 11721.2,
+      "exifDateTime": "2026:12:30 09:35:22.755",
+      "metadata": {
+        "exif": {
+          "make": "",
+          "model": "",
+          "orientation": 0,
+          "dateTime": "2026:12:30 09:35:22.755",
+          "focalLength": "",
+          "hasGps": false
+        },
+        "hasXmp": false,
+        "gpano": {}
+      },
+      "projectionClass": "ultra_wide_360_sweep",
+      "action": "pole_pad_ultrawide",
+      "fov": {
+        "inferredHaov": 360.0,
+        "inferredVaov": 50.6,
+        "vOffset": 0.0,
+        "recommendedMinYaw": null,
+        "recommendedMaxYaw": null,
+        "recommendedPitchClamp": 10.1,
+        "source": "aspect_ultrawide_360"
+      },
+      "sourceSeam": {
+        "edgeMAE": 82.4,
+        "interiorMAE": 18.7,
+        "seamRatio": 4.4
+      },
+      "anomalies": [
+        "no_xmp_gpano_tags",
+        "exif_orientation_0",
+        "raw_wrap_seam_break(edgeMAE=82.4,ratio=4.4)"
+      ],
+      "matchedLiveNodes": [],
+      "targetNode": null,
+      "oldAsset": "",
+      "heroProtected": false,
+      "stagedPath": "C:\\Users\\dimpu\\OneDrive\\Desktop\\360 NAVIGATION SYSTEM\\_staging\\panoramas_2048\\idx_23_IMG_20261230_093522755.jpg",
+      "outputValidation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 180455,
+        "lumaMean": 44.7,
+        "lumaStd": 37.7,
+        "issues": [],
+        "bandHeight": 288,
+        "padTop": 368,
+        "padBottom": 368,
+        "estimatedSourceVaov": 50.6,
+        "wrapBlendApplied": true,
+        "seamBefore": {
+          "edgeMAE": 83.1,
+          "interiorMAE": 18.7,
+          "seamRatio": 4.44
+        },
+        "seamAfter": {
+          "edgeMAE": 4.8,
+          "interiorMAE": 17.2,
+          "seamRatio": 0.28
+        }
+      },
+      "status": "staged_needs_mapping"
+    },
+    {
+      "index": 24,
+      "sourceName": "IMG_20261230_093528149.jpg",
+      "sourcePath": "C:\\Users\\dimpu\\Downloads\\IMG_20261230_093528149.jpg",
+      "sourceWidth": 7904,
+      "sourceHeight": 2288,
+      "aspect": 3.455,
+      "sizeKB": 5009.0,
+      "exifDateTime": "2026:12:30 09:35:28",
+      "metadata": {
+        "exif": {
+          "make": "Nothing",
+          "model": "Nothing Phone (3a)",
+          "orientation": 1,
+          "dateTime": "2026:12:30 09:35:28",
+          "focalLength": "",
+          "hasGps": true
+        },
+        "hasXmp": false,
+        "gpano": {}
+      },
+      "projectionClass": "wide_partial_sweep",
+      "action": "pole_pad_wide",
+      "fov": {
+        "inferredHaov": 172.7,
+        "inferredVaov": 104.2,
+        "vOffset": 0.0,
+        "recommendedMinYaw": -82.3,
+        "recommendedMaxYaw": 82.3,
+        "recommendedPitchClamp": 20.0,
+        "source": "aspect_partial_est_50vfov"
+      },
+      "sourceSeam": {
+        "edgeMAE": 29.6,
+        "interiorMAE": 19.3,
+        "seamRatio": 1.54
+      },
+      "anomalies": [
+        "no_xmp_gpano_tags",
+        "partial_horizontal_sweep_requires_yaw_clamp"
+      ],
+      "matchedLiveNodes": [],
+      "targetNode": null,
+      "oldAsset": "",
+      "heroProtected": false,
+      "stagedPath": "C:\\Users\\dimpu\\OneDrive\\Desktop\\360 NAVIGATION SYSTEM\\_staging\\panoramas_2048\\idx_24_IMG_20261230_093528149.jpg",
+      "outputValidation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 309093,
+        "lumaMean": 129.6,
+        "lumaStd": 54.4,
+        "issues": [],
+        "bandHeight": 593,
+        "padTop": 215,
+        "padBottom": 216,
+        "estimatedSourceVaov": 104.2,
+        "wrapBlendApplied": false,
+        "seamBefore": {
+          "edgeMAE": 29.6,
+          "interiorMAE": 19.3,
+          "seamRatio": 1.54
+        },
+        "seamAfter": {
+          "edgeMAE": 29.5,
+          "interiorMAE": 18.9,
+          "seamRatio": 1.55
+        }
+      },
+      "status": "staged_needs_mapping"
+    },
+    {
+      "index": 25,
+      "sourceName": "IMG_20261230_093544020.jpg",
+      "sourcePath": "C:\\Users\\dimpu\\Downloads\\IMG_20261230_093544020.jpg",
+      "sourceWidth": 25344,
+      "sourceHeight": 3400,
+      "aspect": 7.454,
+      "sizeKB": 11552.7,
+      "exifDateTime": "2026:12:30 09:35:44.020",
+      "metadata": {
+        "exif": {
+          "make": "",
+          "model": "",
+          "orientation": 0,
+          "dateTime": "2026:12:30 09:35:44.020",
+          "focalLength": "",
+          "hasGps": false
+        },
+        "hasXmp": false,
+        "gpano": {}
+      },
+      "projectionClass": "ultra_wide_360_sweep",
+      "action": "pole_pad_ultrawide",
+      "fov": {
+        "inferredHaov": 360.0,
+        "inferredVaov": 48.3,
+        "vOffset": 0.0,
+        "recommendedMinYaw": null,
+        "recommendedMaxYaw": null,
+        "recommendedPitchClamp": 10.0,
+        "source": "aspect_ultrawide_360"
+      },
+      "sourceSeam": {
+        "edgeMAE": 48.8,
+        "interiorMAE": 24.2,
+        "seamRatio": 2.02
+      },
+      "anomalies": [
+        "no_xmp_gpano_tags",
+        "exif_orientation_0",
+        "raw_wrap_seam_break(edgeMAE=48.8,ratio=2.02)"
+      ],
+      "matchedLiveNodes": [
+        "F-43"
+      ],
+      "targetNode": null,
+      "oldAsset": "`f-43.jpg` (2048x1024)",
+      "heroProtected": false,
+      "stagedPath": "C:\\Users\\dimpu\\OneDrive\\Desktop\\360 NAVIGATION SYSTEM\\_staging\\panoramas_2048\\idx_25_IMG_20261230_093544020.jpg",
+      "outputValidation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 197595,
+        "lumaMean": 66.0,
+        "lumaStd": 38.9,
+        "issues": [],
+        "bandHeight": 275,
+        "padTop": 374,
+        "padBottom": 375,
+        "estimatedSourceVaov": 48.3,
+        "wrapBlendApplied": true,
+        "seamBefore": {
+          "edgeMAE": 48.5,
+          "interiorMAE": 24.2,
+          "seamRatio": 2.01
+        },
+        "seamAfter": {
+          "edgeMAE": 3.1,
+          "interiorMAE": 21.8,
+          "seamRatio": 0.14
+        }
+      },
+      "status": "upgraded_live_seam_safe"
+    },
+    {
+      "index": 26,
+      "sourceName": "IMG_20261230_093602549.jpg",
+      "sourcePath": "C:\\Users\\dimpu\\Downloads\\IMG_20261230_093602549.jpg",
+      "sourceWidth": 25304,
+      "sourceHeight": 3608,
+      "aspect": 7.013,
+      "sizeKB": 11822.5,
+      "exifDateTime": "2026:12:30 09:36:02.549",
+      "metadata": {
+        "exif": {
+          "make": "",
+          "model": "",
+          "orientation": 0,
+          "dateTime": "2026:12:30 09:36:02.549",
+          "focalLength": "",
+          "hasGps": false
+        },
+        "hasXmp": false,
+        "gpano": {}
+      },
+      "projectionClass": "ultra_wide_360_sweep",
+      "action": "pole_pad_ultrawide",
+      "fov": {
+        "inferredHaov": 360.0,
+        "inferredVaov": 51.3,
+        "vOffset": 0.0,
+        "recommendedMinYaw": null,
+        "recommendedMaxYaw": null,
+        "recommendedPitchClamp": 10.3,
+        "source": "aspect_ultrawide_360"
+      },
+      "sourceSeam": {
+        "edgeMAE": 45.4,
+        "interiorMAE": 18.4,
+        "seamRatio": 2.46
+      },
+      "anomalies": [
+        "no_xmp_gpano_tags",
+        "exif_orientation_0",
+        "raw_wrap_seam_break(edgeMAE=45.4,ratio=2.46)"
+      ],
+      "matchedLiveNodes": [
+        "F-44"
+      ],
+      "targetNode": null,
+      "oldAsset": "`f-44.jpg` (2048x1024)",
+      "heroProtected": false,
+      "stagedPath": "C:\\Users\\dimpu\\OneDrive\\Desktop\\360 NAVIGATION SYSTEM\\_staging\\panoramas_2048\\idx_26_IMG_20261230_093602549.jpg",
+      "outputValidation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 183433,
+        "lumaMean": 51.8,
+        "lumaStd": 36.5,
+        "issues": [],
+        "bandHeight": 292,
+        "padTop": 366,
+        "padBottom": 366,
+        "estimatedSourceVaov": 51.3,
+        "wrapBlendApplied": true,
+        "seamBefore": {
+          "edgeMAE": 45.3,
+          "interiorMAE": 18.4,
+          "seamRatio": 2.46
+        },
+        "seamAfter": {
+          "edgeMAE": 2.3,
+          "interiorMAE": 16.9,
+          "seamRatio": 0.14
+        }
+      },
+      "status": "upgraded_live_seam_safe"
+    },
+    {
+      "index": 27,
+      "sourceName": "IMG_20261230_093625167.jpg",
+      "sourcePath": "C:\\Users\\dimpu\\Downloads\\IMG_20261230_093625167.jpg",
+      "sourceWidth": 10144,
+      "sourceHeight": 2416,
+      "aspect": 4.199,
+      "sizeKB": 6657.8,
+      "exifDateTime": "2026:12:30 09:36:25",
+      "metadata": {
+        "exif": {
+          "make": "Nothing",
+          "model": "Nothing Phone (3a)",
+          "orientation": 1,
+          "dateTime": "2026:12:30 09:36:25",
+          "focalLength": "",
+          "hasGps": true
+        },
+        "hasXmp": false,
+        "gpano": {}
+      },
+      "projectionClass": "wide_partial_sweep",
+      "action": "pole_pad_wide",
+      "fov": {
+        "inferredHaov": 209.9,
+        "inferredVaov": 85.8,
+        "vOffset": 0.0,
+        "recommendedMinYaw": -101.0,
+        "recommendedMaxYaw": 101.0,
+        "recommendedPitchClamp": 20.0,
+        "source": "aspect_partial_est_50vfov"
+      },
+      "sourceSeam": {
+        "edgeMAE": 55.4,
+        "interiorMAE": 16.3,
+        "seamRatio": 3.4
+      },
+      "anomalies": [
+        "no_xmp_gpano_tags",
+        "partial_horizontal_sweep_requires_yaw_clamp",
+        "raw_wrap_seam_break(edgeMAE=55.4,ratio=3.4)"
+      ],
+      "matchedLiveNodes": [],
+      "targetNode": null,
+      "oldAsset": "",
+      "heroProtected": false,
+      "stagedPath": "C:\\Users\\dimpu\\OneDrive\\Desktop\\360 NAVIGATION SYSTEM\\_staging\\panoramas_2048\\idx_27_IMG_20261230_093625167.jpg",
+      "outputValidation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 241466,
+        "lumaMean": 100.1,
+        "lumaStd": 51.1,
+        "issues": [],
+        "bandHeight": 488,
+        "padTop": 268,
+        "padBottom": 268,
+        "estimatedSourceVaov": 85.8,
+        "wrapBlendApplied": false,
+        "seamBefore": {
+          "edgeMAE": 54.6,
+          "interiorMAE": 16.3,
+          "seamRatio": 3.35
+        },
+        "seamAfter": {
+          "edgeMAE": 73.6,
+          "interiorMAE": 14.1,
+          "seamRatio": 5.2
+        }
+      },
+      "status": "staged_needs_mapping"
+    },
+    {
+      "index": 28,
+      "sourceName": "IMG_20261230_093642714.jpg",
+      "sourcePath": "C:\\Users\\dimpu\\Downloads\\IMG_20261230_093642714.jpg",
+      "sourceWidth": 2024,
+      "sourceHeight": 3608,
+      "aspect": 0.561,
+      "sizeKB": 913.0,
+      "exifDateTime": "2026:12:30 09:36:42.714",
+      "metadata": {
+        "exif": {
+          "make": "",
+          "model": "",
+          "orientation": 0,
+          "dateTime": "2026:12:30 09:36:42.714",
+          "focalLength": "",
+          "hasGps": false
+        },
+        "hasXmp": false,
+        "gpano": {}
+      },
+      "projectionClass": "cropped_or_non_pano",
+      "action": "skip_non_pano",
+      "fov": {
+        "inferredHaov": null,
+        "inferredVaov": null,
+        "vOffset": null,
+        "recommendedMinYaw": null,
+        "recommendedMaxYaw": null,
+        "recommendedPitchClamp": null,
+        "source": "non_panorama"
+      },
+      "sourceSeam": {
+        "edgeMAE": 41.8,
+        "interiorMAE": 7.7,
+        "seamRatio": 5.41
+      },
+      "anomalies": [
+        "no_xmp_gpano_tags",
+        "exif_orientation_0",
+        "non_panorama_aspect_ratio",
+        "raw_wrap_seam_break(edgeMAE=41.8,ratio=5.41)"
+      ],
+      "matchedLiveNodes": [],
+      "targetNode": null,
+      "oldAsset": "",
+      "heroProtected": false,
+      "stagedPath": null,
+      "outputValidation": null,
+      "status": "skipped_non_panorama"
+    },
+    {
+      "index": 29,
+      "sourceName": "IMG_20261230_093647597.jpg",
+      "sourcePath": "C:\\Users\\dimpu\\Downloads\\IMG_20261230_093647597.jpg",
+      "sourceWidth": 25176,
+      "sourceHeight": 3496,
+      "aspect": 7.201,
+      "sizeKB": 7739.6,
+      "exifDateTime": "2026:12:30 09:36:47.597",
+      "metadata": {
+        "exif": {
+          "make": "",
+          "model": "",
+          "orientation": 0,
+          "dateTime": "2026:12:30 09:36:47.597",
+          "focalLength": "",
+          "hasGps": false
+        },
+        "hasXmp": false,
+        "gpano": {}
+      },
+      "projectionClass": "ultra_wide_360_sweep",
+      "action": "pole_pad_ultrawide",
+      "fov": {
+        "inferredHaov": 360.0,
+        "inferredVaov": 49.9,
+        "vOffset": 0.0,
+        "recommendedMinYaw": null,
+        "recommendedMaxYaw": null,
+        "recommendedPitchClamp": 10.0,
+        "source": "aspect_ultrawide_360"
+      },
+      "sourceSeam": {
+        "edgeMAE": 32.9,
+        "interiorMAE": 13.3,
+        "seamRatio": 2.47
+      },
+      "anomalies": [
+        "no_xmp_gpano_tags",
+        "exif_orientation_0",
+        "raw_wrap_seam_break(edgeMAE=32.9,ratio=2.47)"
+      ],
+      "matchedLiveNodes": [
+        "J_NE"
+      ],
+      "targetNode": null,
+      "oldAsset": "`j_ne.jpg` (2048x1024)",
+      "heroProtected": false,
+      "stagedPath": "C:\\Users\\dimpu\\OneDrive\\Desktop\\360 NAVIGATION SYSTEM\\_staging\\panoramas_2048\\idx_29_IMG_20261230_093647597.jpg",
+      "outputValidation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 171468,
+        "lumaMean": 113.4,
+        "lumaStd": 54.5,
+        "issues": [],
+        "bandHeight": 284,
+        "padTop": 370,
+        "padBottom": 370,
+        "estimatedSourceVaov": 49.9,
+        "wrapBlendApplied": true,
+        "seamBefore": {
+          "edgeMAE": 33.0,
+          "interiorMAE": 13.3,
+          "seamRatio": 2.48
+        },
+        "seamAfter": {
+          "edgeMAE": 2.4,
+          "interiorMAE": 12.7,
+          "seamRatio": 0.19
+        }
+      },
+      "status": "upgraded_live_seam_safe"
+    },
+    {
+      "index": 30,
+      "sourceName": "IMG_20261230_093708799.jpg",
+      "sourcePath": "C:\\Users\\dimpu\\Downloads\\IMG_20261230_093708799.jpg",
+      "sourceWidth": 25376,
+      "sourceHeight": 3480,
+      "aspect": 7.292,
+      "sizeKB": 10789.7,
+      "exifDateTime": "2026:12:30 09:37:08.799",
+      "metadata": {
+        "exif": {
+          "make": "",
+          "model": "",
+          "orientation": 0,
+          "dateTime": "2026:12:30 09:37:08.799",
+          "focalLength": "",
+          "hasGps": false
+        },
+        "hasXmp": false,
+        "gpano": {}
+      },
+      "projectionClass": "ultra_wide_360_sweep",
+      "action": "pole_pad_ultrawide",
+      "fov": {
+        "inferredHaov": 360.0,
+        "inferredVaov": 49.4,
+        "vOffset": 0.0,
+        "recommendedMinYaw": null,
+        "recommendedMaxYaw": null,
+        "recommendedPitchClamp": 10.0,
+        "source": "aspect_ultrawide_360"
+      },
+      "sourceSeam": {
+        "edgeMAE": 37.2,
+        "interiorMAE": 21.3,
+        "seamRatio": 1.75
+      },
+      "anomalies": [
+        "no_xmp_gpano_tags",
+        "exif_orientation_0"
+      ],
+      "matchedLiveNodes": [
+        "EF-04"
+      ],
+      "targetNode": null,
+      "oldAsset": "`ef-04.jpg` (2048x1024)",
+      "heroProtected": false,
+      "stagedPath": "C:\\Users\\dimpu\\OneDrive\\Desktop\\360 NAVIGATION SYSTEM\\_staging\\panoramas_2048\\idx_30_IMG_20261230_093708799.jpg",
+      "outputValidation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 158989,
+        "lumaMean": 64.8,
+        "lumaStd": 44.3,
+        "issues": [],
+        "bandHeight": 281,
+        "padTop": 371,
+        "padBottom": 372,
+        "estimatedSourceVaov": 49.4,
+        "wrapBlendApplied": true,
+        "seamBefore": {
+          "edgeMAE": 37.2,
+          "interiorMAE": 21.3,
+          "seamRatio": 1.74
+        },
+        "seamAfter": {
+          "edgeMAE": 3.0,
+          "interiorMAE": 20.1,
+          "seamRatio": 0.15
+        }
+      },
+      "status": "upgraded_live_seam_safe"
+    },
+    {
+      "index": 31,
+      "sourceName": "IMG_20261230_093712849.jpg",
+      "sourcePath": "C:\\Users\\dimpu\\Downloads\\IMG_20261230_093712849.jpg",
+      "sourceWidth": 10144,
+      "sourceHeight": 2448,
+      "aspect": 4.144,
+      "sizeKB": 5977.4,
+      "exifDateTime": "2026:12:30 09:37:12",
+      "metadata": {
+        "exif": {
+          "make": "Nothing",
+          "model": "Nothing Phone (3a)",
+          "orientation": 1,
+          "dateTime": "2026:12:30 09:37:12",
+          "focalLength": "",
+          "hasGps": true
+        },
+        "hasXmp": false,
+        "gpano": {}
+      },
+      "projectionClass": "wide_partial_sweep",
+      "action": "pole_pad_wide",
+      "fov": {
+        "inferredHaov": 207.2,
+        "inferredVaov": 86.8,
+        "vOffset": 0.0,
+        "recommendedMinYaw": -99.6,
+        "recommendedMaxYaw": 99.6,
+        "recommendedPitchClamp": 20.0,
+        "source": "aspect_partial_est_50vfov"
+      },
+      "sourceSeam": {
+        "edgeMAE": 90.5,
+        "interiorMAE": 15.8,
+        "seamRatio": 5.72
+      },
+      "anomalies": [
+        "no_xmp_gpano_tags",
+        "partial_horizontal_sweep_requires_yaw_clamp",
+        "raw_wrap_seam_break(edgeMAE=90.5,ratio=5.72)"
+      ],
+      "matchedLiveNodes": [],
+      "targetNode": null,
+      "oldAsset": "",
+      "heroProtected": false,
+      "stagedPath": "C:\\Users\\dimpu\\OneDrive\\Desktop\\360 NAVIGATION SYSTEM\\_staging\\panoramas_2048\\idx_31_IMG_20261230_093712849.jpg",
+      "outputValidation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 223658,
+        "lumaMean": 109.0,
+        "lumaStd": 52.3,
+        "issues": [],
+        "bandHeight": 494,
+        "padTop": 265,
+        "padBottom": 265,
+        "estimatedSourceVaov": 86.8,
+        "wrapBlendApplied": false,
+        "seamBefore": {
+          "edgeMAE": 91.8,
+          "interiorMAE": 15.8,
+          "seamRatio": 5.8
+        },
+        "seamAfter": {
+          "edgeMAE": 85.4,
+          "interiorMAE": 14.7,
+          "seamRatio": 5.79
+        }
+      },
+      "status": "staged_needs_mapping"
+    },
+    {
+      "index": 32,
+      "sourceName": "IMG_20261230_093726948.jpg",
+      "sourcePath": "C:\\Users\\dimpu\\Downloads\\IMG_20261230_093726948.jpg",
+      "sourceWidth": 25432,
+      "sourceHeight": 3480,
+      "aspect": 7.308,
+      "sizeKB": 7118.3,
+      "exifDateTime": "2026:12:30 09:37:26.948",
+      "metadata": {
+        "exif": {
+          "make": "",
+          "model": "",
+          "orientation": 0,
+          "dateTime": "2026:12:30 09:37:26.948",
+          "focalLength": "",
+          "hasGps": false
+        },
+        "hasXmp": false,
+        "gpano": {}
+      },
+      "projectionClass": "ultra_wide_360_sweep",
+      "action": "pole_pad_ultrawide",
+      "fov": {
+        "inferredHaov": 360.0,
+        "inferredVaov": 49.2,
+        "vOffset": 0.0,
+        "recommendedMinYaw": null,
+        "recommendedMaxYaw": null,
+        "recommendedPitchClamp": 10.0,
+        "source": "aspect_ultrawide_360"
+      },
+      "sourceSeam": {
+        "edgeMAE": 83.5,
+        "interiorMAE": 23.2,
+        "seamRatio": 3.59
+      },
+      "anomalies": [
+        "no_xmp_gpano_tags",
+        "exif_orientation_0",
+        "raw_wrap_seam_break(edgeMAE=83.5,ratio=3.59)"
+      ],
+      "matchedLiveNodes": [
+        "E-41A"
+      ],
+      "targetNode": null,
+      "oldAsset": "`e-41a.jpg` (2048x1024)",
+      "heroProtected": false,
+      "stagedPath": "C:\\Users\\dimpu\\OneDrive\\Desktop\\360 NAVIGATION SYSTEM\\_staging\\panoramas_2048\\idx_32_IMG_20261230_093726948.jpg",
+      "outputValidation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 183977,
+        "lumaMean": 127.0,
+        "lumaStd": 49.4,
+        "issues": [],
+        "bandHeight": 280,
+        "padTop": 372,
+        "padBottom": 372,
+        "estimatedSourceVaov": 49.2,
+        "wrapBlendApplied": true,
+        "seamBefore": {
+          "edgeMAE": 84.3,
+          "interiorMAE": 23.2,
+          "seamRatio": 3.63
+        },
+        "seamAfter": {
+          "edgeMAE": 5.3,
+          "interiorMAE": 22.3,
+          "seamRatio": 0.24
+        }
+      },
+      "status": "upgraded_live_seam_safe"
+    },
+    {
+      "index": 33,
+      "sourceName": "IMG_20261230_093735946.jpg",
+      "sourcePath": "C:\\Users\\dimpu\\Downloads\\IMG_20261230_093735946.jpg",
+      "sourceWidth": 1920,
+      "sourceHeight": 2560,
+      "aspect": 0.75,
+      "sizeKB": 1037.5,
+      "exifDateTime": "2026:12:30 09:37:35",
+      "metadata": {
+        "exif": {
+          "make": "Nothing",
+          "model": "Nothing Phone (3a)",
+          "orientation": 1,
+          "dateTime": "2026:12:30 09:37:35",
+          "focalLength": "",
+          "hasGps": true
+        },
+        "hasXmp": false,
+        "gpano": {}
+      },
+      "projectionClass": "cropped_or_non_pano",
+      "action": "skip_non_pano",
+      "fov": {
+        "inferredHaov": null,
+        "inferredVaov": null,
+        "vOffset": null,
+        "recommendedMinYaw": null,
+        "recommendedMaxYaw": null,
+        "recommendedPitchClamp": null,
+        "source": "non_panorama"
+      },
+      "sourceSeam": {
+        "edgeMAE": 53.2,
+        "interiorMAE": 2.8,
+        "seamRatio": 19.16
+      },
+      "anomalies": [
+        "no_xmp_gpano_tags",
+        "non_panorama_aspect_ratio",
+        "raw_wrap_seam_break(edgeMAE=53.2,ratio=19.16)"
+      ],
+      "matchedLiveNodes": [],
+      "targetNode": null,
+      "oldAsset": "",
+      "heroProtected": false,
+      "stagedPath": null,
+      "outputValidation": null,
+      "status": "skipped_non_panorama"
+    },
+    {
+      "index": 34,
+      "sourceName": "IMG_20261230_093744644.jpg",
+      "sourcePath": "C:\\Users\\dimpu\\Downloads\\IMG_20261230_093744644.jpg",
+      "sourceWidth": 25424,
+      "sourceHeight": 3480,
+      "aspect": 7.306,
+      "sizeKB": 9705.2,
+      "exifDateTime": "2026:12:30 09:37:44.644",
+      "metadata": {
+        "exif": {
+          "make": "",
+          "model": "",
+          "orientation": 0,
+          "dateTime": "2026:12:30 09:37:44.644",
+          "focalLength": "",
+          "hasGps": false
+        },
+        "hasXmp": false,
+        "gpano": {}
+      },
+      "projectionClass": "ultra_wide_360_sweep",
+      "action": "pole_pad_ultrawide",
+      "fov": {
+        "inferredHaov": 360.0,
+        "inferredVaov": 49.2,
+        "vOffset": 0.0,
+        "recommendedMinYaw": null,
+        "recommendedMaxYaw": null,
+        "recommendedPitchClamp": 10.0,
+        "source": "aspect_ultrawide_360"
+      },
+      "sourceSeam": {
+        "edgeMAE": 77.4,
+        "interiorMAE": 26.9,
+        "seamRatio": 2.88
+      },
+      "anomalies": [
+        "no_xmp_gpano_tags",
+        "exif_orientation_0",
+        "raw_wrap_seam_break(edgeMAE=77.4,ratio=2.88)"
+      ],
+      "matchedLiveNodes": [
+        "E-41B",
+        "E-42"
+      ],
+      "targetNode": null,
+      "oldAsset": "`e-41b.jpg` (2048x1024)",
+      "heroProtected": false,
+      "stagedPath": "C:\\Users\\dimpu\\OneDrive\\Desktop\\360 NAVIGATION SYSTEM\\_staging\\panoramas_2048\\idx_34_IMG_20261230_093744644.jpg",
+      "outputValidation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 205938,
+        "lumaMean": 101.5,
+        "lumaStd": 49.9,
+        "issues": [],
+        "bandHeight": 280,
+        "padTop": 372,
+        "padBottom": 372,
+        "estimatedSourceVaov": 49.2,
+        "wrapBlendApplied": true,
+        "seamBefore": {
+          "edgeMAE": 78.2,
+          "interiorMAE": 26.9,
+          "seamRatio": 2.91
+        },
+        "seamAfter": {
+          "edgeMAE": 5.5,
+          "interiorMAE": 25.1,
+          "seamRatio": 0.22
+        }
+      },
+      "status": "upgraded_live_seam_safe"
+    },
+    {
+      "index": 35,
+      "sourceName": "IMG_20261230_093756025.jpg",
+      "sourcePath": "C:\\Users\\dimpu\\Downloads\\IMG_20261230_093756025.jpg",
+      "sourceWidth": 10144,
+      "sourceHeight": 2432,
+      "aspect": 4.171,
+      "sizeKB": 7610.7,
+      "exifDateTime": "2026:12:30 09:37:56",
+      "metadata": {
+        "exif": {
+          "make": "Nothing",
+          "model": "Nothing Phone (3a)",
+          "orientation": 1,
+          "dateTime": "2026:12:30 09:37:56",
+          "focalLength": "",
+          "hasGps": true
+        },
+        "hasXmp": false,
+        "gpano": {}
+      },
+      "projectionClass": "wide_partial_sweep",
+      "action": "pole_pad_wide",
+      "fov": {
+        "inferredHaov": 208.6,
+        "inferredVaov": 86.3,
+        "vOffset": 0.0,
+        "recommendedMinYaw": -100.3,
+        "recommendedMaxYaw": 100.3,
+        "recommendedPitchClamp": 20.0,
+        "source": "aspect_partial_est_50vfov"
+      },
+      "sourceSeam": {
+        "edgeMAE": 103.6,
+        "interiorMAE": 13.8,
+        "seamRatio": 7.5
+      },
+      "anomalies": [
+        "no_xmp_gpano_tags",
+        "partial_horizontal_sweep_requires_yaw_clamp",
+        "raw_wrap_seam_break(edgeMAE=103.6,ratio=7.5)"
+      ],
+      "matchedLiveNodes": [],
+      "targetNode": null,
+      "oldAsset": "",
+      "heroProtected": false,
+      "stagedPath": "C:\\Users\\dimpu\\OneDrive\\Desktop\\360 NAVIGATION SYSTEM\\_staging\\panoramas_2048\\idx_35_IMG_20261230_093756025.jpg",
+      "outputValidation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 205683,
+        "lumaMean": 61.8,
+        "lumaStd": 44.7,
+        "issues": [],
+        "bandHeight": 491,
+        "padTop": 266,
+        "padBottom": 267,
+        "estimatedSourceVaov": 86.3,
+        "wrapBlendApplied": false,
+        "seamBefore": {
+          "edgeMAE": 100.1,
+          "interiorMAE": 13.8,
+          "seamRatio": 7.25
+        },
+        "seamAfter": {
+          "edgeMAE": 104.2,
+          "interiorMAE": 12.6,
+          "seamRatio": 8.25
+        }
+      },
+      "status": "staged_needs_mapping"
+    },
+    {
+      "index": 36,
+      "sourceName": "IMG_20261230_093809975.jpg",
+      "sourcePath": "C:\\Users\\dimpu\\Downloads\\IMG_20261230_093809975.jpg",
+      "sourceWidth": 25304,
+      "sourceHeight": 3512,
+      "aspect": 7.205,
+      "sizeKB": 9475.0,
+      "exifDateTime": "2026:12:30 09:38:09.975",
+      "metadata": {
+        "exif": {
+          "make": "",
+          "model": "",
+          "orientation": 0,
+          "dateTime": "2026:12:30 09:38:09.975",
+          "focalLength": "",
+          "hasGps": false
+        },
+        "hasXmp": false,
+        "gpano": {}
+      },
+      "projectionClass": "ultra_wide_360_sweep",
+      "action": "pole_pad_ultrawide",
+      "fov": {
+        "inferredHaov": 360.0,
+        "inferredVaov": 49.9,
+        "vOffset": 0.0,
+        "recommendedMinYaw": null,
+        "recommendedMaxYaw": null,
+        "recommendedPitchClamp": 10.0,
+        "source": "aspect_ultrawide_360"
+      },
+      "sourceSeam": {
+        "edgeMAE": 73.4,
+        "interiorMAE": 27.8,
+        "seamRatio": 2.64
+      },
+      "anomalies": [
+        "no_xmp_gpano_tags",
+        "exif_orientation_0",
+        "raw_wrap_seam_break(edgeMAE=73.4,ratio=2.64)"
+      ],
+      "matchedLiveNodes": [
+        "E-43"
+      ],
+      "targetNode": null,
+      "oldAsset": "`e-43.jpg` (2048x1024)",
+      "heroProtected": false,
+      "stagedPath": "C:\\Users\\dimpu\\OneDrive\\Desktop\\360 NAVIGATION SYSTEM\\_staging\\panoramas_2048\\idx_36_IMG_20261230_093809975.jpg",
+      "outputValidation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 210403,
+        "lumaMean": 112.7,
+        "lumaStd": 52.1,
+        "issues": [],
+        "bandHeight": 284,
+        "padTop": 370,
+        "padBottom": 370,
+        "estimatedSourceVaov": 49.9,
+        "wrapBlendApplied": true,
+        "seamBefore": {
+          "edgeMAE": 73.8,
+          "interiorMAE": 27.8,
+          "seamRatio": 2.65
+        },
+        "seamAfter": {
+          "edgeMAE": 4.5,
+          "interiorMAE": 26.6,
+          "seamRatio": 0.17
+        }
+      },
+      "status": "upgraded_live_seam_safe"
+    },
+    {
+      "index": 37,
+      "sourceName": "IMG_20261230_093816397.jpg",
+      "sourcePath": "C:\\Users\\dimpu\\Downloads\\IMG_20261230_093816397.jpg",
+      "sourceWidth": 10144,
+      "sourceHeight": 2368,
+      "aspect": 4.284,
+      "sizeKB": 4679.2,
+      "exifDateTime": "2026:12:30 09:38:16",
+      "metadata": {
+        "exif": {
+          "make": "Nothing",
+          "model": "Nothing Phone (3a)",
+          "orientation": 1,
+          "dateTime": "2026:12:30 09:38:16",
+          "focalLength": "",
+          "hasGps": true
+        },
+        "hasXmp": false,
+        "gpano": {}
+      },
+      "projectionClass": "wide_partial_sweep",
+      "action": "pole_pad_wide",
+      "fov": {
+        "inferredHaov": 214.2,
+        "inferredVaov": 84.0,
+        "vOffset": 0.0,
+        "recommendedMinYaw": -103.1,
+        "recommendedMaxYaw": 103.1,
+        "recommendedPitchClamp": 20.0,
+        "source": "aspect_partial_est_50vfov"
+      },
+      "sourceSeam": {
+        "edgeMAE": 25.0,
+        "interiorMAE": 17.4,
+        "seamRatio": 1.44
+      },
+      "anomalies": [
+        "no_xmp_gpano_tags",
+        "partial_horizontal_sweep_requires_yaw_clamp"
+      ],
+      "matchedLiveNodes": [],
+      "targetNode": null,
+      "oldAsset": "",
+      "heroProtected": false,
+      "stagedPath": "C:\\Users\\dimpu\\OneDrive\\Desktop\\360 NAVIGATION SYSTEM\\_staging\\panoramas_2048\\idx_37_IMG_20261230_093816397.jpg",
+      "outputValidation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 223829,
+        "lumaMean": 149.4,
+        "lumaStd": 58.8,
+        "issues": [],
+        "bandHeight": 478,
+        "padTop": 273,
+        "padBottom": 273,
+        "estimatedSourceVaov": 84.0,
+        "wrapBlendApplied": false,
+        "seamBefore": {
+          "edgeMAE": 25.0,
+          "interiorMAE": 17.4,
+          "seamRatio": 1.44
+        },
+        "seamAfter": {
+          "edgeMAE": 34.6,
+          "interiorMAE": 16.7,
+          "seamRatio": 2.07
+        }
+      },
+      "status": "staged_needs_mapping"
+    },
+    {
+      "index": 38,
+      "sourceName": "IMG_20261230_093833064.jpg",
+      "sourcePath": "C:\\Users\\dimpu\\Downloads\\IMG_20261230_093833064.jpg",
+      "sourceWidth": 25000,
+      "sourceHeight": 3536,
+      "aspect": 7.07,
+      "sizeKB": 8916.6,
+      "exifDateTime": "2026:12:30 09:38:33.064",
+      "metadata": {
+        "exif": {
+          "make": "",
+          "model": "",
+          "orientation": 0,
+          "dateTime": "2026:12:30 09:38:33.064",
+          "focalLength": "",
+          "hasGps": false
+        },
+        "hasXmp": false,
+        "gpano": {}
+      },
+      "projectionClass": "ultra_wide_360_sweep",
+      "action": "pole_pad_ultrawide",
+      "fov": {
+        "inferredHaov": 360.0,
+        "inferredVaov": 51.0,
+        "vOffset": 0.0,
+        "recommendedMinYaw": null,
+        "recommendedMaxYaw": null,
+        "recommendedPitchClamp": 10.2,
+        "source": "aspect_ultrawide_360"
+      },
+      "sourceSeam": {
+        "edgeMAE": 152.4,
+        "interiorMAE": 24.9,
+        "seamRatio": 6.11
+      },
+      "anomalies": [
+        "no_xmp_gpano_tags",
+        "exif_orientation_0",
+        "raw_wrap_seam_break(edgeMAE=152.4,ratio=6.11)"
+      ],
+      "matchedLiveNodes": [
+        "E-44"
+      ],
+      "targetNode": null,
+      "oldAsset": "`e-44.jpg` (2048x1024)",
+      "heroProtected": false,
+      "stagedPath": "C:\\Users\\dimpu\\OneDrive\\Desktop\\360 NAVIGATION SYSTEM\\_staging\\panoramas_2048\\idx_38_IMG_20261230_093833064.jpg",
+      "outputValidation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 218664,
+        "lumaMean": 131.0,
+        "lumaStd": 47.0,
+        "issues": [],
+        "bandHeight": 290,
+        "padTop": 367,
+        "padBottom": 367,
+        "estimatedSourceVaov": 51.0,
+        "wrapBlendApplied": true,
+        "seamBefore": {
+          "edgeMAE": 152.4,
+          "interiorMAE": 24.9,
+          "seamRatio": 6.11
+        },
+        "seamAfter": {
+          "edgeMAE": 8.9,
+          "interiorMAE": 24.1,
+          "seamRatio": 0.37
+        }
+      },
+      "status": "upgraded_live_seam_safe"
+    },
+    {
+      "index": 39,
+      "sourceName": "IMG_20261230_093914227.jpg",
+      "sourcePath": "C:\\Users\\dimpu\\Downloads\\IMG_20261230_093914227.jpg",
+      "sourceWidth": 25456,
+      "sourceHeight": 3480,
+      "aspect": 7.315,
+      "sizeKB": 11284.5,
+      "exifDateTime": "2026:12:30 09:39:14.227",
+      "metadata": {
+        "exif": {
+          "make": "",
+          "model": "",
+          "orientation": 0,
+          "dateTime": "2026:12:30 09:39:14.227",
+          "focalLength": "",
+          "hasGps": false
+        },
+        "hasXmp": false,
+        "gpano": {}
+      },
+      "projectionClass": "ultra_wide_360_sweep",
+      "action": "pole_pad_ultrawide",
+      "fov": {
+        "inferredHaov": 360.0,
+        "inferredVaov": 49.2,
+        "vOffset": 0.0,
+        "recommendedMinYaw": null,
+        "recommendedMaxYaw": null,
+        "recommendedPitchClamp": 10.0,
+        "source": "aspect_ultrawide_360"
+      },
+      "sourceSeam": {
+        "edgeMAE": 57.3,
+        "interiorMAE": 27.0,
+        "seamRatio": 2.12
+      },
+      "anomalies": [
+        "no_xmp_gpano_tags",
+        "exif_orientation_0",
+        "raw_wrap_seam_break(edgeMAE=57.3,ratio=2.12)"
+      ],
+      "matchedLiveNodes": [
+        "LIFT"
+      ],
+      "targetNode": null,
+      "oldAsset": "`lift.jpg` (2048x1024)",
+      "heroProtected": true,
+      "stagedPath": "C:\\Users\\dimpu\\OneDrive\\Desktop\\360 NAVIGATION SYSTEM\\_staging\\panoramas_2048\\idx_39_IMG_20261230_093914227.jpg",
+      "outputValidation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 212368,
+        "lumaMean": 89.2,
+        "lumaStd": 47.6,
+        "issues": [],
+        "bandHeight": 280,
+        "padTop": 372,
+        "padBottom": 372,
+        "estimatedSourceVaov": 49.2,
+        "wrapBlendApplied": true,
+        "seamBefore": {
+          "edgeMAE": 57.0,
+          "interiorMAE": 27.0,
+          "seamRatio": 2.11
+        },
+        "seamAfter": {
+          "edgeMAE": 3.9,
+          "interiorMAE": 25.3,
+          "seamRatio": 0.15
+        }
+      },
+      "status": "upgraded_live_seam_safe"
+    },
+    {
+      "index": 40,
+      "sourceName": "IMG_20261230_093915764.jpg",
+      "sourcePath": "C:\\Users\\dimpu\\Downloads\\IMG_20261230_093915764.jpg",
+      "sourceWidth": 10144,
+      "sourceHeight": 2336,
+      "aspect": 4.342,
+      "sizeKB": 7384.8,
+      "exifDateTime": "2026:12:30 09:39:15",
+      "metadata": {
+        "exif": {
+          "make": "Nothing",
+          "model": "Nothing Phone (3a)",
+          "orientation": 1,
+          "dateTime": "2026:12:30 09:39:15",
+          "focalLength": "",
+          "hasGps": true
+        },
+        "hasXmp": false,
+        "gpano": {}
+      },
+      "projectionClass": "wide_partial_sweep",
+      "action": "pole_pad_wide",
+      "fov": {
+        "inferredHaov": 217.1,
+        "inferredVaov": 83.0,
+        "vOffset": 0.0,
+        "recommendedMinYaw": -104.5,
+        "recommendedMaxYaw": 104.5,
+        "recommendedPitchClamp": 19.9,
+        "source": "aspect_partial_est_50vfov"
+      },
+      "sourceSeam": {
+        "edgeMAE": 62.5,
+        "interiorMAE": 16.3,
+        "seamRatio": 3.83
+      },
+      "anomalies": [
+        "no_xmp_gpano_tags",
+        "partial_horizontal_sweep_requires_yaw_clamp",
+        "raw_wrap_seam_break(edgeMAE=62.5,ratio=3.83)"
+      ],
+      "matchedLiveNodes": [],
+      "targetNode": null,
+      "oldAsset": "",
+      "heroProtected": false,
+      "stagedPath": "C:\\Users\\dimpu\\OneDrive\\Desktop\\360 NAVIGATION SYSTEM\\_staging\\panoramas_2048\\idx_40_IMG_20261230_093915764.jpg",
+      "outputValidation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 231890,
+        "lumaMean": 76.9,
+        "lumaStd": 45.7,
+        "issues": [],
+        "bandHeight": 472,
+        "padTop": 276,
+        "padBottom": 276,
+        "estimatedSourceVaov": 83.0,
+        "wrapBlendApplied": false,
+        "seamBefore": {
+          "edgeMAE": 63.8,
+          "interiorMAE": 16.3,
+          "seamRatio": 3.91
+        },
+        "seamAfter": {
+          "edgeMAE": 64.5,
+          "interiorMAE": 14.9,
+          "seamRatio": 4.34
+        }
+      },
+      "status": "staged_needs_mapping"
+    },
+    {
+      "index": 41,
+      "sourceName": "IMG_20261230_093933356.jpg",
+      "sourcePath": "C:\\Users\\dimpu\\Downloads\\IMG_20261230_093933356.jpg",
+      "sourceWidth": 25296,
+      "sourceHeight": 3504,
+      "aspect": 7.219,
+      "sizeKB": 10571.2,
+      "exifDateTime": "2026:12:30 09:39:33.356",
+      "metadata": {
+        "exif": {
+          "make": "",
+          "model": "",
+          "orientation": 0,
+          "dateTime": "2026:12:30 09:39:33.356",
+          "focalLength": "",
+          "hasGps": false
+        },
+        "hasXmp": false,
+        "gpano": {}
+      },
+      "projectionClass": "ultra_wide_360_sweep",
+      "action": "pole_pad_ultrawide",
+      "fov": {
+        "inferredHaov": 360.0,
+        "inferredVaov": 49.9,
+        "vOffset": 0.0,
+        "recommendedMinYaw": null,
+        "recommendedMaxYaw": null,
+        "recommendedPitchClamp": 10.0,
+        "source": "aspect_ultrawide_360"
+      },
+      "sourceSeam": {
+        "edgeMAE": 90.0,
+        "interiorMAE": 31.5,
+        "seamRatio": 2.86
+      },
+      "anomalies": [
+        "no_xmp_gpano_tags",
+        "exif_orientation_0",
+        "raw_wrap_seam_break(edgeMAE=90.0,ratio=2.86)"
+      ],
+      "matchedLiveNodes": [
+        "D-44"
+      ],
+      "targetNode": null,
+      "oldAsset": "`d-44.jpg` (2048x1024)",
+      "heroProtected": false,
+      "stagedPath": "C:\\Users\\dimpu\\OneDrive\\Desktop\\360 NAVIGATION SYSTEM\\_staging\\panoramas_2048\\idx_41_IMG_20261230_093933356.jpg",
+      "outputValidation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 218302,
+        "lumaMean": 91.2,
+        "lumaStd": 43.2,
+        "issues": [],
+        "bandHeight": 284,
+        "padTop": 370,
+        "padBottom": 370,
+        "estimatedSourceVaov": 49.9,
+        "wrapBlendApplied": true,
+        "seamBefore": {
+          "edgeMAE": 90.0,
+          "interiorMAE": 31.5,
+          "seamRatio": 2.86
+        },
+        "seamAfter": {
+          "edgeMAE": 5.9,
+          "interiorMAE": 29.8,
+          "seamRatio": 0.2
+        }
+      },
+      "status": "upgraded_live_seam_safe"
+    },
+    {
+      "index": 42,
+      "sourceName": "IMG_20261230_093953224.jpg",
+      "sourcePath": "C:\\Users\\dimpu\\Downloads\\IMG_20261230_093953224.jpg",
+      "sourceWidth": 25376,
+      "sourceHeight": 3544,
+      "aspect": 7.16,
+      "sizeKB": 10994.1,
+      "exifDateTime": "2026:12:30 09:39:53.224",
+      "metadata": {
+        "exif": {
+          "make": "",
+          "model": "",
+          "orientation": 0,
+          "dateTime": "2026:12:30 09:39:53.224",
+          "focalLength": "",
+          "hasGps": false
+        },
+        "hasXmp": false,
+        "gpano": {}
+      },
+      "projectionClass": "ultra_wide_360_sweep",
+      "action": "pole_pad_ultrawide",
+      "fov": {
+        "inferredHaov": 360.0,
+        "inferredVaov": 50.3,
+        "vOffset": 0.0,
+        "recommendedMinYaw": null,
+        "recommendedMaxYaw": null,
+        "recommendedPitchClamp": 10.1,
+        "source": "aspect_ultrawide_360"
+      },
+      "sourceSeam": {
+        "edgeMAE": 61.6,
+        "interiorMAE": 25.0,
+        "seamRatio": 2.46
+      },
+      "anomalies": [
+        "no_xmp_gpano_tags",
+        "exif_orientation_0",
+        "raw_wrap_seam_break(edgeMAE=61.6,ratio=2.46)"
+      ],
+      "matchedLiveNodes": [
+        "D-43"
+      ],
+      "targetNode": null,
+      "oldAsset": "`d-43.jpg` (2048x1024)",
+      "heroProtected": false,
+      "stagedPath": "C:\\Users\\dimpu\\OneDrive\\Desktop\\360 NAVIGATION SYSTEM\\_staging\\panoramas_2048\\idx_42_IMG_20261230_093953224.jpg",
+      "outputValidation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 206436,
+        "lumaMean": 75.3,
+        "lumaStd": 43.8,
+        "issues": [],
+        "bandHeight": 286,
+        "padTop": 369,
+        "padBottom": 369,
+        "estimatedSourceVaov": 50.3,
+        "wrapBlendApplied": true,
+        "seamBefore": {
+          "edgeMAE": 61.8,
+          "interiorMAE": 25.0,
+          "seamRatio": 2.47
+        },
+        "seamAfter": {
+          "edgeMAE": 4.3,
+          "interiorMAE": 23.8,
+          "seamRatio": 0.18
+        }
+      },
+      "status": "upgraded_live_seam_safe"
+    },
+    {
+      "index": 43,
+      "sourceName": "IMG_20261230_093953470.jpg",
+      "sourcePath": "C:\\Users\\dimpu\\Downloads\\IMG_20261230_093953470.jpg",
+      "sourceWidth": 10144,
+      "sourceHeight": 2352,
+      "aspect": 4.313,
+      "sizeKB": 7800.1,
+      "exifDateTime": "2026:12:30 09:39:53",
+      "metadata": {
+        "exif": {
+          "make": "Nothing",
+          "model": "Nothing Phone (3a)",
+          "orientation": 1,
+          "dateTime": "2026:12:30 09:39:53",
+          "focalLength": "",
+          "hasGps": true
+        },
+        "hasXmp": false,
+        "gpano": {}
+      },
+      "projectionClass": "wide_partial_sweep",
+      "action": "pole_pad_wide",
+      "fov": {
+        "inferredHaov": 215.6,
+        "inferredVaov": 83.5,
+        "vOffset": 0.0,
+        "recommendedMinYaw": -103.8,
+        "recommendedMaxYaw": 103.8,
+        "recommendedPitchClamp": 20.0,
+        "source": "aspect_partial_est_50vfov"
+      },
+      "sourceSeam": {
+        "edgeMAE": 49.7,
+        "interiorMAE": 17.8,
+        "seamRatio": 2.79
+      },
+      "anomalies": [
+        "no_xmp_gpano_tags",
+        "partial_horizontal_sweep_requires_yaw_clamp",
+        "raw_wrap_seam_break(edgeMAE=49.7,ratio=2.79)"
+      ],
+      "matchedLiveNodes": [],
+      "targetNode": null,
+      "oldAsset": "",
+      "heroProtected": false,
+      "stagedPath": "C:\\Users\\dimpu\\OneDrive\\Desktop\\360 NAVIGATION SYSTEM\\_staging\\panoramas_2048\\idx_43_IMG_20261230_093953470.jpg",
+      "outputValidation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 243116,
+        "lumaMean": 71.0,
+        "lumaStd": 45.1,
+        "issues": [],
+        "bandHeight": 475,
+        "padTop": 274,
+        "padBottom": 275,
+        "estimatedSourceVaov": 83.5,
+        "wrapBlendApplied": false,
+        "seamBefore": {
+          "edgeMAE": 50.6,
+          "interiorMAE": 17.8,
+          "seamRatio": 2.85
+        },
+        "seamAfter": {
+          "edgeMAE": 47.3,
+          "interiorMAE": 17.0,
+          "seamRatio": 2.78
+        }
+      },
+      "status": "staged_needs_mapping"
+    },
+    {
+      "index": 44,
+      "sourceName": "IMG_20261230_094016850.jpg",
+      "sourcePath": "C:\\Users\\dimpu\\Downloads\\IMG_20261230_094016850.jpg",
+      "sourceWidth": 25448,
+      "sourceHeight": 3520,
+      "aspect": 7.23,
+      "sizeKB": 10956.6,
+      "exifDateTime": "2026:12:30 09:40:16.850",
+      "metadata": {
+        "exif": {
+          "make": "",
+          "model": "",
+          "orientation": 0,
+          "dateTime": "2026:12:30 09:40:16.850",
+          "focalLength": "",
+          "hasGps": false
+        },
+        "hasXmp": false,
+        "gpano": {}
+      },
+      "projectionClass": "ultra_wide_360_sweep",
+      "action": "pole_pad_ultrawide",
+      "fov": {
+        "inferredHaov": 360.0,
+        "inferredVaov": 49.7,
+        "vOffset": 0.0,
+        "recommendedMinYaw": null,
+        "recommendedMaxYaw": null,
+        "recommendedPitchClamp": 10.0,
+        "source": "aspect_ultrawide_360"
+      },
+      "sourceSeam": {
+        "edgeMAE": 50.6,
+        "interiorMAE": 26.4,
+        "seamRatio": 1.92
+      },
+      "anomalies": [
+        "no_xmp_gpano_tags",
+        "exif_orientation_0",
+        "raw_wrap_seam_break(edgeMAE=50.6,ratio=1.92)"
+      ],
+      "matchedLiveNodes": [],
+      "targetNode": null,
+      "oldAsset": "",
+      "heroProtected": false,
+      "stagedPath": "C:\\Users\\dimpu\\OneDrive\\Desktop\\360 NAVIGATION SYSTEM\\_staging\\panoramas_2048\\idx_44_IMG_20261230_094016850.jpg",
+      "outputValidation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 210697,
+        "lumaMean": 84.6,
+        "lumaStd": 47.1,
+        "issues": [],
+        "bandHeight": 283,
+        "padTop": 370,
+        "padBottom": 371,
+        "estimatedSourceVaov": 49.7,
+        "wrapBlendApplied": true,
+        "seamBefore": {
+          "edgeMAE": 51.3,
+          "interiorMAE": 26.3,
+          "seamRatio": 1.95
+        },
+        "seamAfter": {
+          "edgeMAE": 4.4,
+          "interiorMAE": 25.0,
+          "seamRatio": 0.18
+        }
+      },
+      "status": "staged_needs_mapping"
+    },
+    {
+      "index": 45,
+      "sourceName": "IMG_20261230_094029226.jpg",
+      "sourcePath": "C:\\Users\\dimpu\\Downloads\\IMG_20261230_094029226.jpg",
+      "sourceWidth": 8672,
+      "sourceHeight": 2400,
+      "aspect": 3.613,
+      "sizeKB": 5347.8,
+      "exifDateTime": "2026:12:30 09:40:29",
+      "metadata": {
+        "exif": {
+          "make": "Nothing",
+          "model": "Nothing Phone (3a)",
+          "orientation": 1,
+          "dateTime": "2026:12:30 09:40:29",
+          "focalLength": "",
+          "hasGps": true
+        },
+        "hasXmp": false,
+        "gpano": {}
+      },
+      "projectionClass": "wide_partial_sweep",
+      "action": "pole_pad_wide",
+      "fov": {
+        "inferredHaov": 180.7,
+        "inferredVaov": 99.7,
+        "vOffset": 0.0,
+        "recommendedMinYaw": -86.3,
+        "recommendedMaxYaw": 86.3,
+        "recommendedPitchClamp": 20.0,
+        "source": "aspect_partial_est_50vfov"
+      },
+      "sourceSeam": {
+        "edgeMAE": 108.6,
+        "interiorMAE": 20.3,
+        "seamRatio": 5.35
+      },
+      "anomalies": [
+        "no_xmp_gpano_tags",
+        "partial_horizontal_sweep_requires_yaw_clamp",
+        "raw_wrap_seam_break(edgeMAE=108.6,ratio=5.35)"
+      ],
+      "matchedLiveNodes": [],
+      "targetNode": null,
+      "oldAsset": "",
+      "heroProtected": false,
+      "stagedPath": "C:\\Users\\dimpu\\OneDrive\\Desktop\\360 NAVIGATION SYSTEM\\_staging\\panoramas_2048\\idx_45_IMG_20261230_094029226.jpg",
+      "outputValidation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 290730,
+        "lumaMean": 139.4,
+        "lumaStd": 54.8,
+        "issues": [],
+        "bandHeight": 567,
+        "padTop": 228,
+        "padBottom": 229,
+        "estimatedSourceVaov": 99.7,
+        "wrapBlendApplied": false,
+        "seamBefore": {
+          "edgeMAE": 108.8,
+          "interiorMAE": 20.3,
+          "seamRatio": 5.36
+        },
+        "seamAfter": {
+          "edgeMAE": 107.7,
+          "interiorMAE": 19.8,
+          "seamRatio": 5.44
+        }
+      },
+      "status": "staged_needs_mapping"
+    },
+    {
+      "index": 46,
+      "sourceName": "IMG_20261230_094041583.jpg",
+      "sourcePath": "C:\\Users\\dimpu\\Downloads\\IMG_20261230_094041583.jpg",
+      "sourceWidth": 25408,
+      "sourceHeight": 3488,
+      "aspect": 7.284,
+      "sizeKB": 10982.8,
+      "exifDateTime": "2026:12:30 09:40:41.583",
+      "metadata": {
+        "exif": {
+          "make": "",
+          "model": "",
+          "orientation": 0,
+          "dateTime": "2026:12:30 09:40:41.583",
+          "focalLength": "",
+          "hasGps": false
+        },
+        "hasXmp": false,
+        "gpano": {}
+      },
+      "projectionClass": "ultra_wide_360_sweep",
+      "action": "pole_pad_ultrawide",
+      "fov": {
+        "inferredHaov": 360.0,
+        "inferredVaov": 49.4,
+        "vOffset": 0.0,
+        "recommendedMinYaw": null,
+        "recommendedMaxYaw": null,
+        "recommendedPitchClamp": 10.0,
+        "source": "aspect_ultrawide_360"
+      },
+      "sourceSeam": {
+        "edgeMAE": 42.4,
+        "interiorMAE": 21.8,
+        "seamRatio": 1.94
+      },
+      "anomalies": [
+        "no_xmp_gpano_tags",
+        "exif_orientation_0",
+        "raw_wrap_seam_break(edgeMAE=42.4,ratio=1.94)"
+      ],
+      "matchedLiveNodes": [
+        "D-42"
+      ],
+      "targetNode": null,
+      "oldAsset": "`d-42.jpg` (2048x1024)",
+      "heroProtected": false,
+      "stagedPath": "C:\\Users\\dimpu\\OneDrive\\Desktop\\360 NAVIGATION SYSTEM\\_staging\\panoramas_2048\\idx_46_IMG_20261230_094041583.jpg",
+      "outputValidation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 204954,
+        "lumaMean": 96.2,
+        "lumaStd": 42.0,
+        "issues": [],
+        "bandHeight": 281,
+        "padTop": 371,
+        "padBottom": 372,
+        "estimatedSourceVaov": 49.4,
+        "wrapBlendApplied": true,
+        "seamBefore": {
+          "edgeMAE": 41.9,
+          "interiorMAE": 21.8,
+          "seamRatio": 1.92
+        },
+        "seamAfter": {
+          "edgeMAE": 2.8,
+          "interiorMAE": 20.3,
+          "seamRatio": 0.14
+        }
+      },
+      "status": "upgraded_live_seam_safe"
+    },
+    {
+      "index": 47,
+      "sourceName": "IMG_20261230_094043771.jpg",
+      "sourcePath": "C:\\Users\\dimpu\\Downloads\\IMG_20261230_094043771.jpg",
+      "sourceWidth": 6464,
+      "sourceHeight": 2496,
+      "aspect": 2.59,
+      "sizeKB": 5627.2,
+      "exifDateTime": "2026:12:30 09:40:43",
+      "metadata": {
+        "exif": {
+          "make": "Nothing",
+          "model": "Nothing Phone (3a)",
+          "orientation": 1,
+          "dateTime": "2026:12:30 09:40:43",
+          "focalLength": "",
+          "hasGps": true
+        },
+        "hasXmp": false,
+        "gpano": {}
+      },
+      "projectionClass": "wide_partial_sweep",
+      "action": "pole_pad_wide",
+      "fov": {
+        "inferredHaov": 129.5,
+        "inferredVaov": 139.0,
+        "vOffset": 0.0,
+        "recommendedMinYaw": -60.8,
+        "recommendedMaxYaw": 60.8,
+        "recommendedPitchClamp": 20.0,
+        "source": "aspect_partial_est_50vfov"
+      },
+      "sourceSeam": {
+        "edgeMAE": 97.3,
+        "interiorMAE": 12.1,
+        "seamRatio": 8.01
+      },
+      "anomalies": [
+        "no_xmp_gpano_tags",
+        "partial_horizontal_sweep_requires_yaw_clamp",
+        "raw_wrap_seam_break(edgeMAE=97.3,ratio=8.01)"
+      ],
+      "matchedLiveNodes": [],
+      "targetNode": null,
+      "oldAsset": "",
+      "heroProtected": false,
+      "stagedPath": "C:\\Users\\dimpu\\OneDrive\\Desktop\\360 NAVIGATION SYSTEM\\_staging\\panoramas_2048\\idx_47_IMG_20261230_094043771.jpg",
+      "outputValidation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 305766,
+        "lumaMean": 74.2,
+        "lumaStd": 63.5,
+        "issues": [],
+        "bandHeight": 791,
+        "padTop": 116,
+        "padBottom": 117,
+        "estimatedSourceVaov": 139.0,
+        "wrapBlendApplied": false,
+        "seamBefore": {
+          "edgeMAE": 97.3,
+          "interiorMAE": 12.1,
+          "seamRatio": 8.01
+        },
+        "seamAfter": {
+          "edgeMAE": 95.1,
+          "interiorMAE": 13.2,
+          "seamRatio": 7.19
+        }
+      },
+      "status": "staged_needs_mapping"
+    },
+    {
+      "index": 48,
+      "sourceName": "IMG_20261230_094059161.jpg",
+      "sourcePath": "C:\\Users\\dimpu\\Downloads\\IMG_20261230_094059161.jpg",
+      "sourceWidth": 4320,
+      "sourceHeight": 2512,
+      "aspect": 1.72,
+      "sizeKB": 2780.4,
+      "exifDateTime": "2026:12:30 09:40:59",
+      "metadata": {
+        "exif": {
+          "make": "Nothing",
+          "model": "Nothing Phone (3a)",
+          "orientation": 1,
+          "dateTime": "2026:12:30 09:40:59",
+          "focalLength": "",
+          "hasGps": true
+        },
+        "hasXmp": false,
+        "gpano": {}
+      },
+      "projectionClass": "cropped_or_non_pano",
+      "action": "skip_non_pano",
+      "fov": {
+        "inferredHaov": null,
+        "inferredVaov": null,
+        "vOffset": null,
+        "recommendedMinYaw": null,
+        "recommendedMaxYaw": null,
+        "recommendedPitchClamp": null,
+        "source": "non_panorama"
+      },
+      "sourceSeam": {
+        "edgeMAE": 75.2,
+        "interiorMAE": 14.0,
+        "seamRatio": 5.36
+      },
+      "anomalies": [
+        "no_xmp_gpano_tags",
+        "non_panorama_aspect_ratio",
+        "raw_wrap_seam_break(edgeMAE=75.2,ratio=5.36)"
+      ],
+      "matchedLiveNodes": [],
+      "targetNode": null,
+      "oldAsset": "",
+      "heroProtected": false,
+      "stagedPath": null,
+      "outputValidation": null,
+      "status": "skipped_non_panorama"
+    },
+    {
+      "index": 49,
+      "sourceName": "IMG_20261230_094102380.jpg",
+      "sourcePath": "C:\\Users\\dimpu\\Downloads\\IMG_20261230_094102380.jpg",
+      "sourceWidth": 25408,
+      "sourceHeight": 3392,
+      "aspect": 7.491,
+      "sizeKB": 11514.4,
+      "exifDateTime": "2026:12:30 09:41:02.380",
+      "metadata": {
+        "exif": {
+          "make": "",
+          "model": "",
+          "orientation": 0,
+          "dateTime": "2026:12:30 09:41:02.380",
+          "focalLength": "",
+          "hasGps": false
+        },
+        "hasXmp": false,
+        "gpano": {}
+      },
+      "projectionClass": "ultra_wide_360_sweep",
+      "action": "pole_pad_ultrawide",
+      "fov": {
+        "inferredHaov": 360.0,
+        "inferredVaov": 48.0,
+        "vOffset": 0.0,
+        "recommendedMinYaw": null,
+        "recommendedMaxYaw": null,
+        "recommendedPitchClamp": 10.0,
+        "source": "aspect_ultrawide_360"
+      },
+      "sourceSeam": {
+        "edgeMAE": 35.9,
+        "interiorMAE": 17.8,
+        "seamRatio": 2.01
+      },
+      "anomalies": [
+        "no_xmp_gpano_tags",
+        "exif_orientation_0",
+        "raw_wrap_seam_break(edgeMAE=35.9,ratio=2.01)"
+      ],
+      "matchedLiveNodes": [
+        "D-41"
+      ],
+      "targetNode": null,
+      "oldAsset": "`d-41.jpg` (2048x1024)",
+      "heroProtected": false,
+      "stagedPath": "C:\\Users\\dimpu\\OneDrive\\Desktop\\360 NAVIGATION SYSTEM\\_staging\\panoramas_2048\\idx_49_IMG_20261230_094102380.jpg",
+      "outputValidation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 173113,
+        "lumaMean": 81.4,
+        "lumaStd": 45.0,
+        "issues": [],
+        "bandHeight": 273,
+        "padTop": 375,
+        "padBottom": 376,
+        "estimatedSourceVaov": 48.0,
+        "wrapBlendApplied": true,
+        "seamBefore": {
+          "edgeMAE": 36.5,
+          "interiorMAE": 17.8,
+          "seamRatio": 2.05
+        },
+        "seamAfter": {
+          "edgeMAE": 2.3,
+          "interiorMAE": 17.3,
+          "seamRatio": 0.13
+        }
+      },
+      "status": "upgraded_live_seam_safe"
+    },
+    {
+      "index": 50,
+      "sourceName": "IMG_20261230_094109602.jpg",
+      "sourcePath": "C:\\Users\\dimpu\\Downloads\\IMG_20261230_094109602.jpg",
+      "sourceWidth": 5792,
+      "sourceHeight": 2528,
+      "aspect": 2.291,
+      "sizeKB": 3956.1,
+      "exifDateTime": "2026:12:30 09:41:09",
+      "metadata": {
+        "exif": {
+          "make": "Nothing",
+          "model": "Nothing Phone (3a)",
+          "orientation": 1,
+          "dateTime": "2026:12:30 09:41:09",
+          "focalLength": "",
+          "hasGps": true
+        },
+        "hasXmp": false,
+        "gpano": {}
+      },
+      "projectionClass": "wide_partial_sweep",
+      "action": "pole_pad_wide",
+      "fov": {
+        "inferredHaov": 114.6,
+        "inferredVaov": 157.1,
+        "vOffset": 0.0,
+        "recommendedMinYaw": -53.3,
+        "recommendedMaxYaw": 53.3,
+        "recommendedPitchClamp": 20.0,
+        "source": "aspect_partial_est_50vfov"
+      },
+      "sourceSeam": {
+        "edgeMAE": 85.8,
+        "interiorMAE": 15.0,
+        "seamRatio": 5.71
+      },
+      "anomalies": [
+        "no_xmp_gpano_tags",
+        "partial_horizontal_sweep_requires_yaw_clamp",
+        "raw_wrap_seam_break(edgeMAE=85.8,ratio=5.71)"
+      ],
+      "matchedLiveNodes": [],
+      "targetNode": null,
+      "oldAsset": "",
+      "heroProtected": false,
+      "stagedPath": "C:\\Users\\dimpu\\OneDrive\\Desktop\\360 NAVIGATION SYSTEM\\_staging\\panoramas_2048\\idx_50_IMG_20261230_094109602.jpg",
+      "outputValidation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 404620,
+        "lumaMean": 155.4,
+        "lumaStd": 60.4,
+        "issues": [],
+        "bandHeight": 894,
+        "padTop": 65,
+        "padBottom": 65,
+        "estimatedSourceVaov": 157.1,
+        "wrapBlendApplied": false,
+        "seamBefore": {
+          "edgeMAE": 85.8,
+          "interiorMAE": 15.0,
+          "seamRatio": 5.71
+        },
+        "seamAfter": {
+          "edgeMAE": 75.7,
+          "interiorMAE": 16.6,
+          "seamRatio": 4.56
+        }
+      },
+      "status": "staged_needs_mapping"
+    },
+    {
+      "index": 51,
+      "sourceName": "IMG_20261230_094120377.jpg",
+      "sourcePath": "C:\\Users\\dimpu\\Downloads\\IMG_20261230_094120377.jpg",
+      "sourceWidth": 4448,
+      "sourceHeight": 2512,
+      "aspect": 1.771,
+      "sizeKB": 3727.5,
+      "exifDateTime": "2026:12:30 09:41:20",
+      "metadata": {
+        "exif": {
+          "make": "Nothing",
+          "model": "Nothing Phone (3a)",
+          "orientation": 1,
+          "dateTime": "2026:12:30 09:41:20",
+          "focalLength": "",
+          "hasGps": true
+        },
+        "hasXmp": false,
+        "gpano": {}
+      },
+      "projectionClass": "cropped_or_non_pano",
+      "action": "skip_non_pano",
+      "fov": {
+        "inferredHaov": null,
+        "inferredVaov": null,
+        "vOffset": null,
+        "recommendedMinYaw": null,
+        "recommendedMaxYaw": null,
+        "recommendedPitchClamp": null,
+        "source": "non_panorama"
+      },
+      "sourceSeam": {
+        "edgeMAE": 91.0,
+        "interiorMAE": 14.2,
+        "seamRatio": 6.41
+      },
+      "anomalies": [
+        "no_xmp_gpano_tags",
+        "non_panorama_aspect_ratio",
+        "raw_wrap_seam_break(edgeMAE=91.0,ratio=6.41)"
+      ],
+      "matchedLiveNodes": [],
+      "targetNode": null,
+      "oldAsset": "",
+      "heroProtected": false,
+      "stagedPath": null,
+      "outputValidation": null,
+      "status": "skipped_non_panorama"
+    },
+    {
+      "index": 52,
+      "sourceName": "IMG_20261230_094132370.jpg",
+      "sourcePath": "C:\\Users\\dimpu\\Downloads\\IMG_20261230_094132370.jpg",
+      "sourceWidth": 6784,
+      "sourceHeight": 2528,
+      "aspect": 2.684,
+      "sizeKB": 5112.8,
+      "exifDateTime": "2026:12:30 09:41:32",
+      "metadata": {
+        "exif": {
+          "make": "Nothing",
+          "model": "Nothing Phone (3a)",
+          "orientation": 1,
+          "dateTime": "2026:12:30 09:41:32",
+          "focalLength": "",
+          "hasGps": true
+        },
+        "hasXmp": false,
+        "gpano": {}
+      },
+      "projectionClass": "wide_partial_sweep",
+      "action": "pole_pad_wide",
+      "fov": {
+        "inferredHaov": 134.2,
+        "inferredVaov": 134.1,
+        "vOffset": 0.0,
+        "recommendedMinYaw": -63.1,
+        "recommendedMaxYaw": 63.1,
+        "recommendedPitchClamp": 20.0,
+        "source": "aspect_partial_est_50vfov"
+      },
+      "sourceSeam": {
+        "edgeMAE": 106.6,
+        "interiorMAE": 17.9,
+        "seamRatio": 5.97
+      },
+      "anomalies": [
+        "no_xmp_gpano_tags",
+        "partial_horizontal_sweep_requires_yaw_clamp",
+        "raw_wrap_seam_break(edgeMAE=106.6,ratio=5.97)"
+      ],
+      "matchedLiveNodes": [],
+      "targetNode": null,
+      "oldAsset": "",
+      "heroProtected": false,
+      "stagedPath": "C:\\Users\\dimpu\\OneDrive\\Desktop\\360 NAVIGATION SYSTEM\\_staging\\panoramas_2048\\idx_52_IMG_20261230_094132370.jpg",
+      "outputValidation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 344217,
+        "lumaMean": 107.3,
+        "lumaStd": 50.4,
+        "issues": [],
+        "bandHeight": 763,
+        "padTop": 130,
+        "padBottom": 131,
+        "estimatedSourceVaov": 134.1,
+        "wrapBlendApplied": false,
+        "seamBefore": {
+          "edgeMAE": 106.6,
+          "interiorMAE": 17.9,
+          "seamRatio": 5.97
+        },
+        "seamAfter": {
+          "edgeMAE": 112.3,
+          "interiorMAE": 18.9,
+          "seamRatio": 5.93
+        }
+      },
+      "status": "staged_needs_mapping"
+    },
+    {
+      "index": 53,
+      "sourceName": "IMG_20261230_094140115.jpg",
+      "sourcePath": "C:\\Users\\dimpu\\Downloads\\IMG_20261230_094140115.jpg",
+      "sourceWidth": 25296,
+      "sourceHeight": 3272,
+      "aspect": 7.731,
+      "sizeKB": 9509.5,
+      "exifDateTime": "2026:12:30 09:41:40.115",
+      "metadata": {
+        "exif": {
+          "make": "",
+          "model": "",
+          "orientation": 0,
+          "dateTime": "2026:12:30 09:41:40.115",
+          "focalLength": "",
+          "hasGps": false
+        },
+        "hasXmp": false,
+        "gpano": {}
+      },
+      "projectionClass": "ultra_wide_360_sweep",
+      "action": "pole_pad_ultrawide",
+      "fov": {
+        "inferredHaov": 360.0,
+        "inferredVaov": 46.6,
+        "vOffset": 0.0,
+        "recommendedMinYaw": null,
+        "recommendedMaxYaw": null,
+        "recommendedPitchClamp": 10.0,
+        "source": "aspect_ultrawide_360"
+      },
+      "sourceSeam": {
+        "edgeMAE": 71.1,
+        "interiorMAE": 21.4,
+        "seamRatio": 3.32
+      },
+      "anomalies": [
+        "no_xmp_gpano_tags",
+        "exif_orientation_0",
+        "raw_wrap_seam_break(edgeMAE=71.1,ratio=3.32)"
+      ],
+      "matchedLiveNodes": [
+        "J_NW"
+      ],
+      "targetNode": null,
+      "oldAsset": "`j_nw.jpg` (2048x1024)",
+      "heroProtected": false,
+      "stagedPath": "C:\\Users\\dimpu\\OneDrive\\Desktop\\360 NAVIGATION SYSTEM\\_staging\\panoramas_2048\\idx_53_IMG_20261230_094140115.jpg",
+      "outputValidation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 199865,
+        "lumaMean": 96.0,
+        "lumaStd": 48.3,
+        "issues": [],
+        "bandHeight": 265,
+        "padTop": 379,
+        "padBottom": 380,
+        "estimatedSourceVaov": 46.6,
+        "wrapBlendApplied": true,
+        "seamBefore": {
+          "edgeMAE": 71.1,
+          "interiorMAE": 21.4,
+          "seamRatio": 3.32
+        },
+        "seamAfter": {
+          "edgeMAE": 4.4,
+          "interiorMAE": 20.1,
+          "seamRatio": 0.22
+        }
+      },
+      "status": "upgraded_live_seam_safe"
+    },
+    {
+      "index": 54,
+      "sourceName": "IMG_20261230_094207647.jpg",
+      "sourcePath": "C:\\Users\\dimpu\\Downloads\\IMG_20261230_094207647.jpg",
+      "sourceWidth": 6704,
+      "sourceHeight": 2416,
+      "aspect": 2.775,
+      "sizeKB": 4228.8,
+      "exifDateTime": "2026:12:30 09:42:07",
+      "metadata": {
+        "exif": {
+          "make": "Nothing",
+          "model": "Nothing Phone (3a)",
+          "orientation": 1,
+          "dateTime": "2026:12:30 09:42:07",
+          "focalLength": "",
+          "hasGps": true
+        },
+        "hasXmp": false,
+        "gpano": {}
+      },
+      "projectionClass": "wide_partial_sweep",
+      "action": "pole_pad_wide",
+      "fov": {
+        "inferredHaov": 138.7,
+        "inferredVaov": 129.7,
+        "vOffset": 0.0,
+        "recommendedMinYaw": -65.3,
+        "recommendedMaxYaw": 65.3,
+        "recommendedPitchClamp": 20.0,
+        "source": "aspect_partial_est_50vfov"
+      },
+      "sourceSeam": {
+        "edgeMAE": 69.7,
+        "interiorMAE": 15.4,
+        "seamRatio": 4.53
+      },
+      "anomalies": [
+        "no_xmp_gpano_tags",
+        "partial_horizontal_sweep_requires_yaw_clamp",
+        "raw_wrap_seam_break(edgeMAE=69.7,ratio=4.53)"
+      ],
+      "matchedLiveNodes": [],
+      "targetNode": null,
+      "oldAsset": "",
+      "heroProtected": false,
+      "stagedPath": "C:\\Users\\dimpu\\OneDrive\\Desktop\\360 NAVIGATION SYSTEM\\_staging\\panoramas_2048\\idx_54_IMG_20261230_094207647.jpg",
+      "outputValidation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 330999,
+        "lumaMean": 142.8,
+        "lumaStd": 48.5,
+        "issues": [],
+        "bandHeight": 738,
+        "padTop": 143,
+        "padBottom": 143,
+        "estimatedSourceVaov": 129.7,
+        "wrapBlendApplied": false,
+        "seamBefore": {
+          "edgeMAE": 69.7,
+          "interiorMAE": 15.4,
+          "seamRatio": 4.53
+        },
+        "seamAfter": {
+          "edgeMAE": 64.7,
+          "interiorMAE": 16.3,
+          "seamRatio": 3.97
+        }
+      },
+      "status": "staged_needs_mapping"
+    },
+    {
+      "index": 55,
+      "sourceName": "IMG_20261230_094219006.jpg",
+      "sourcePath": "C:\\Users\\dimpu\\Downloads\\IMG_20261230_094219006.jpg",
+      "sourceWidth": 25360,
+      "sourceHeight": 3544,
+      "aspect": 7.156,
+      "sizeKB": 10073.4,
+      "exifDateTime": "2026:12:30 09:42:19.006",
+      "metadata": {
+        "exif": {
+          "make": "",
+          "model": "",
+          "orientation": 0,
+          "dateTime": "2026:12:30 09:42:19.006",
+          "focalLength": "",
+          "hasGps": false
+        },
+        "hasXmp": false,
+        "gpano": {}
+      },
+      "projectionClass": "ultra_wide_360_sweep",
+      "action": "pole_pad_ultrawide",
+      "fov": {
+        "inferredHaov": 360.0,
+        "inferredVaov": 50.3,
+        "vOffset": 0.0,
+        "recommendedMinYaw": null,
+        "recommendedMaxYaw": null,
+        "recommendedPitchClamp": 10.1,
+        "source": "aspect_ultrawide_360"
+      },
+      "sourceSeam": {
+        "edgeMAE": 56.9,
+        "interiorMAE": 24.3,
+        "seamRatio": 2.35
+      },
+      "anomalies": [
+        "no_xmp_gpano_tags",
+        "exif_orientation_0",
+        "raw_wrap_seam_break(edgeMAE=56.9,ratio=2.35)"
+      ],
+      "matchedLiveNodes": [
+        "J_SW"
+      ],
+      "targetNode": null,
+      "oldAsset": "`j_sw.jpg` (2048x1024)",
+      "heroProtected": false,
+      "stagedPath": "C:\\Users\\dimpu\\OneDrive\\Desktop\\360 NAVIGATION SYSTEM\\_staging\\panoramas_2048\\idx_55_IMG_20261230_094219006.jpg",
+      "outputValidation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 195100,
+        "lumaMean": 84.4,
+        "lumaStd": 40.7,
+        "issues": [],
+        "bandHeight": 286,
+        "padTop": 369,
+        "padBottom": 369,
+        "estimatedSourceVaov": 50.3,
+        "wrapBlendApplied": true,
+        "seamBefore": {
+          "edgeMAE": 57.2,
+          "interiorMAE": 24.3,
+          "seamRatio": 2.36
+        },
+        "seamAfter": {
+          "edgeMAE": 3.5,
+          "interiorMAE": 21.9,
+          "seamRatio": 0.16
+        }
+      },
+      "status": "upgraded_live_seam_safe"
+    },
+    {
+      "index": 56,
+      "sourceName": "IMG_20261230_094224341.jpg",
+      "sourcePath": "C:\\Users\\dimpu\\Downloads\\IMG_20261230_094224341.jpg",
+      "sourceWidth": 6384,
+      "sourceHeight": 2416,
+      "aspect": 2.642,
+      "sizeKB": 4761.8,
+      "exifDateTime": "2026:12:30 09:42:24",
+      "metadata": {
+        "exif": {
+          "make": "Nothing",
+          "model": "Nothing Phone (3a)",
+          "orientation": 1,
+          "dateTime": "2026:12:30 09:42:24",
+          "focalLength": "",
+          "hasGps": true
+        },
+        "hasXmp": false,
+        "gpano": {}
+      },
+      "projectionClass": "wide_partial_sweep",
+      "action": "pole_pad_wide",
+      "fov": {
+        "inferredHaov": 132.1,
+        "inferredVaov": 136.2,
+        "vOffset": 0.0,
+        "recommendedMinYaw": -62.0,
+        "recommendedMaxYaw": 62.0,
+        "recommendedPitchClamp": 20.0,
+        "source": "aspect_partial_est_50vfov"
+      },
+      "sourceSeam": {
+        "edgeMAE": 82.4,
+        "interiorMAE": 14.1,
+        "seamRatio": 5.83
+      },
+      "anomalies": [
+        "no_xmp_gpano_tags",
+        "partial_horizontal_sweep_requires_yaw_clamp",
+        "raw_wrap_seam_break(edgeMAE=82.4,ratio=5.83)"
+      ],
+      "matchedLiveNodes": [],
+      "targetNode": null,
+      "oldAsset": "",
+      "heroProtected": false,
+      "stagedPath": "C:\\Users\\dimpu\\OneDrive\\Desktop\\360 NAVIGATION SYSTEM\\_staging\\panoramas_2048\\idx_56_IMG_20261230_094224341.jpg",
+      "outputValidation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 339465,
+        "lumaMean": 97.9,
+        "lumaStd": 47.7,
+        "issues": [],
+        "bandHeight": 775,
+        "padTop": 124,
+        "padBottom": 125,
+        "estimatedSourceVaov": 136.2,
+        "wrapBlendApplied": false,
+        "seamBefore": {
+          "edgeMAE": 82.4,
+          "interiorMAE": 14.1,
+          "seamRatio": 5.83
+        },
+        "seamAfter": {
+          "edgeMAE": 96.1,
+          "interiorMAE": 16.2,
+          "seamRatio": 5.92
+        }
+      },
+      "status": "staged_needs_mapping"
+    },
+    {
+      "index": 57,
+      "sourceName": "IMG_20261230_094251069.jpg",
+      "sourcePath": "C:\\Users\\dimpu\\Downloads\\IMG_20261230_094251069.jpg",
+      "sourceWidth": 25368,
+      "sourceHeight": 3320,
+      "aspect": 7.641,
+      "sizeKB": 6184.5,
+      "exifDateTime": "2026:12:30 09:42:51.069",
+      "metadata": {
+        "exif": {
+          "make": "",
+          "model": "",
+          "orientation": 0,
+          "dateTime": "2026:12:30 09:42:51.069",
+          "focalLength": "",
+          "hasGps": false
+        },
+        "hasXmp": false,
+        "gpano": {}
+      },
+      "projectionClass": "ultra_wide_360_sweep",
+      "action": "pole_pad_ultrawide",
+      "fov": {
+        "inferredHaov": 360.0,
+        "inferredVaov": 47.1,
+        "vOffset": 0.0,
+        "recommendedMinYaw": null,
+        "recommendedMaxYaw": null,
+        "recommendedPitchClamp": 10.0,
+        "source": "aspect_ultrawide_360"
+      },
+      "sourceSeam": {
+        "edgeMAE": 57.2,
+        "interiorMAE": 16.5,
+        "seamRatio": 3.46
+      },
+      "anomalies": [
+        "no_xmp_gpano_tags",
+        "exif_orientation_0",
+        "raw_wrap_seam_break(edgeMAE=57.2,ratio=3.46)"
+      ],
+      "matchedLiveNodes": [],
+      "targetNode": null,
+      "oldAsset": "",
+      "heroProtected": false,
+      "stagedPath": "C:\\Users\\dimpu\\OneDrive\\Desktop\\360 NAVIGATION SYSTEM\\_staging\\panoramas_2048\\idx_57_IMG_20261230_094251069.jpg",
+      "outputValidation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 157220,
+        "lumaMean": 144.3,
+        "lumaStd": 43.4,
+        "issues": [],
+        "bandHeight": 268,
+        "padTop": 378,
+        "padBottom": 378,
+        "estimatedSourceVaov": 47.1,
+        "wrapBlendApplied": true,
+        "seamBefore": {
+          "edgeMAE": 57.2,
+          "interiorMAE": 16.5,
+          "seamRatio": 3.46
+        },
+        "seamAfter": {
+          "edgeMAE": 3.4,
+          "interiorMAE": 15.4,
+          "seamRatio": 0.22
+        }
+      },
+      "status": "staged_needs_mapping"
+    },
+    {
+      "index": 58,
+      "sourceName": "IMG_20261230_094309994.jpg",
+      "sourcePath": "C:\\Users\\dimpu\\Downloads\\IMG_20261230_094309994.jpg",
+      "sourceWidth": 25144,
+      "sourceHeight": 3360,
+      "aspect": 7.483,
+      "sizeKB": 8778.2,
+      "exifDateTime": "2026:12:30 09:43:09.994",
+      "metadata": {
+        "exif": {
+          "make": "",
+          "model": "",
+          "orientation": 0,
+          "dateTime": "2026:12:30 09:43:09.994",
+          "focalLength": "",
+          "hasGps": false
+        },
+        "hasXmp": false,
+        "gpano": {}
+      },
+      "projectionClass": "ultra_wide_360_sweep",
+      "action": "pole_pad_ultrawide",
+      "fov": {
+        "inferredHaov": 360.0,
+        "inferredVaov": 48.2,
+        "vOffset": 0.0,
+        "recommendedMinYaw": null,
+        "recommendedMaxYaw": null,
+        "recommendedPitchClamp": 10.0,
+        "source": "aspect_ultrawide_360"
+      },
+      "sourceSeam": {
+        "edgeMAE": 117.2,
+        "interiorMAE": 19.8,
+        "seamRatio": 5.91
+      },
+      "anomalies": [
+        "no_xmp_gpano_tags",
+        "exif_orientation_0",
+        "raw_wrap_seam_break(edgeMAE=117.2,ratio=5.91)"
+      ],
+      "matchedLiveNodes": [
+        "AB-04"
+      ],
+      "targetNode": null,
+      "oldAsset": "`ab-04.jpg` (2048x1024)",
+      "heroProtected": true,
+      "stagedPath": "C:\\Users\\dimpu\\OneDrive\\Desktop\\360 NAVIGATION SYSTEM\\_staging\\panoramas_2048\\idx_58_IMG_20261230_094309994.jpg",
+      "outputValidation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 159308,
+        "lumaMean": 78.2,
+        "lumaStd": 43.8,
+        "issues": [],
+        "bandHeight": 274,
+        "padTop": 375,
+        "padBottom": 375,
+        "estimatedSourceVaov": 48.2,
+        "wrapBlendApplied": true,
+        "seamBefore": {
+          "edgeMAE": 117.1,
+          "interiorMAE": 19.8,
+          "seamRatio": 5.91
+        },
+        "seamAfter": {
+          "edgeMAE": 7.1,
+          "interiorMAE": 18.4,
+          "seamRatio": 0.39
+        }
+      },
+      "status": "upgraded_live_seam_safe"
+    },
+    {
+      "index": 59,
+      "sourceName": "IMG_20261230_094328562.jpg",
+      "sourcePath": "C:\\Users\\dimpu\\Downloads\\IMG_20261230_094328562.jpg",
+      "sourceWidth": 25392,
+      "sourceHeight": 3392,
+      "aspect": 7.486,
+      "sizeKB": 10389.8,
+      "exifDateTime": "2026:12:30 09:43:28.562",
+      "metadata": {
+        "exif": {
+          "make": "",
+          "model": "",
+          "orientation": 0,
+          "dateTime": "2026:12:30 09:43:28.562",
+          "focalLength": "",
+          "hasGps": false
+        },
+        "hasXmp": false,
+        "gpano": {}
+      },
+      "projectionClass": "ultra_wide_360_sweep",
+      "action": "pole_pad_ultrawide",
+      "fov": {
+        "inferredHaov": 360.0,
+        "inferredVaov": 48.2,
+        "vOffset": 0.0,
+        "recommendedMinYaw": null,
+        "recommendedMaxYaw": null,
+        "recommendedPitchClamp": 10.0,
+        "source": "aspect_ultrawide_360"
+      },
+      "sourceSeam": {
+        "edgeMAE": 64.2,
+        "interiorMAE": 21.6,
+        "seamRatio": 2.97
+      },
+      "anomalies": [
+        "no_xmp_gpano_tags",
+        "exif_orientation_0",
+        "raw_wrap_seam_break(edgeMAE=64.2,ratio=2.97)"
+      ],
+      "matchedLiveNodes": [
+        "B-41A",
+        "B-41B"
+      ],
+      "targetNode": null,
+      "oldAsset": "`b-41a.jpg` (2048x1024)",
+      "heroProtected": false,
+      "stagedPath": "C:\\Users\\dimpu\\OneDrive\\Desktop\\360 NAVIGATION SYSTEM\\_staging\\panoramas_2048\\idx_59_IMG_20261230_094328562.jpg",
+      "outputValidation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 191597,
+        "lumaMean": 84.6,
+        "lumaStd": 40.7,
+        "issues": [],
+        "bandHeight": 274,
+        "padTop": 375,
+        "padBottom": 375,
+        "estimatedSourceVaov": 48.2,
+        "wrapBlendApplied": true,
+        "seamBefore": {
+          "edgeMAE": 64.5,
+          "interiorMAE": 21.6,
+          "seamRatio": 2.98
+        },
+        "seamAfter": {
+          "edgeMAE": 4.7,
+          "interiorMAE": 21.2,
+          "seamRatio": 0.22
+        }
+      },
+      "status": "upgraded_live_seam_safe"
+    },
+    {
+      "index": 60,
+      "sourceName": "IMG_20261230_094346186.jpg",
+      "sourcePath": "C:\\Users\\dimpu\\Downloads\\IMG_20261230_094346186.jpg",
+      "sourceWidth": 25400,
+      "sourceHeight": 3400,
+      "aspect": 7.471,
+      "sizeKB": 10415.7,
+      "exifDateTime": "2026:12:30 09:43:46.186",
+      "metadata": {
+        "exif": {
+          "make": "",
+          "model": "",
+          "orientation": 0,
+          "dateTime": "2026:12:30 09:43:46.186",
+          "focalLength": "",
+          "hasGps": false
+        },
+        "hasXmp": false,
+        "gpano": {}
+      },
+      "projectionClass": "ultra_wide_360_sweep",
+      "action": "pole_pad_ultrawide",
+      "fov": {
+        "inferredHaov": 360.0,
+        "inferredVaov": 48.2,
+        "vOffset": 0.0,
+        "recommendedMinYaw": null,
+        "recommendedMaxYaw": null,
+        "recommendedPitchClamp": 10.0,
+        "source": "aspect_ultrawide_360"
+      },
+      "sourceSeam": {
+        "edgeMAE": 64.4,
+        "interiorMAE": 18.8,
+        "seamRatio": 3.43
+      },
+      "anomalies": [
+        "no_xmp_gpano_tags",
+        "exif_orientation_0",
+        "raw_wrap_seam_break(edgeMAE=64.4,ratio=3.43)"
+      ],
+      "matchedLiveNodes": [
+        "B-42"
+      ],
+      "targetNode": null,
+      "oldAsset": "`b-42.jpg` (2048x1024)",
+      "heroProtected": false,
+      "stagedPath": "C:\\Users\\dimpu\\OneDrive\\Desktop\\360 NAVIGATION SYSTEM\\_staging\\panoramas_2048\\idx_60_IMG_20261230_094346186.jpg",
+      "outputValidation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 161171,
+        "lumaMean": 52.3,
+        "lumaStd": 37.3,
+        "issues": [],
+        "bandHeight": 274,
+        "padTop": 375,
+        "padBottom": 375,
+        "estimatedSourceVaov": 48.2,
+        "wrapBlendApplied": true,
+        "seamBefore": {
+          "edgeMAE": 61.6,
+          "interiorMAE": 18.8,
+          "seamRatio": 3.28
+        },
+        "seamAfter": {
+          "edgeMAE": 5.4,
+          "interiorMAE": 17.8,
+          "seamRatio": 0.3
+        }
+      },
+      "status": "upgraded_live_seam_safe"
+    },
+    {
+      "index": 61,
+      "sourceName": "IMG_20261230_094404657.jpg",
+      "sourcePath": "C:\\Users\\dimpu\\Downloads\\IMG_20261230_094404657.jpg",
+      "sourceWidth": 25344,
+      "sourceHeight": 3384,
+      "aspect": 7.489,
+      "sizeKB": 10299.8,
+      "exifDateTime": "2026:12:30 09:44:04.657",
+      "metadata": {
+        "exif": {
+          "make": "",
+          "model": "",
+          "orientation": 0,
+          "dateTime": "2026:12:30 09:44:04.657",
+          "focalLength": "",
+          "hasGps": false
+        },
+        "hasXmp": false,
+        "gpano": {}
+      },
+      "projectionClass": "ultra_wide_360_sweep",
+      "action": "pole_pad_ultrawide",
+      "fov": {
+        "inferredHaov": 360.0,
+        "inferredVaov": 48.0,
+        "vOffset": 0.0,
+        "recommendedMinYaw": null,
+        "recommendedMaxYaw": null,
+        "recommendedPitchClamp": 10.0,
+        "source": "aspect_ultrawide_360"
+      },
+      "sourceSeam": {
+        "edgeMAE": 57.5,
+        "interiorMAE": 20.0,
+        "seamRatio": 2.87
+      },
+      "anomalies": [
+        "no_xmp_gpano_tags",
+        "exif_orientation_0",
+        "raw_wrap_seam_break(edgeMAE=57.5,ratio=2.87)"
+      ],
+      "matchedLiveNodes": [],
+      "targetNode": null,
+      "oldAsset": "",
+      "heroProtected": false,
+      "stagedPath": "C:\\Users\\dimpu\\OneDrive\\Desktop\\360 NAVIGATION SYSTEM\\_staging\\panoramas_2048\\idx_61_IMG_20261230_094404657.jpg",
+      "outputValidation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 170594,
+        "lumaMean": 60.9,
+        "lumaStd": 35.7,
+        "issues": [],
+        "bandHeight": 273,
+        "padTop": 375,
+        "padBottom": 376,
+        "estimatedSourceVaov": 48.0,
+        "wrapBlendApplied": true,
+        "seamBefore": {
+          "edgeMAE": 56.0,
+          "interiorMAE": 20.0,
+          "seamRatio": 2.8
+        },
+        "seamAfter": {
+          "edgeMAE": 4.2,
+          "interiorMAE": 19.4,
+          "seamRatio": 0.22
+        }
+      },
+      "status": "staged_needs_mapping"
+    },
+    {
+      "index": 62,
+      "sourceName": "IMG_20261230_094423972.jpg",
+      "sourcePath": "C:\\Users\\dimpu\\Downloads\\IMG_20261230_094423972.jpg",
+      "sourceWidth": 25384,
+      "sourceHeight": 3344,
+      "aspect": 7.591,
+      "sizeKB": 10543.5,
+      "exifDateTime": "2026:12:30 09:44:23.972",
+      "metadata": {
+        "exif": {
+          "make": "",
+          "model": "",
+          "orientation": 0,
+          "dateTime": "2026:12:30 09:44:23.972",
+          "focalLength": "",
+          "hasGps": false
+        },
+        "hasXmp": false,
+        "gpano": {}
+      },
+      "projectionClass": "ultra_wide_360_sweep",
+      "action": "pole_pad_ultrawide",
+      "fov": {
+        "inferredHaov": 360.0,
+        "inferredVaov": 47.5,
+        "vOffset": 0.0,
+        "recommendedMinYaw": null,
+        "recommendedMaxYaw": null,
+        "recommendedPitchClamp": 10.0,
+        "source": "aspect_ultrawide_360"
+      },
+      "sourceSeam": {
+        "edgeMAE": 67.0,
+        "interiorMAE": 19.7,
+        "seamRatio": 3.4
+      },
+      "anomalies": [
+        "no_xmp_gpano_tags",
+        "exif_orientation_0",
+        "raw_wrap_seam_break(edgeMAE=67.0,ratio=3.4)"
+      ],
+      "matchedLiveNodes": [],
+      "targetNode": null,
+      "oldAsset": "",
+      "heroProtected": false,
+      "stagedPath": "C:\\Users\\dimpu\\OneDrive\\Desktop\\360 NAVIGATION SYSTEM\\_staging\\panoramas_2048\\idx_62_IMG_20261230_094423972.jpg",
+      "outputValidation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 193884,
+        "lumaMean": 73.1,
+        "lumaStd": 38.3,
+        "issues": [],
+        "bandHeight": 270,
+        "padTop": 377,
+        "padBottom": 377,
+        "estimatedSourceVaov": 47.5,
+        "wrapBlendApplied": true,
+        "seamBefore": {
+          "edgeMAE": 67.2,
+          "interiorMAE": 19.8,
+          "seamRatio": 3.4
+        },
+        "seamAfter": {
+          "edgeMAE": 4.2,
+          "interiorMAE": 19.4,
+          "seamRatio": 0.22
+        }
+      },
+      "status": "staged_needs_mapping"
+    },
+    {
+      "index": 63,
+      "sourceName": "IMG_20261230_094439191.jpg",
+      "sourcePath": "C:\\Users\\dimpu\\Downloads\\IMG_20261230_094439191.jpg",
+      "sourceWidth": 25296,
+      "sourceHeight": 3288,
+      "aspect": 7.693,
+      "sizeKB": 10273.4,
+      "exifDateTime": "2026:12:30 09:44:39.191",
+      "metadata": {
+        "exif": {
+          "make": "",
+          "model": "",
+          "orientation": 0,
+          "dateTime": "2026:12:30 09:44:39.191",
+          "focalLength": "",
+          "hasGps": false
+        },
+        "hasXmp": false,
+        "gpano": {}
+      },
+      "projectionClass": "ultra_wide_360_sweep",
+      "action": "pole_pad_ultrawide",
+      "fov": {
+        "inferredHaov": 360.0,
+        "inferredVaov": 46.8,
+        "vOffset": 0.0,
+        "recommendedMinYaw": null,
+        "recommendedMaxYaw": null,
+        "recommendedPitchClamp": 10.0,
+        "source": "aspect_ultrawide_360"
+      },
+      "sourceSeam": {
+        "edgeMAE": 72.3,
+        "interiorMAE": 23.8,
+        "seamRatio": 3.04
+      },
+      "anomalies": [
+        "no_xmp_gpano_tags",
+        "exif_orientation_0",
+        "raw_wrap_seam_break(edgeMAE=72.3,ratio=3.04)"
+      ],
+      "matchedLiveNodes": [
+        "B-43"
+      ],
+      "targetNode": null,
+      "oldAsset": "`b-43.jpg` (2048x1024)",
+      "heroProtected": false,
+      "stagedPath": "C:\\Users\\dimpu\\OneDrive\\Desktop\\360 NAVIGATION SYSTEM\\_staging\\panoramas_2048\\idx_63_IMG_20261230_094439191.jpg",
+      "outputValidation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 199246,
+        "lumaMean": 88.1,
+        "lumaStd": 40.7,
+        "issues": [],
+        "bandHeight": 266,
+        "padTop": 379,
+        "padBottom": 379,
+        "estimatedSourceVaov": 46.8,
+        "wrapBlendApplied": true,
+        "seamBefore": {
+          "edgeMAE": 72.5,
+          "interiorMAE": 23.8,
+          "seamRatio": 3.05
+        },
+        "seamAfter": {
+          "edgeMAE": 4.6,
+          "interiorMAE": 23.0,
+          "seamRatio": 0.2
+        }
+      },
+      "status": "upgraded_live_seam_safe"
+    },
+    {
+      "index": 64,
+      "sourceName": "IMG_20261230_094454355.jpg",
+      "sourcePath": "C:\\Users\\dimpu\\Downloads\\IMG_20261230_094454355.jpg",
+      "sourceWidth": 25392,
+      "sourceHeight": 3360,
+      "aspect": 7.557,
+      "sizeKB": 8861.4,
+      "exifDateTime": "2026:12:30 09:44:54.355",
+      "metadata": {
+        "exif": {
+          "make": "",
+          "model": "",
+          "orientation": 0,
+          "dateTime": "2026:12:30 09:44:54.355",
+          "focalLength": "",
+          "hasGps": false
+        },
+        "hasXmp": false,
+        "gpano": {}
+      },
+      "projectionClass": "ultra_wide_360_sweep",
+      "action": "pole_pad_ultrawide",
+      "fov": {
+        "inferredHaov": 360.0,
+        "inferredVaov": 47.6,
+        "vOffset": 0.0,
+        "recommendedMinYaw": null,
+        "recommendedMaxYaw": null,
+        "recommendedPitchClamp": 10.0,
+        "source": "aspect_ultrawide_360"
+      },
+      "sourceSeam": {
+        "edgeMAE": 81.1,
+        "interiorMAE": 25.5,
+        "seamRatio": 3.18
+      },
+      "anomalies": [
+        "no_xmp_gpano_tags",
+        "exif_orientation_0",
+        "raw_wrap_seam_break(edgeMAE=81.1,ratio=3.18)"
+      ],
+      "matchedLiveNodes": [
+        "B-44"
+      ],
+      "targetNode": null,
+      "oldAsset": "`b-44.jpg` (2048x1024)",
+      "heroProtected": false,
+      "stagedPath": "C:\\Users\\dimpu\\OneDrive\\Desktop\\360 NAVIGATION SYSTEM\\_staging\\panoramas_2048\\idx_64_IMG_20261230_094454355.jpg",
+      "outputValidation": {
+        "valid": true,
+        "width": 2048,
+        "height": 1024,
+        "format": "JPEG",
+        "mode": "RGB",
+        "bytes": 203192,
+        "lumaMean": 103.9,
+        "lumaStd": 42.3,
+        "issues": [],
+        "bandHeight": 271,
+        "padTop": 376,
+        "padBottom": 377,
+        "estimatedSourceVaov": 47.6,
+        "wrapBlendApplied": true,
+        "seamBefore": {
+          "edgeMAE": 81.1,
+          "interiorMAE": 25.5,
+          "seamRatio": 3.18
+        },
+        "seamAfter": {
+          "edgeMAE": 5.5,
+          "interiorMAE": 24.0,
+          "seamRatio": 0.23
+        }
+      },
+      "status": "upgraded_live_seam_safe"
+    }
+  ]
+}

@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>CampusNavi — Floor 4 360° Street View</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23163A8A'/%3E%3Ccircle cx='16' cy='16' r='8' fill='%2300B8F4'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='vendor/pannellum.css') }}" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='tour.css') }}?v=exec-1" />
+  <script>
+  (function () {
+    try {
+      var q = new URLSearchParams(window.location.search);
+      var rm = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      if (q.get("nosplash") === "1" || rm || window.sessionStorage.getItem("campusnavi_splash_seen") === "1") {
+        document.documentElement.classList.add("cn-no-splash");
+      }
+    } catch (e) {}
+  })();
+  </script>
+</head>
+<body>
+  <!-- Fast, Skippable CampusNavi Startup Splash -->
+  <div id="cnSplash" class="cn-splash" role="status" aria-live="polite" aria-label="CampusNavi, 360 degree Floor 4 VIIT">
+    <div class="cn-splash-stage">
+      <div class="cn-splash-orbit" aria-hidden="true">
+        <svg class="cn-splash-ring" viewBox="0 0 180 180">
+          <defs>
+            <linearGradient id="cnRingGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+              <stop offset="0%" stop-color="#22d3ee"></stop>
+              <stop offset="55%" stop-color="#38bdf8"></stop>
+              <stop offset="100%" stop-color="#2563eb"></stop>
+            </linearGradient>
+          </defs>
+          <circle class="cn-splash-ring-bg" cx="90" cy="90" r="78"></circle>
+          <circle class="cn-splash-ring-sweep" cx="90" cy="90" r="78"></circle>
+        </svg>
+        <div class="cn-splash-beacon-arm"></div>
+        <div class="cn-splash-ping"></div>
+        <img class="cn-splash-mark" src="/static/campusnavi-mark.png" alt="" width="112" height="112" decoding="async" fetchpriority="high" />
+      </div>
+      <div class="cn-splash-wordmark">Campus<span>Navi</span></div>
+      <p class="cn-splash-sublabel">360&deg; Floor 4 &middot; VIIT</p>
+    </div>
+    <span class="cn-splash-skip" aria-hidden="true">Tap or press Esc to skip</span>
+  </div>
+  <script>
+  (function () {
+    var el = document.getElementById("cnSplash");
+    if (!el) return;
+    if (document.documentElement.classList.contains("cn-no-splash")) {
+      el.remove();
+      return;
+    }
+    try { window.sessionStorage.setItem("campusnavi_splash_seen", "1"); } catch (e) {}
+    var done = false;
+    var exitTimer = 0;
+    var hardTimer = 0;
+    var removeTimer = 0;
+    function cleanup() {
+      window.removeEventListener("keydown", onKey);
+      el.removeEventListener("click", skipNow);
+      el.removeEventListener("pointerdown", skipNow);
+      window.clearTimeout(exitTimer);
+      window.clearTimeout(hardTimer);
+      window.clearTimeout(removeTimer);
+    }
+    function dismiss(fast) {
+      if (done) return;
+      done = true;
+      el.setAttribute("aria-hidden", "true");
+      el.classList.add(fast ? "cn-splash--fast-out" : "cn-splash--out");
+      window.clearTimeout(exitTimer);
+      window.clearTimeout(hardTimer);
+      removeTimer = window.setTimeout(function () {
+        cleanup();
+        if (el.parentNode) el.parentNode.removeChild(el);
+      }, fast ? 180 : 300);
+    }
+    function skipNow() { dismiss(true); }
+    function onKey(ev) { if (ev.key === "Escape") dismiss(true); }
+    el.addEventListener("click", skipNow, { passive: true });
+    el.addEventListener("pointerdown", skipNow, { passive: true });
+    window.addEventListener("keydown", onKey);
+    exitTimer = window.setTimeout(function () { dismiss(false); }, 900);
+    hardTimer = window.setTimeout(function () {
+      cleanup();
+      if (el.parentNode) el.parentNode.removeChild(el);
+    }, 1500);
+  })();
+  </script>
+
+  <!-- Offline / Low-Signal Status Banner -->
+  <div id="svNetBanner" class="sv-net-banner hidden" role="status" aria-live="polite">
+    Offline mode — showing cached 360° tour &amp; routes
+  </div>
+
+  <!-- Full-Bleed Pannellum 360° Viewport -->
+  <div id="tourPano" class="tour-pano" aria-label="VIIT Fourth Floor 360 degree Street View walkthrough"></div>
+  <div id="panoTxLayer" class="pano-tx-layer" aria-hidden="true"></div>
+  <div id="panoRedactedPanel" class="pano-redacted hidden" role="status" aria-live="polite">
+    <div class="pano-redacted-card glass-card">
+      <span class="sv-badge sv-badge-rest">RESTRICTED · REDACTED</span>
+      <h2 id="panoRedactedTitle">Restricted Area</h2>
+      <p id="panoRedactedDesc">Restricted area — authorized personnel only.</p>
+      <div id="panoRedactedNote" class="sv-redacted-note">Access restricted. Panorama, exact coordinates, pin, and internal notes are hidden.</div>
+    </div>
+  </div>
+  <div id="panoUnavailablePanel" class="pano-unavailable hidden" role="status" aria-live="polite">
+    <div class="pano-unavailable-card glass-card">
+      <span class="sv-badge sv-badge-unavail">360° UNAVAILABLE</span>
+      <h2 id="panoUnavailableTitle">Panorama Unavailable</h2>
+      <p id="panoUnavailableDesc">No validated 2048×1024 panorama could be loaded for this spot.</p>
+    </div>
+  </div>
+
+  <!-- Restrained Executive Trust & Status Bar -->
+  <div id="execTrustBar" class="sv-trust-bar" aria-label="Pilot status and proposal mode">
+    <span class="sv-trust-pill sv-trust-award">AGENTIX 2K26 · 1st Place Pilot</span>
+    <span id="tourStatusChip" class="sv-trust-pill sv-trust-status" role="status" aria-live="polite">
+      <i class="sv-status-dot" aria-hidden="true"></i>
+      <span id="tourStatusText">Live</span>
+    </span>
+    <button id="proposalToggleBtn" class="sv-trust-pill sv-trust-toggle" type="button" aria-pressed="false" aria-controls="proposalCard">
+      Proposal Mode
+    </button>
+  </div>
+
+  <!-- Campus Proposal Mode Summary Card (OFF by default, never blocks /loc QR check-ins) -->
+  <aside id="proposalCard" class="sv-proposal-card glass-card hidden" role="region" aria-label="Campus Proposal Mode overview">
+    <div class="sv-prop-head">
+      <div>
+        <span class="sv-prop-kicker">EXECUTIVE PILOT SNAPSHOT</span>
+        <h2>Navi360 · VIIT Floor 4</h2>
+      </div>
+      <button id="proposalCloseBtn" class="sv-map-btn sv-tap-sm" type="button" aria-label="Close proposal mode">&times;</button>
+    </div>
+    <div class="sv-prop-grid">
+      <div class="sv-prop-stat"><strong id="propViewsCount">36</strong><span>Live 360° viewpoints</span></div>
+      <div class="sv-prop-stat"><strong id="propNodesCount">74</strong><span>Mapped walkway nodes</span></div>
+      <div class="sv-prop-stat"><strong>Offline</strong><span>Cached on device</span></div>
+      <div class="sv-prop-stat"><strong>$0/mo</strong><span>No SaaS lock-in</span></div>
+    </div>
+    <ul class="sv-prop-list">
+      <li>Privacy-first: restricted areas redact panoramas, coordinates &amp; notes.</li>
+      <li>Phone-first QR check-in works in bright daylight with zero app install.</li>
+      <li>Live admin closures automatically trigger calm alternate routes.</li>
+    </ul>
+    <button id="proposalResetBtn" class="sv-action-btn sv-action-primary sv-prop-btn" type="button">Return to Visitor View</button>
+  </aside>
+
+  <!-- Calm Corridor Closure / Reroute Banner -->
+  <div id="closureAlertBar" class="sv-closure-bar glass-card hidden" role="status" aria-live="polite">
+    <div class="sv-closure-copy">
+      <strong id="closureAlertTitle">Corridor closed ahead</strong>
+      <span id="closureAlertDesc">Routes updated automatically around closures.</span>
+    </div>
+    <button id="altRouteBtn" class="sv-alt-btn" type="button">Alternate Route</button>
+  </div>
+
+  <!-- Top HUD: Floating Street View Location/Search Pill + Minimal Right Actions -->
+  <header class="sv-top">
+    <div class="sv-top-left">
+      <div class="sv-omnibox glass-pill">
+        <a href="/" class="sv-back-icon" title="Back to 3D &amp; 360° Split view" aria-label="Back to 3D Split view">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="15 18 9 12 15 6"></polyline>
+          </svg>
+        </a>
+
+        <div class="sv-loc-chip" title="You are here">
+          <span class="sv-here-dot" aria-hidden="true"></span>
+          <span id="sceneCodeBadge" class="sv-code-badge mono">AB-04</span>
+          <span class="sv-floor-badge">Floor 4</span>
+        </div>
+
+        <span class="sv-omnibox-sep" aria-hidden="true"></span>
+
+        <div class="sv-search-wrap">
+          <div class="sv-search">
+            <svg class="sv-search-icon" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.1" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"></circle>
+              <line x1="20" y1="20" x2="16.2" y2="16.2"></line>
+            </svg>
+            <input
+              id="roomSearch"
+              type="text"
+              autocomplete="off"
+              placeholder="Where to? Room or lift…"
+              aria-label="Where to? Search destination room"
+              aria-expanded="false"
+              aria-controls="searchResults"
+            />
+            <button
+              id="searchVoiceBtn"
+              class="sv-voice-btn"
+              type="button"
+              aria-pressed="false"
+              aria-label="Voice Search"
+              title="Voice Search"
+            >
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="9" y="2" width="6" height="12" rx="3"></rect>
+                <path d="M5 10a7 7 0 0 0 14 0"></path>
+                <line x1="12" y1="17" x2="12" y2="22"></line>
+                <line x1="8" y1="22" x2="16" y2="22"></line>
+              </svg>
+            </button>
+            <button id="clearSearchBtn" class="sv-icon-btn hidden" type="button" title="Clear destination" aria-label="Clear destination">&times;</button>
+          </div>
+          <div id="voiceSearchState" class="sv-voice-state hidden" role="status" aria-live="polite"></div>
+          <ul id="searchResults" class="sv-results glass-card hidden" role="listbox" aria-label="Matching rooms"></ul>
+        </div>
+      </div>
+
+      <!-- Plain-Language "You are here" Card directly beneath Omnibox -->
+      <section id="sceneCard" class="sv-loc-subtitle glass-card" aria-label="Current location">
+        <div class="sv-loc-row">
+          <div class="sv-loc-text">
+            <span id="youAreHerePill" class="sv-here-pill">You are here · Floor 4</span>
+            <h1 id="sceneTitle" class="sv-loc-title">AB-04</h1>
+            <div class="sv-loc-meta">
+              <span id="sceneBlock" class="sv-block-tag">Central Hubs</span>
+              <span class="sv-meta-dot" aria-hidden="true">&middot;</span>
+              <span id="sceneHeading" class="sv-heading mono">000° N</span>
+            </div>
+          </div>
+          <a id="navFromHereBtn" class="sv-dir-btn" href="/map" title="Open 2D floor map directions" aria-label="Directions from here">
+            <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polygon points="3 11 22 2 13 21 11 13 3 11"></polygon>
+            </svg>
+          </a>
+        </div>
+        <p id="sceneDesc" class="sv-loc-desc">Loading Floor-4 view…</p>
+        <div id="sceneNote" class="sv-loc-note hidden"></div>
+      </section>
+    </div>
+
+    <div class="sv-top-right">
+      <div class="sv-more-wrap">
+        <button id="tourMoreBtn" class="sv-more-btn glass-pill" type="button" aria-expanded="false" aria-controls="tourMoreDrawer" title="Tour options and views">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"></line>
+            <line x1="4" y1="12" x2="20" y2="12"></line>
+            <line x1="4" y1="17" x2="20" y2="17"></line>
+          </svg>
+          <span class="sv-more-label">More</span>
+        </button>
+
+        <div id="tourMoreDrawer" class="sv-more-drawer glass-card hidden" role="dialog" aria-label="Tour options and links">
+          <div class="sv-md-head">
+            <strong>Tour Options</strong>
+            <button id="tourMoreCloseBtn" class="sv-map-btn" type="button" aria-label="Close options">&times;</button>
+          </div>
+          <div class="sv-md-sec">
+            <div class="sv-md-lbl">Route Preference</div>
+            <div class="sv-mode-group" role="group" aria-label="Route mode">
+              <button id="modeFastest" class="sv-mode-btn active" type="button" data-mode="fastest">Fastest</button>
+              <button id="modeStepFree" class="sv-mode-btn" type="button" data-mode="step_free">Step-Free</button>
+            </div>
+          </div>
+          <div class="sv-md-sec">
+            <div class="sv-speed-row">
+              <label for="tourSpeedSelect">Walk pace</label>
+              <select id="tourSpeedSelect" aria-label="Walking speed for ETA">
+                <option value="0.8">Slow (0.8 m/s)</option>
+                <option value="1.3" selected>Normal (1.3 m/s)</option>
+                <option value="1.8">Brisk (1.8 m/s)</option>
+                <option value="3.5">Demo (3.5 m/s)</option>
+              </select>
+            </div>
+          </div>
+          <div class="sv-md-sec">
+            <div class="sv-md-lbl">Switch View</div>
+            <div class="sv-md-links">
+              <a href="/" class="sv-link-chip">3D Split</a>
+              <a href="/map" class="sv-link-chip">2D Map</a>
+              <a href="/qr" class="sv-link-chip">QR Sheet</a>
+            </div>
+          </div>
+          <p class="sv-proto-note">VIIT Floor-4 navigation · QR &amp; landmark-anchored view.</p>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Active Route Banner (only shown while routing to a destination) -->
+  <div id="routeBanner" class="sv-route-banner glass-card hidden" role="status" aria-live="polite">
+    <div class="sv-route-main">
+      <span id="routeStatusDot" class="sv-route-dot" aria-hidden="true"></span>
+      <div>
+        <div id="routeTitle" class="sv-route-title">Route</div>
+        <div id="routeMeta" class="sv-route-meta mono">0 m · ~0 s</div>
+      </div>
+    </div>
+    <div class="sv-route-actions">
+      <button id="faceNextBtn" class="sv-action-btn sv-action-primary" type="button" title="Face the next route arrow">Face Next</button>
+      <button id="clearRouteBtn" class="sv-action-btn" type="button" title="End navigation">End</button>
+    </div>
+  </div>
+
+  <!-- Bottom-Left Compact Collapsible Floor-Plan Minimap -->
+  <aside id="minimapCard" class="sv-minimap glass-card" aria-label="Floor 4 interactive minimap">
+    <div class="sv-minimap-head">
+      <span class="sv-minimap-title">FLOOR 4</span>
+      <div class="sv-minimap-btns">
+        <button id="expandMapBtn" class="sv-map-btn" type="button" title="Expand minimap" aria-label="Toggle larger minimap">Expand</button>
+        <button id="toggleMapBtn" class="sv-map-btn" type="button" title="Collapse minimap" aria-label="Hide minimap">Hide</button>
+      </div>
+    </div>
+    <div id="minimapBody" class="sv-minimap-body">
+      <svg id="minimapSvg" viewBox="0 0 1000 1000" preserveAspectRatio="none" role="img" aria-label="Interactive VIIT Fourth Floor plan with clickable room dots">
+        <image href="/static/floor4_plan.jpg" x="0" y="0" width="1000" height="1000" preserveAspectRatio="none" />
+        <g id="mapEdges"></g>
+        <polyline id="mapRouteLine" fill="none" />
+        <g id="mapConeGroup"></g>
+        <g id="mapNodes"></g>
+      </svg>
+    </div>
+  </aside>
+
+  <!-- Floating Chip to Re-open Collapsed Minimap -->
+  <button id="openMapFab" class="sv-map-fab glass-pill hidden" type="button" aria-label="Open floor plan minimap">
+    <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.1" aria-hidden="true">
+      <polygon points="3 6 9 3 15 6 21 3 21 18 15 21 9 18 3 21"></polygon>
+      <line x1="9" y1="3" x2="9" y2="18"></line>
+      <line x1="15" y1="6" x2="15" y2="21"></line>
+    </svg>
+    <span>Map</span>
+  </button>
+
+  <!-- Bottom Thumb-Zone Concierge Quick Chips -->
+  <div id="conciergeDock" class="sv-concierge-dock" role="group" aria-label="Quick campus destinations">
+    <button class="sv-qchip" type="button" data-quick="restroom" aria-label="Nearest restrooms">Restrooms</button>
+    <button class="sv-qchip" type="button" data-quick="lift" aria-label="Stairs or Lift">Stairs / Lift</button>
+    <button class="sv-qchip" type="button" data-quick="exit" aria-label="Exit to courtyard">Exit</button>
+    <button class="sv-qchip" type="button" data-quick="hall" aria-label="Main Hall">Main Hall</button>
+  </div>
+
+  <!-- Bottom-Center Slim Adjacent-Node Quick-Step Pills -->
+  <nav id="adjNodesBar" class="sv-adj-bar hidden" aria-label="Nearby steps"></nav>
+
+  <!-- Bottom-Right Minimal Street View Control Rail -->
+  <div class="sv-ctrl-rail" aria-label="Viewer controls">
+    <!-- Live Compass / Reset Yaw -->
+    <button id="resetViewBtn" class="sv-rail-btn" type="button" title="Reset view &amp; north (R)" aria-label="Reset camera view and compass">
+      <svg id="compassNeedle" class="sv-compass-svg" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+        <polygon points="12,3 15.5,12 12,10.2 8.5,12" fill="#00B8F4"></polygon>
+        <polygon points="12,21 15.5,12 12,13.8 8.5,12" fill="#64748B"></polygon>
+        <circle cx="12" cy="12" r="1.4" fill="#163A8A"></circle>
+      </svg>
+    </button>
+
+    <!-- Zoom +/- Capsule -->
+    <div class="sv-zoom-stack" role="group" aria-label="Zoom controls">
+      <button id="zoomInBtn" class="sv-rail-sub" type="button" title="Zoom in (+)" aria-label="Zoom in">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" aria-hidden="true">
+          <line x1="12" y1="6" x2="12" y2="18"></line>
+          <line x1="6" y1="12" x2="18" y2="12"></line>
+        </svg>
+      </button>
+      <span class="sv-zoom-div" aria-hidden="true"></span>
+      <button id="zoomOutBtn" class="sv-rail-sub" type="button" title="Zoom out (−)" aria-label="Zoom out">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" aria-hidden="true">
+          <line x1="6" y1="12" x2="18" y2="12"></line>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Quiet Share / Scan QR Bottom-Sheet Button -->
+    <div class="sv-qr-wrap">
+      <button id="qrShareBtn" class="sv-rail-btn sv-share-qr-btn" type="button" aria-expanded="false" aria-controls="qrShareDrawer" title="Share or scan QR code" aria-label="Share or scan QR code">
+        <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+          <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+          <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+          <path d="M14 14h3v3h-3zM20 14v3M14 20h6M20 20v-1"></path>
+        </svg>
+        <span class="sv-share-lbl">Share / Scan QR</span>
+      </button>
+
+      <div id="qrShareDrawer" class="sv-qr-drawer glass-card hidden" role="dialog" aria-label="Share or scan QR">
+        <div class="sv-md-head">
+          <strong id="qrShareTitle">Share / Scan QR</strong>
+          <button id="qrShareCloseBtn" class="sv-map-btn sv-tap-sm" type="button" aria-label="Close share drawer">&times;</button>
+        </div>
+        <div class="sv-qr-img-box">
+          <img id="qrShareImg" src="/api/qr/AB-04.png?view=tour" alt="QR code for current location" width="144" height="144" />
+        </div>
+        <div id="qrShareUrl" class="sv-qr-url mono">/loc/AB-04?view=tour</div>
+        <div class="sv-qr-actions">
+          <button id="qrCopyBtn" class="sv-action-btn sv-action-primary" type="button">Copy Link</button>
+          <a href="/qr" class="sv-action-btn">All QR Codes</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Fullscreen Toggle -->
+    <button id="fullscreenBtn" class="sv-rail-btn sv-rail-desktop" type="button" title="Toggle fullscreen" aria-label="Toggle fullscreen">
+      <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <polyline points="15 3 21 3 21 9"></polyline>
+        <polyline points="9 21 3 21 3 15"></polyline>
+        <line x1="21" y1="3" x2="14" y2="10"></line>
+        <line x1="3" y1="21" x2="10" y2="14"></line>
+      </svg>
+    </button>
+  </div>
+
+  <!-- Quick Toast Feedback -->
+  <div id="svToast" class="sv-toast glass-pill hidden" role="status" aria-live="polite"></div>
+
+  <!-- Local Offline Pannellum Library (Zero CDNs) -->
+  <script src="{{ url_for('static', filename='vendor/pannellum.js') }}"></script>
+  <script src="{{ url_for('static', filename='voice_guide.js') }}?v=cn-light-1"></script>
+  <script src="{{ url_for('static', filename='tour.js') }}?v=compat-1"></script>
+</body>
+</html>
