@@ -1,10 +1,14 @@
 /* Offline / Low-Signal Service Worker for VIIT Floor-4 360° Navigator */
-const CACHE_NAME = "viit-4f-nav-v23";
+const CACHE_NAME = "viit-4f-nav-v24";
 const APP_SHELL = [
   "/",
   "/map",
   "/tour",
   "/qr",
+  "/manifest.webmanifest",
+  "/static/icon-192.png",
+  "/static/icon-512.png",
+  "/static/apple-touch-icon.png",
   "/static/campusnavi-mark.png",
   "/static/akcnb_banner.png",
   "/static/akcnb_banner.png?v=akcnb-1",
@@ -14,13 +18,13 @@ const APP_SHELL = [
   "/static/vendor/three/three.module.js",
   "/static/vendor/three/addons/controls/OrbitControls.js",
   "/static/tour.css",
-  "/static/tour.css?v=exec-1",
+  "/static/tour.css?v=pwa-1",
   "/static/tour.js",
-  "/static/tour.js?v=compat-1",
+  "/static/tour.js?v=pwa-1",
   "/static/map.css",
-  "/static/map.css?v=exec-1",
+  "/static/map.css?v=pwa-1",
   "/static/map.js",
-  "/static/map.js?v=exec-1",
+  "/static/map.js?v=pwa-1",
   "/static/voice_guide.js",
   "/static/voice_guide.js?v=cn-light-1",
   "/static/styles.css",

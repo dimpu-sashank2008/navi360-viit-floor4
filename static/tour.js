@@ -110,7 +110,13 @@
     altRouteBtn: document.getElementById("altRouteBtn"),
     voiceSearchState: document.getElementById("voiceSearchState"),
     quickChips: Array.from(document.querySelectorAll("#conciergeDock .sv-qchip")),
+    emergencyToggleBtn: document.getElementById("emergencyToggleBtn"),
+    emergencyCard: document.getElementById("emergencyCard"),
+    emergencyCloseBtn: document.getElementById("emergencyCloseBtn"),
+    emgBtns: Array.from(document.querySelectorAll("#emergencyCard .sv-emg-btn")),
+    pwaInstallBtn: document.getElementById("pwaInstallBtn"),
   };
+  let deferredInstallPrompt = null;
 
   function el(tag, attrs, parent) {
     const node = document.createElementNS(SVG_NS, tag);
@@ -1393,9 +1399,63 @@
     dom.proposalToggleBtn?.addEventListener("click", () => {
       const open = dom.proposalCard?.classList.contains("hidden");
       applyProposalState(open);
+      if (open && dom.emergencyCard && dom.emergencyToggleBtn) {
+        dom.emergencyCard.classList.add("hidden");
+        dom.emergencyToggleBtn.setAttribute("aria-pressed", "false");
+      }
     });
     dom.proposalCloseBtn?.addEventListener("click", () => applyProposalState(false));
     dom.proposalResetBtn?.addEventListener("click", () => applyProposalState(false));
+
+    const setEmergencyOpen = (open) => {
+      if (!dom.emergencyCard || !dom.emergencyToggleBtn) return;
+      dom.emergencyCard.classList.toggle("hidden", !open);
+      dom.emergencyToggleBtn.setAttribute("aria-pressed", String(open));
+      if (open) applyProposalState(false);
+    };
+    dom.emergencyToggleBtn?.addEventListener("click", () => setEmergencyOpen(dom.emergencyCard?.classList.contains("hidden")));
+    dom.emergencyCloseBtn?.addEventListener("click", () => setEmergencyOpen(false));
+    dom.emgBtns.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const want = btn.dataset.emgTarget;
+        let dest = null;
+        if (want === "stairwell") {
+          const cands = ["J_NW", "J_NE"].filter((id) => tourData?.scenes?.[id]);
+          let bestDist = Infinity;
+          for (const cid of cands) {
+            const r = dijkstra(currentSceneId, cid, "fastest");
+            if (r && r.dist < bestDist) { bestDist = r.dist; dest = cid; }
+          }
+          dest = dest || cands[0] || null;
+        } else if (tourData?.scenes?.[want]) {
+          dest = want;
+        }
+        if (!dest) return showToast("No open exit path available");
+        routeMode = want === "LIFT" ? "step_free" : "fastest";
+        dom.modeBtns.forEach((b) => b.classList.toggle("active", b.dataset.mode === routeMode));
+        setEmergencyOpen(false);
+        selectDestination(dest);
+        showToast(`Safety route to ${tourData.scenes[dest]?.shortName || dest}`, 3200);
+      });
+    });
+
+    window.addEventListener("beforeinstallprompt", (ev) => {
+      ev.preventDefault();
+      deferredInstallPrompt = ev;
+      dom.pwaInstallBtn?.classList.remove("hidden");
+    });
+    window.addEventListener("appinstalled", () => {
+      deferredInstallPrompt = null;
+      dom.pwaInstallBtn?.classList.add("hidden");
+      showToast("Navi360 installed for offline access");
+    });
+    dom.pwaInstallBtn?.addEventListener("click", async () => {
+      if (!deferredInstallPrompt) return;
+      deferredInstallPrompt.prompt();
+      await deferredInstallPrompt.userChoice.catch(() => {});
+      deferredInstallPrompt = null;
+      dom.pwaInstallBtn.classList.add("hidden");
+    });
 
     dom.altRouteBtn?.addEventListener("click", () => {
       const altMode = routeMode === "step_free" ? "fastest" : "step_free";

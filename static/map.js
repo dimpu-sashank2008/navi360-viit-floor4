@@ -116,7 +116,13 @@
     mapQrImg: document.getElementById("mapQrImg"),
     mapQrUrl: document.getElementById("mapQrUrl"),
     mapQrCopy: document.getElementById("mapQrCopy"),
+    mapEmergencyBtn: document.getElementById("mapEmergencyBtn"),
+    mapEmergencyCard: document.getElementById("mapEmergencyCard"),
+    mapEmergencyClose: document.getElementById("mapEmergencyClose"),
+    emgBtns: Array.from(document.querySelectorAll("#mapEmergencyCard .me-btn")),
+    mapPwaInstallBtn: document.getElementById("mapPwaInstallBtn"),
   };
+  let deferredInstallPrompt = null;
   const voice = window.NaviVoice || null;
   let lastSpokenStep = "";
   let initialBootDone = false;
@@ -991,9 +997,68 @@
         if (dom.mpRoomsCount) dom.mpRoomsCount.textContent = String(all.filter((n) => !n.isJunction).length);
       }
     };
-    dom.mapProposalBtn?.addEventListener("click", () => setProposalOpen(dom.mapProposalCard?.classList.contains("hidden")));
+    dom.mapProposalBtn?.addEventListener("click", () => {
+      const open = dom.mapProposalCard?.classList.contains("hidden");
+      setProposalOpen(open);
+      if (open && dom.mapEmergencyCard && dom.mapEmergencyBtn) {
+        dom.mapEmergencyCard.classList.add("hidden");
+        dom.mapEmergencyBtn.setAttribute("aria-pressed", "false");
+      }
+    });
     dom.mapProposalClose?.addEventListener("click", () => setProposalOpen(false));
     dom.mapProposalReset?.addEventListener("click", () => setProposalOpen(false));
+
+    const setEmergencyOpen = (open) => {
+      if (!dom.mapEmergencyCard || !dom.mapEmergencyBtn) return;
+      dom.mapEmergencyCard.classList.toggle("hidden", !open);
+      dom.mapEmergencyBtn.setAttribute("aria-pressed", String(open));
+      if (open) setProposalOpen(false);
+    };
+    dom.mapEmergencyBtn?.addEventListener("click", () => setEmergencyOpen(dom.mapEmergencyCard?.classList.contains("hidden")));
+    dom.mapEmergencyClose?.addEventListener("click", () => setEmergencyOpen(false));
+    dom.emgBtns.forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const want = btn.dataset.emgTarget;
+        let dest = null;
+        if (want === "stairwell") {
+          const cands = ["J_NW", "J_NE"].filter((id) => graph?.nodes?.[id]);
+          let bestDist = Infinity;
+          for (const cid of cands) {
+            const r = dijkstra(fromId, cid, "fastest", false);
+            if (r && r.dist < bestDist) { bestDist = r.dist; dest = cid; }
+          }
+          dest = dest || cands[0] || null;
+        } else if (graph?.nodes?.[want]) {
+          dest = want;
+        }
+        if (!dest) return showToast("No open exit path available");
+        routeMode = want === "LIFT" ? "step_free" : "fastest";
+        dom.accCheck.checked = routeMode === "step_free";
+        dom.modeBtns.forEach((b) => b.classList.toggle("active", b.dataset.mode === routeMode));
+        dom.toSelect.value = dest;
+        setEmergencyOpen(false);
+        runRoute({ speak: true });
+        showToast(`Safety route to ${graph.nodes[dest]?.shortName || dest}`, 3200);
+      });
+    });
+
+    window.addEventListener("beforeinstallprompt", (ev) => {
+      ev.preventDefault();
+      deferredInstallPrompt = ev;
+      dom.mapPwaInstallBtn?.classList.remove("hidden");
+    });
+    window.addEventListener("appinstalled", () => {
+      deferredInstallPrompt = null;
+      dom.mapPwaInstallBtn?.classList.add("hidden");
+      showToast("Navi360 installed for offline access");
+    });
+    dom.mapPwaInstallBtn?.addEventListener("click", async () => {
+      if (!deferredInstallPrompt) return;
+      deferredInstallPrompt.prompt();
+      await deferredInstallPrompt.userChoice.catch(() => {});
+      deferredInstallPrompt = null;
+      dom.mapPwaInstallBtn.classList.add("hidden");
+    });
 
     dom.mapAltRouteBtn?.addEventListener("click", () => {
       routeMode = routeMode === "step_free" ? "fastest" : "step_free";

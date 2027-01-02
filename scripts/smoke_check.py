@@ -206,8 +206,8 @@ def check_index_sync_wiring() -> None:
     tx_missing = []
     for label, txt, needles in [
         ("index.html", idx_html, ["panoTxLayer", "panoRedactedPanel", "v=cn-style-2", "v=bim-1", "searchVoiceBtn", 'class="split-mode"', "walkSpeedSlider3d", "walkPauseBtn", "walkReplayBtn", "moreMenuBtn", "moreDrawer"]),
-        ("tour.html", tour_html, ["panoTxLayer", "panoRedactedPanel", "v=exec-1", "v=compat-1", "voice_guide.js", "searchVoiceBtn", "tourSpeedSelect", "tourMoreBtn", "tourMoreDrawer", "qrShareBtn", "qrShareDrawer", "adjNodesBar", "compassNeedle", "execTrustBar", "proposalToggleBtn", "conciergeDock", "closureAlertBar"]),
-        ("map.html", map_html, ["v=exec-1", "v=cn-light-1", "searchVoiceBtn", "searchClearBtn", "walkSpeedVal", "walkSpeedSlider", "mapMoreBtn", "mapMoreDrawer", "mapTrustBar", "mapProposalBtn", "mapQuickChips", "mapClosureAlert"]),
+        ("tour.html", tour_html, ["panoTxLayer", "panoRedactedPanel", "v=pwa-1", "voice_guide.js", "searchVoiceBtn", "tourSpeedSelect", "tourMoreBtn", "tourMoreDrawer", "qrShareBtn", "qrShareDrawer", "adjNodesBar", "compassNeedle", "execTrustBar", "proposalToggleBtn", "conciergeDock", "closureAlertBar", "emergencyToggleBtn", "manifest.webmanifest"]),
+        ("map.html", map_html, ["v=pwa-1", "v=cn-light-1", "searchVoiceBtn", "searchClearBtn", "walkSpeedVal", "walkSpeedSlider", "mapMoreBtn", "mapMoreDrawer", "mapTrustBar", "mapProposalBtn", "mapQuickChips", "mapClosureAlert", "mapEmergencyBtn", "manifest.webmanifest"]),
         ("app.js", app_js, ["panoTransitionGen", "prefers-reduced-motion", "captureCurrentPanoSnapshot", "revealIncomingPano", "bindSearchMic", "viit4f_walk_speed_v1", "setWalkSpeed", "toggleWalkPause", "replayCurrentRoute", "setMoreDrawerOpen", "cyanRim", "holdingRestrictedSelection", "addAkcnbArchBanner", "/static/akcnb_banner.png"]),
         ("tour.js", tour_js, ["transitionGen", "prefers-reduced-motion", "captureViewerSnapshot", "showRedactedPanel", "sceneFadeDuration: 0", "bindSearchMic", "viit4f_walk_speed_v1", "applyTourSpeed", "tourMoreBtn", "syncMobileCardVsMap"]),
         ("map.js", map_js, ["bindSearchMic", "searchVoiceBtn", "viit4f_walk_speed_v1", "renderTurnSteps", "mapMoreBtn"]),
@@ -215,7 +215,7 @@ def check_index_sync_wiring() -> None:
         ("styles.css", styles_css, [".pano-tx-snapshot", "prefers-reduced-motion", "#panorama.is-redacted", ".search-voice-btn", ".speed-box", "#00B8F4", "#163A8A", "--hairline", "--elev-1", "tabular-nums", "Roboto"]),
         ("tour.css", tour_css, [".pano-tx-snapshot", "prefers-reduced-motion", ".tour-pano.is-redacted", ".sv-voice-btn", ".sv-speed-row", "#00B8F4", "#163A8A", "--hairline", "--elev-1", "tabular-nums", "Roboto"]),
         ("map.css", (STATIC_DIR / "map.css").read_text(encoding="utf-8"), ["#00B8F4", "#163A8A", ".map-more-drawer", "--hairline", "--elev-1", "tabular-nums", "Roboto"]),
-        ("sw.js", sw_js, ["viit-4f-nav-v23", "/static/akcnb_banner.png", "/static/voice_guide.js?v=cn-light-1", "tour.js?v=compat-1", "app.js?v=bim-1", "map.js?v=exec-1", "tour.css?v=exec-1", "styles.css?v=cn-style-2", "map.css?v=exec-1"]),
+        ("sw.js", sw_js, ["viit-4f-nav-v24", "/manifest.webmanifest", "/static/icon-192.png", "/static/akcnb_banner.png", "/static/voice_guide.js?v=cn-light-1", "tour.js?v=pwa-1", "app.js?v=bim-1", "map.js?v=pwa-1", "tour.css?v=pwa-1", "styles.css?v=cn-style-2", "map.css?v=pwa-1"]),
     ]:
         tx_missing += [f"{label}:{k}" for k in needles if k not in txt]
     record("360° transition, voice keyboard, More drawers, speed & SW precache hooks", not tx_missing, f"missing: {tx_missing}" if tx_missing else "all present")
@@ -247,7 +247,7 @@ def check_flask_routes_auth_and_redaction() -> None:
     headers = {"X-Admin-Token": token}
 
     # 1. Public pages & assets
-    for path in ("/", "/map", "/tour", "/qr", "/admin", "/sw.js", "/health", "/api/floor4", "/api/tour", "/static/campusnavi-mark.png"):
+    for path in ("/", "/map", "/tour", "/qr", "/admin", "/sw.js", "/manifest.webmanifest", "/health", "/api/floor4", "/api/tour", "/static/campusnavi-mark.png", "/static/icon-192.png", "/static/icon-512.png"):
         resp = client.get(path)
         record(f"GET {path}", resp.status_code == 200, f"HTTP {resp.status_code}")
 

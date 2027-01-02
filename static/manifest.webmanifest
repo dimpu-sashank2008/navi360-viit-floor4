@@ -1,0 +1,47 @@
+{
+  "id": "/?source=pwa",
+  "name": "Navi360 — VIIT Floor 4 Navigator",
+  "short_name": "Navi360",
+  "description": "Offline-ready 3D Digital Twin & 360° indoor smart navigator for VIIT Duvvada Fourth Floor.",
+  "start_url": "/tour",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0b1d44",
+  "theme_color": "#163A8A",
+  "categories": ["navigation", "education", "utilities"],
+  "icons": [
+    {
+      "src": "/static/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/static/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "360° Street View Tour",
+      "short_name": "360° Tour",
+      "url": "/tour",
+      "icons": [{ "src": "/static/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "2D Floor Map & Routing",
+      "short_name": "Floor Map",
+      "url": "/map",
+      "icons": [{ "src": "/static/icon-192.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "Printable QR Sheet",
+      "short_name": "QR Codes",
+      "url": "/qr",
+      "icons": [{ "src": "/static/icon-192.png", "sizes": "192x192" }]
+    }
+  ]
+}

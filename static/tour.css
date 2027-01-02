@@ -240,6 +240,59 @@ html, body {
   color: #FFFFFF;
   border-color: var(--navy);
 }
+.sv-trust-emg {
+  cursor: pointer;
+  color: #991B1B;
+  background: #FEF2F2;
+  border-color: rgba(185, 28, 28, 0.38);
+}
+.sv-trust-emg:hover { background: #FEE2E2; }
+.sv-trust-emg[aria-pressed="true"] { background: #B91C1C; color: #FFFFFF; border-color: #B91C1C; }
+.sv-trust-install {
+  cursor: pointer;
+  color: #FFFFFF;
+  background: var(--navy);
+  border-color: var(--navy);
+}
+.sv-trust-install:hover { background: var(--navy-hover); }
+
+/* Calm Emergency / Evacuation & First-Aid Card */
+.sv-emergency-card {
+  position: fixed;
+  top: 96px;
+  right: max(14px, env(safe-area-inset-right));
+  width: min(334px, calc(100vw - 24px));
+  z-index: 54;
+  padding: 15px 16px;
+  background: #FFFFFF;
+  border: 1.5px solid rgba(185, 28, 28, 0.42);
+  box-shadow: var(--elev-3);
+}
+.sv-emg-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 10px; }
+.sv-emg-kicker { display: block; font-size: 9.5px; font-weight: 800; letter-spacing: 0.08em; color: #B91C1C; }
+.sv-emg-head h2 { margin: 2px 0 0; font-size: 16px; color: var(--ink); }
+.sv-emg-lead { margin: 8px 0 10px; font-size: 12px; line-height: 1.4; color: #7F1D1D; background: #FEF2F2; border: 1px solid rgba(185, 28, 28, 0.25); padding: 7px 9px; border-radius: 10px; }
+.sv-emg-actions { display: flex; flex-direction: column; gap: 7px; }
+.sv-emg-btn {
+  min-height: 44px;
+  padding: 8px 12px;
+  border-radius: 11px;
+  border: 1px solid rgba(15, 23, 42, 0.14);
+  background: var(--surface-muted);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 12.5px;
+  font-weight: 600;
+  text-align: left;
+  cursor: pointer;
+}
+.sv-emg-btn:hover { background: #FEE2E2; border-color: rgba(185, 28, 28, 0.45); color: #7F1D1D; }
+.sv-emg-primary { background: #B91C1C; border-color: #B91C1C; color: #FFFFFF; }
+.sv-emg-primary:hover { background: #991B1B; color: #FFFFFF; }
+.sv-emg-note { margin: 10px 0 0; font-size: 10.5px; line-height: 1.4; color: var(--muted-2); border-top: 1px solid var(--hairline); padding-top: 8px; }
+@media (max-width: 768px) {
+  .sv-emergency-card { top: 94px; left: 10px; right: 10px; width: auto; max-height: 64vh; overflow-y: auto; }
+}
 
 .sv-proposal-card {
   position: fixed;

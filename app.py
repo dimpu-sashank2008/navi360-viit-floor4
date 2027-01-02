@@ -733,6 +733,13 @@ def admin_page():
     return render_template("admin.html")
 
 
+@app.route("/manifest.webmanifest")
+def web_manifest():
+    return send_from_directory(
+        STATIC_DIR, "manifest.webmanifest", mimetype="application/manifest+json"
+    )
+
+
 @app.route("/sw.js")
 def service_worker():
     resp = send_from_directory(STATIC_DIR, "sw.js", mimetype="application/javascript")
